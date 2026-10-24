@@ -487,6 +487,8 @@ product_page('products/adapters.html', 'LED Adapters (5-200W)',
 <p>Each adapter has over-voltage, over-current, over-temperature, and short-circuit protection. Output options of 12V, 24V, 36V, and 48V cover most LED strips and modules.</p>
 ''',
     spec2=[
+        ("Output voltage", "DC 12/24/36/48V"),
+        ("Power range", "5W - 200W"),
         ("Efficiency", "≥83%"),
         ("Ripple and noise", "≤120mV"),
         ("Surge protection", "4kV"),
@@ -529,6 +531,8 @@ product_page('products/indoor.html', 'Indoor LED Drivers (50-400W)',
 <p>Active PFC, fan-less silent operation, and protection against over-voltage, over-current, over-temperature, and short-circuit. The IP20 enclosure is for dry indoor locations only.</p>
 ''',
     spec2=[
+        ("Output voltage", "DC 12/24V"),
+        ("Power range", "50W - 400W"),
         ("Efficiency", "≥88%"),
         ("Power factor", "≥0.95"),
         ("Ripple and noise", "≤100mV"),
@@ -570,6 +574,8 @@ product_page('products/ip67.html', 'IP67 Waterproof LED Drivers (10-400W)',
 <p>Sealed potting, salt-spray resistance, and over-voltage, over-current, over-temperature, and short-circuit protection. Rated for full outdoor and wet use - not for permanent submersion unless the model is marked IP68.</p>
 ''',
     spec2=[
+        ("Output voltage", "DC 12/24V"),
+        ("Power range", "10W - 400W"),
         ("Efficiency", "≥87%"),
         ("Power factor", "≥0.95"),
         ("Ripple and noise", "≤100mV"),
@@ -614,6 +620,8 @@ product_page('products/ip65.html', 'IP65 Rainproof LED Drivers (100-600W)',
 <p>Corrosion-resistant metal case, ventilation for high-power runs, and over-voltage, over-current, over-temperature, and short-circuit protection. For full outdoor wet use, choose the IP67 line instead.</p>
 ''',
     spec2=[
+        ("Output voltage", "DC 12/24V"),
+        ("Power range", "100W - 600W"),
         ("Efficiency", "≥88%"),
         ("Power factor", "≥0.95"),
         ("Ripple and noise", "≤120mV"),
@@ -705,8 +713,14 @@ def sku_page(spec):
 <p>{spec['application']}</p>
 <h2>Certification</h2>
 <p>CE and RoHS are standard on every CHUGAO unit. UL is available per model (4-6 weeks from order confirmation). BIS (India) is available on request for selected models. Certificate PDFs are sent before you place the order.</p>
+<h2>Ordering &amp; shipping</h2>
+<p><strong>Minimum order quantity:</strong> 50 pieces per model for stock items, 500 pieces for custom OEM. Samples ship in about 5 days and the sample fee is refunded against your first bulk order.</p>
+<p><strong>Lead time:</strong> stock 3-7 days; OEM 25-30 days.</p>
+<p><strong>Payment terms:</strong> 30% T/T deposit with the order, 70% before shipment. L/C can be discussed after three orders.</p>
+<p><strong>Packing and shipping:</strong> export cartons of 20-25 kg, palletised on request, FOB Shenzhen or FOB Zhongshan. Every shipment includes a commercial invoice, packing list, certificate of origin, and CE/RoHS reports.</p>
+<p><strong>Warranty:</strong> 3 years on stock items. Send the model, quantity, and photos of any failure; replacements ship with your next order.</p>
 {sib_block}{other_block}
-<p style="margin-top:36px"><a href="/#inquiry?product={spec['inq']}" class="btn-p">Get a quote for {model}</a> &nbsp; <a href="{line_url}" style="color:var(--a);font-weight:600">View all {line_name}</a></p>
+<p style="margin-top:36px"><a href="/#inquiry?product={spec['inq']}" class="btn-p">Get a quote for {model}</a> &nbsp; <a href="{line_url}" style="color:var(--a);font-weight:600"><span>View all</span> {line_name}</a></p>
 </div></section>'''
     product_data = {
         "@context": "https://schema.org",
