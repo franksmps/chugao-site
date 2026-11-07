@@ -112,3 +112,29 @@ footer .c{max-width:1200px;margin:0 auto;padding:0 32px}
 button:focus-visible,a:focus-visible{outline:2px solid var(--a);outline-offset:3px}
 ::selection{background:var(--a);color:#fff}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+
+/* === UI_POLISH_2026_11_07 (blog.css companion to style.css) === */
+.wa-float{right:auto;left:30px;bottom:88px;z-index:997}
+.btt{right:auto;left:30px;bottom:30px;z-index:998}
+@media(max-width:768px){.wa-float{right:auto;left:16px;bottom:78px}.btt{right:auto;left:16px;bottom:20px}}
+@supports(padding-bottom:env(safe-area-inset-bottom)){.wa-float{bottom:calc(88px + env(safe-area-inset-bottom))}.btt{bottom:calc(30px + env(safe-area-inset-bottom))}@media(max-width:768px){.wa-float{bottom:calc(78px + env(safe-area-inset-bottom))}.btt{bottom:calc(20px + env(safe-area-inset-bottom))}}}
+.lang-dropdown{max-height:60vh;overflow-y:auto;overscroll-behavior:contain}
+
+/* RTL: mirror only hardcoded directions; flex/grid already flip via dir=rtl. */
+[dir="rtl"] .logo{margin-right:0;margin-left:36px}
+[dir="rtl"] .nl{margin-left:48px;margin-right:auto}
+[dir="rtl"] .lang-dropdown{right:auto;left:0}
+[dir="rtl"] .lang-native{margin-left:0;margin-right:auto}
+[dir="rtl"] .lang-item{text-align:right}
+[dir="rtl"] .nl a::after{left:auto;right:0}
+[dir="rtl"] .highlight{border-left:0;border-right:4px solid var(--a);border-radius:var(--r) 0 0 var(--r)}
+[dir="rtl"] .article,.article[dir="rtl"]{text-align:right}
+
+@media(max-width:768px){
+  .article h1{font-size:26px}
+  .lang-btn{min-height:44px}
+  .ml{display:grid;grid-template-columns:repeat(4,1fr)}
+  .cb-btn{min-height:44px}
+}
+@media(hover:none){.wa-float:hover,.btt:hover,.bb:hover{transform:none}}

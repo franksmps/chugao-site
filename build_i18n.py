@@ -409,14 +409,45 @@ def inject_switcher(html, lang, page_url='/'):
 KNOCKET_SNIPPET = ('<script src="https://trtc.io/knocket-sdk/sdk.js'
                    '?identifier=0ecd469fe07dfba919&v=1794034303758" async></script>')
 
-def inject_knocket(html):
-    """Add the Knocket widget once, immediately before </body>."""
+# The SDK bundle is 3.09 MB. Long-form Field Notes articles are read-only
+# content with a low chat-intent, and each of the 15 posts fans out to 11
+# languages (165 URLs). Skipping them removes ~500 MB of aggregate mobile
+# transfer while keeping the widget on every commercial page (home, products,
+# SKUs, about, certs, faq, oem-odm, contact, 404, blog index).
+KNOCKET_SKIP_PREFIXES = ('blog-',)
+
+def inject_knocket(html, name=''):
+    """Add the Knocket widget once, immediately before </body>, except on
+    long-form blog articles where the 3 MB bundle is not worth the cost."""
+    if any(name.startswith(p) for p in KNOCKET_SKIP_PREFIXES):
+        return html
     if 'knocket-sdk' in html:          # idempotent guard
         return html
     idx = html.rfind('</body>')
     if idx == -1:
         return html
     return html[:idx] + KNOCKET_SNIPPET + '\n' + html[idx:]
+
+
+def wrap_spec_tables(html):
+    """Wrap every .spec-table in a horizontally scrollable region.
+
+    Done at EMIT time (not in gen_pages.py / src templates) so all 34 templates
+    are covered by one change and SUBTR's tag-scoped keys such as
+    '<td>3 Years</td>' stay byte-identical. Runs after apply_translations.
+    """
+    if 'class="table-scroll"' in html:   # idempotent guard
+        return html
+    def _wrap(m):
+        table = m.group(0)
+        # Homepage already ships its own inline overflow wrapper; don't nest.
+        pre = html[max(0, m.start() - 120):m.start()]
+        if 'overflow-x:auto' in pre or 'table-wrap' in pre:
+            return table
+        return ('<div class="table-scroll" tabindex="0">\n'
+                + table + '\n</div>')
+    return re.sub(r'<table class="spec-table">.*?</table>', _wrap, html,
+                  flags=re.S)
 
 
 def out_path(page_base, lang):
@@ -482,7 +513,8 @@ def build_page(rel_html, T, META):
             html = set_jsonld_headline(html, h1)
             html = inject_jsonld(html, build_breadcrumb(lang, page_url, h1), 'jsonld-breadcrumb')
         html = trim_meta(html)
-        html = inject_knocket(html)
+        html = wrap_spec_tables(html)
+        html = inject_knocket(html, name)
         out_rel = out_path(url, lang)
         out_abs = os.path.join(REPO, out_rel)
         os.makedirs(os.path.dirname(out_abs), exist_ok=True)
