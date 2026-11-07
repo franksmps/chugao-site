@@ -399,6 +399,26 @@ def inject_switcher(html, lang, page_url='/'):
                   f'<span id="current-lang">{lang.upper()}</span>', html)
     return html
 
+# ---------- Knocket live-chat widget ----------
+# Tencent TRTC free Live Chat. Injected at EMIT time, never written into src/
+# templates, so a rebuild is idempotent and every language page gets exactly
+# one copy just before </body>. Placed after apply_translations / rewrite_urls /
+# trim_meta so the SUBTR substring replacements and URL rewrites cannot touch
+# the widget URL. Theme, welcome text and online status are hot-updated from
+# the Knocket console (console.trtc.io) -- no code change needed later.
+KNOCKET_SNIPPET = ('<script src="https://trtc.io/knocket-sdk/sdk.js'
+                   '?identifier=0ecd469fe07dfba919&v=1794034303758" async></script>')
+
+def inject_knocket(html):
+    """Add the Knocket widget once, immediately before </body>."""
+    if 'knocket-sdk' in html:          # idempotent guard
+        return html
+    idx = html.rfind('</body>')
+    if idx == -1:
+        return html
+    return html[:idx] + KNOCKET_SNIPPET + '\n' + html[idx:]
+
+
 def out_path(page_base, lang):
     if page_base == '/':
         return 'index.html' if lang == 'en' else f'{lang}/index.html'
@@ -462,6 +482,7 @@ def build_page(rel_html, T, META):
             html = set_jsonld_headline(html, h1)
             html = inject_jsonld(html, build_breadcrumb(lang, page_url, h1), 'jsonld-breadcrumb')
         html = trim_meta(html)
+        html = inject_knocket(html)
         out_rel = out_path(url, lang)
         out_abs = os.path.join(REPO, out_rel)
         os.makedirs(os.path.dirname(out_abs), exist_ok=True)
