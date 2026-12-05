@@ -845,16 +845,39 @@ def inject_cgs_footer(html, lang):
 
 
 def inject_cgs_home_promo(html, name, lang):
-    if name != 'index' or '/products/cgs/' in html:
+    """Put a visible CGS feature block in the main content of home/products.
+
+    The old guard checked for '/products/cgs/', but inject_cgs_footer() already
+    adds that link to every footer, so the feature was silently skipped.
+    Guard on a unique element id instead.
+    """
+    if name not in ('index', 'products') or 'id="cgs-feature"' in html:
         return html
     t = CGS_TXT.get(lang, CGS_TXT['en'])
-    promo = ('<div class="c"><div class="proof-strip"><div><strong>'
-             + t['nav'] + '</strong><p>' + t['intro'] + '</p></div>'
-             '<a class="btn-p" href="/products/cgs/">' + t['nav'] + '</a></div></div>')
-    i = html.find('<section id="products"')
+    picks = [CGS_MODELS[i] for i in (0, 1, 2, 6, 7, 8)]
+    cards = ''
+    for m in picks:
+        s = m['slug']
+        cards += (
+            '<a class="bc" href="/products/' + s + '/"><div class="bi">'
+            '<picture><source type="image/avif" srcset="/images/' + s + '-sm.avif 600w, /images/' + s + '-md.avif 1200w" sizes="(max-width:768px) 100vw, 33vw">'
+            '<source type="image/webp" srcset="/images/' + s + '-sm.webp 600w, /images/' + s + '-md.webp 1200w" sizes="(max-width:768px) 100vw, 33vw">'
+            '<img src="' + m['jpg'] + '" alt="' + m['model'] + ' slim LED driver" loading="lazy" style="width:100%;height:100%;object-fit:contain"></picture>'
+            '</div><div class="bn"><h3>' + m['model'] + '</h3><p>' + str(m['watt']) + 'W · DC '
+            + str(m['volt']) + 'V · ' + m['current'] + '</p></div></a>')
+    feature = (
+        '<section class="sec" id="cgs-feature"><div class="c">'
+        '<h2 class="st tc">NEW · ' + t['nav'] + '</h2>'
+        '<p class="ss">' + t['intro'] + '</p>'
+        '<div class="bg">' + cards + '</div>'
+        '<p style="text-align:center;margin-top:24px"><a class="btn-p" href="/products/cgs/">'
+        + t['more_models'] + ' &rarr;</a></p>'
+        '</div></section>')
+    marker = '<section id="products"' if name == 'index' else '<div class="prod-grid"'
+    i = html.find(marker)
     if i == -1:
         return html
-    return html[:i] + promo + html[i:]
+    return html[:i] + feature + html[i:]
 
 def inject_consent_runtime(html, lang):
     html = strip_div_by_id(html, 'cookie-banner')
