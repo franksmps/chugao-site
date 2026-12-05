@@ -729,7 +729,10 @@ def inject_model_filter(html, name, lang):
            '<button type="button" data-band="mid">' + cv(lang, 'filter_mid') + '</button>'
            '<button type="button" data-band="high">' + cv(lang, 'filter_high') + '</button>'
            '</div></div>')
-    marker = '<section id="products"'
+    # Place the finder inside the products section container (.c), right above
+    # the model chips it filters. Previously it was injected before <section>,
+    # outside .c, so it hugged the left viewport edge and looked detached.
+    marker = '<div class="pg">'
     i = html.find(marker)
     if i == -1:
         return html
