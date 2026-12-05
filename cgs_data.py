@@ -301,5 +301,5 @@ def cgs_sku_body(m, lang):
 <h2>''' + _e(t['more_models']) + '''</h2>
 <ul class="sib-list">''' + sib_links + '''</ul>
 ''' + _cta(t, m['model']) + '''
-<p><a href="' + LINE_URL + '">' + _e(t['series']) + '</a> &nbsp;·&nbsp; <a href="/products/">' + _e(t['products']) + '</a></p>
+<p><a href="''' + LINE_URL + '''">''' + _e(t['series']) + '''</a> &nbsp;·&nbsp; <a href="/products/">''' + _e(t['products']) + '''</a></p>
 </div></section></main>'''
