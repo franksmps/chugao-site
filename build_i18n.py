@@ -8,6 +8,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from i18n_subpages import apply_translations
 from blog_meta import BLOG_META
 from page_meta import PAGE_META, apply_heading_overrides
+from privacy_body import PRIVACY_BODY, PRIVACY_META
+from cgs_data import (CGS_META, CGS_MODELS, CGS_SKU_KEYS, TXT as CGS_TXT,
+                      LINE_KEY as CGS_LINE_KEY, cgs_line_body, cgs_sku_body)
 from blog_body_zh import BLOG_BODY
 import importlib.util as _ilu
 import os as _os
@@ -111,7 +114,7 @@ CRUMB_HOME = {'en':'Home','zh':'首页','es':'Inicio','fr':'Accueil','de':'Start
 # Source pages that fan out to ALL languages (full localization available).
 # Content is English-only until T keys are translated, but fanning out keeps the
 # language switcher links valid (no 404) across the whole site.
-LOCALIZED = {'index', 'about', 'certs', 'faq',
+LOCALIZED = {'index', 'about', 'certs', 'faq', 'privacy',
              'products/adapters', 'products/indoor', 'products/ip65', 'products/ip67',
              # Individual SKU spec pages (first 16 hero models) -- fan out so the
              # language switcher stays valid and long-tail model queries index.
@@ -129,6 +132,8 @@ LOCALIZED = {'index', 'about', 'certs', 'faq',
              'blog-6', 'blog-7', 'blog-8',
              'blog-9', 'blog-10', 'blog-11', 'blog-12', 'blog-13', 'blog-14', 'blog-15',
              'products', 'oem-odm'}
+LOCALIZED.add(CGS_LINE_KEY)
+LOCALIZED.update(CGS_SKU_KEYS)
 
 def flag(letters):
     base = 0x1F1E6
@@ -426,7 +431,9 @@ def inject_knocket(html, name=''):
     idx = html.rfind('</body>')
     if idx == -1:
         return html
-    return html[:idx] + KNOCKET_SNIPPET + '\n' + html[idx:]
+    _src = re.search(r'src="([^"]+)"', KNOCKET_SNIPPET).group(1)
+    cfg = '<script type="application/json" id="knocket-pending">' + json.dumps({'src': _src}, ensure_ascii=False) + '</script>'
+    return html[:idx] + cfg + '\n' + html[idx:]
 
 
 def wrap_spec_tables(html):
@@ -450,6 +457,416 @@ def wrap_spec_tables(html):
                   flags=re.S)
 
 
+# ---------- conversion layer: consent, privacy, CTA, utility ----------
+CONVERSION_TEXT = {
+    'en': {
+        'cookie_text': 'We use cookies for anonymous analytics and live chat. Nothing third-party loads until you accept.',
+        'cookie_decline': 'Decline', 'cookie_accept': 'Accept',
+        'privacy_label': 'Privacy policy', 'call_label': 'Call',
+        'blog_cta_h': 'Need this for your project?',
+        'blog_cta_p': 'Send us your voltage, wattage, quantity and target market. We reply within 1 hour in China business hours.',
+        'blog_cta_btn': 'Ask CHUGAO for a quote',
+        'ds_btn': 'Print / save datasheet',
+        'filter_h': 'Find a model', 'filter_all': 'All', 'filter_low': 'Under 100W',
+        'filter_mid': '100-299W', 'filter_high': '300W+', 'filter_ph': 'Type a model, e.g. CGB-100W',
+    },
+    'zh': {
+        'cookie_text': '我们使用 Cookie 进行匿名统计和在线客服。您接受前不会加载任何第三方服务。',
+        'cookie_decline': '拒绝', 'cookie_accept': '接受',
+        'privacy_label': '隐私政策', 'call_label': '电话',
+        'blog_cta_h': '您的项目需要这款电源吗？',
+        'blog_cta_p': '告诉我们电压、功率、数量和目标市场。中国工作时间 1 小时内回复。',
+        'blog_cta_btn': '向楚高询价',
+        'ds_btn': '打印 / 保存规格书',
+        'filter_h': '查找型号', 'filter_all': '全部', 'filter_low': '100W 以下',
+        'filter_mid': '100-299W', 'filter_high': '300W 以上', 'filter_ph': '输入型号，例如 CGB-100W',
+    },
+    'es': {
+        'cookie_text': 'Usamos cookies para estadísticas anónimas y chat. No se carga ningún tercero hasta que acepte.',
+        'cookie_decline': 'Rechazar', 'cookie_accept': 'Aceptar',
+        'privacy_label': 'Política de privacidad', 'call_label': 'Llamar',
+        'blog_cta_h': '¿Lo necesita para su proyecto?',
+        'blog_cta_p': 'Envíenos voltaje, potencia, cantidad y mercado. Respondemos en 1 hora en horario de China.',
+        'blog_cta_btn': 'Pedir presupuesto a CHUGAO',
+        'ds_btn': 'Imprimir / guardar ficha',
+        'filter_h': 'Buscar modelo', 'filter_all': 'Todos', 'filter_low': 'Menos de 100W',
+        'filter_mid': '100-299W', 'filter_high': '300W+', 'filter_ph': 'Escriba un modelo, p. ej. CGB-100W',
+    },
+    'pt': {
+        'cookie_text': 'Usamos cookies para estatísticas anónimas e chat. Nenhum terceiro é carregado até aceitar.',
+        'cookie_decline': 'Recusar', 'cookie_accept': 'Aceitar',
+        'privacy_label': 'Política de privacidade', 'call_label': 'Ligar',
+        'blog_cta_h': 'Precisa disto para o seu projeto?',
+        'blog_cta_p': 'Envie tensão, potência, quantidade e mercado. Respondemos em 1 hora no horário da China.',
+        'blog_cta_btn': 'Pedir orçamento à CHUGAO',
+        'ds_btn': 'Imprimir / guardar ficha',
+        'filter_h': 'Encontrar modelo', 'filter_all': 'Todos', 'filter_low': 'Menos de 100W',
+        'filter_mid': '100-299W', 'filter_high': '300W+', 'filter_ph': 'Escreva um modelo, ex. CGB-100W',
+    },
+    'ru': {
+        'cookie_text': 'Мы используем cookie для анонимной статистики и чата. Сторонние сервисы загружаются только после согласия.',
+        'cookie_decline': 'Отклонить', 'cookie_accept': 'Принять',
+        'privacy_label': 'Политика конфиденциальности', 'call_label': 'Позвонить',
+        'blog_cta_h': 'Нужно это для вашего проекта?',
+        'blog_cta_p': 'Пришлите напряжение, мощность, количество и рынок. Отвечаем в течение 1 часа по Китаю.',
+        'blog_cta_btn': 'Запросить цену у CHUGAO',
+        'ds_btn': 'Печать / сохранить спецификацию',
+        'filter_h': 'Найти модель', 'filter_all': 'Все', 'filter_low': 'До 100 Вт',
+        'filter_mid': '100-299 Вт', 'filter_high': '300 Вт+', 'filter_ph': 'Введите модель, напр. CGB-100W',
+    },
+    'fr': {
+        'cookie_text': 'Nous utilisons des cookies pour des statistiques anonymes et le chat. Aucun tiers ne se charge avant acceptation.',
+        'cookie_decline': 'Refuser', 'cookie_accept': 'Accepter',
+        'privacy_label': 'Politique de confidentialité', 'call_label': 'Appeler',
+        'blog_cta_h': 'Vous en avez besoin pour votre projet ?',
+        'blog_cta_p': 'Envoyez tension, puissance, quantité et marché. Nous répondons sous 1 heure aux heures de Chine.',
+        'blog_cta_btn': 'Demander un devis à CHUGAO',
+        'ds_btn': 'Imprimer / enregistrer la fiche',
+        'filter_h': 'Trouver un modèle', 'filter_all': 'Tous', 'filter_low': 'Moins de 100W',
+        'filter_mid': '100-299W', 'filter_high': '300W+', 'filter_ph': 'Saisissez un modèle, ex. CGB-100W',
+    },
+    'de': {
+        'cookie_text': 'Wir verwenden Cookies für anonyme Statistiken und Chat. Drittanbieter laden erst nach Ihrer Zustimmung.',
+        'cookie_decline': 'Ablehnen', 'cookie_accept': 'Akzeptieren',
+        'privacy_label': 'Datenschutzerklärung', 'call_label': 'Anrufen',
+        'blog_cta_h': 'Brauchen Sie das für Ihr Projekt?',
+        'blog_cta_p': 'Senden Sie Spannung, Leistung, Menge und Zielmarkt. Wir antworten innerhalb 1 Stunde zu China-Zeit.',
+        'blog_cta_btn': 'Angebot von CHUGAO anfragen',
+        'ds_btn': 'Datenblatt drucken / speichern',
+        'filter_h': 'Modell finden', 'filter_all': 'Alle', 'filter_low': 'Unter 100W',
+        'filter_mid': '100-299W', 'filter_high': '300W+', 'filter_ph': 'Modell eingeben, z. B. CGB-100W',
+    },
+    'ar': {
+        'cookie_text': 'نستخدم ملفات تعريف الارتباط للإحصاءات المجهولة والدردشة. لا يُحمّل أي طرف ثالث قبل موافقتك.',
+        'cookie_decline': 'رفض', 'cookie_accept': 'قبول',
+        'privacy_label': 'سياسة الخصوصية', 'call_label': 'اتصال',
+        'blog_cta_h': 'هل تحتاج هذا لمشروعك؟',
+        'blog_cta_p': 'أرسل الجهد والقدرة والكمية والسوق المستهدف. نرد خلال ساعة واحدة بتوقيت الصين.',
+        'blog_cta_btn': 'اطلب عرض سعر من CHUGAO',
+        'ds_btn': 'طباعة / حفظ ورقة المواصفات',
+        'filter_h': 'ابحث عن طراز', 'filter_all': 'الكل', 'filter_low': 'أقل من 100 واط',
+        'filter_mid': '100-299 واط', 'filter_high': '300 واط+', 'filter_ph': 'اكتب طرازاً، مثلاً CGB-100W',
+    },
+    'ja': {
+        'cookie_text': '匿名統計とチャットのため Cookie を使用します。同意されるまで第三者サービスは読み込みません。',
+        'cookie_decline': '拒否', 'cookie_accept': '同意する',
+        'privacy_label': 'プライバシーポリシー', 'call_label': '電話',
+        'blog_cta_h': 'この製品が必要ですか？',
+        'blog_cta_p': '電圧、容量、数量、対象市場をお送りください。中国時間の営業時間内に1時間で返信します。',
+        'blog_cta_btn': 'CHUGAO に見積を依頼',
+        'ds_btn': '仕様書を印刷 / 保存',
+        'filter_h': '型番を探す', 'filter_all': 'すべて', 'filter_low': '100W 未満',
+        'filter_mid': '100-299W', 'filter_high': '300W 以上', 'filter_ph': '型番を入力（例：CGB-100W）',
+    },
+    'ko': {
+        'cookie_text': '익명 통계와 채팅을 위해 쿠키를 사용합니다. 동의 전에는 제3자 서비스를 불러오지 않습니다.',
+        'cookie_decline': '거부', 'cookie_accept': '동의',
+        'privacy_label': '개인정보 처리방침', 'call_label': '전화',
+        'blog_cta_h': '프로젝트에 이 제품이 필요하신가요?',
+        'blog_cta_p': '전압, 출력, 수량, 대상 시장을 보내주세요. 중국 근무시간 내 1시간 안에 답변합니다.',
+        'blog_cta_btn': 'CHUGAO에 견적 요청',
+        'ds_btn': '사양서 인쇄 / 저장',
+        'filter_h': '모델 찾기', 'filter_all': '전체', 'filter_low': '100W 미만',
+        'filter_mid': '100-299W', 'filter_high': '300W 이상', 'filter_ph': '모델 입력, 예: CGB-100W',
+    },
+    'it': {
+        'cookie_text': 'Usiamo cookie per statistiche anonime e chat. Nessun terzo viene caricato prima dell accordo.',
+        'cookie_decline': 'Rifiuta', 'cookie_accept': 'Accetta',
+        'privacy_label': 'Privacy policy', 'call_label': 'Chiama',
+        'blog_cta_h': 'Serve per il tuo progetto?',
+        'blog_cta_p': 'Invia tensione, potenza, quantità e mercato. Rispondiamo entro 1 ora negli orari cinesi.',
+        'blog_cta_btn': 'Chiedi un preventivo a CHUGAO',
+        'ds_btn': 'Stampa / salva scheda tecnica',
+        'filter_h': 'Trova un modello', 'filter_all': 'Tutti', 'filter_low': 'Sotto 100W',
+        'filter_mid': '100-299W', 'filter_high': '300W+', 'filter_ph': 'Digita un modello, es. CGB-100W',
+    },
+}
+
+
+def cv(lang, key):
+    return CONVERSION_TEXT.get(lang, CONVERSION_TEXT['en']).get(key, CONVERSION_TEXT['en'][key])
+
+
+def strip_div_by_id(html, div_id):
+    m = re.search(r'<div[^>]*\bid="' + re.escape(div_id) + r'"[^>]*>', html)
+    if not m:
+        return html
+    start = m.start()
+    pos = m.end()
+    depth = 1
+    while pos < len(html):
+        nxt = re.search(r'<div\b|</div>', html[pos:])
+        if not nxt:
+            return html
+        token = nxt.group(0)
+        abs_pos = pos + nxt.start()
+        if token == '<div':
+            depth += 1
+            pos = pos + nxt.end()
+        else:
+            depth -= 1
+            pos = pos + nxt.end()
+            if depth == 0:
+                return html[:start] + html[pos:]
+    return html
+
+
+def normalize_gtag(html):
+    """One consent stub per page; the GA4 manager script is loaded by the
+    consent runtime only after the visitor accepts."""
+    html = html.replace('<script async src="https://www.googletagmanager.com/gtag/js?id=G-NV6VNJQ8MY"></script>', '')
+    marker = '<!-- Google tag (gtag.js) - GA4 -->'
+    while True:
+        i = html.find(marker)
+        if i == -1:
+            break
+        s = html.find('<script>', i)
+        e = html.find('</script>', s) if s != -1 else -1
+        if s == -1 or e == -1:
+            break
+        html = html[:i] + html[e + len('</script>'):]
+    if 'window.dataLayer=window.dataLayer||[]' not in html and 'window.dataLayer = window.dataLayer || []' not in html:
+        stub = ('<!-- Google tag (gtag.js) - consent-gated -->\n'
+                '<script>\n'
+                'window.dataLayer=window.dataLayer||[];\n'
+                "function gtag(){dataLayer.push(arguments);}\n"
+                "gtag('consent','default',{'ad_storage':'denied','analytics_storage':'denied',"
+                "'ad_user_data':'denied','ad_personalization':'denied'});\n"
+                "gtag('js',new Date());\n"
+                '</script>\n')
+        html = re.sub(r'(</head>)', lambda m: stub + m.group(1), html, count=1)
+    return html
+
+
+def strip_legacy_cookie_logic(html):
+    marker = '// ---- P1-6: GA4 Cookie consent banner (GDPR) ----'
+    while True:
+        i = html.find(marker)
+        if i == -1:
+            break
+        e = html.find('\n})();', i)
+        if e == -1:
+            break
+        html = html[:i] + html[e + 1:]
+    return html
+
+
+def inject_privacy_body(html, name, lang):
+    if name != 'privacy':
+        return html
+    body = PRIVACY_BODY.get(lang, PRIVACY_BODY['en'])
+    return html.replace('<!--PRIVACY_BODY-->', body, 1)
+
+
+def set_privacy_meta(html, name, lang):
+    if name != 'privacy':
+        return html
+    m = PRIVACY_META.get(lang, PRIVACY_META['en'])
+    title = m['title'].replace('"', '&quot;')
+    desc = m['desc'].replace('"', '&quot;')
+    html = re.sub(r'<title>.*?</title>', lambda x: '<title>' + title + '</title>', html, count=1, flags=re.S)
+    html = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda x: x.group(1) + desc + x.group(2), html, count=1)
+    html = re.sub(r'(<meta property="og:title" content=")[^"]*(")', lambda x: x.group(1) + title + x.group(2), html, count=1)
+    html = re.sub(r'(<meta property="og:description" content=")[^"]*(")', lambda x: x.group(1) + desc + x.group(2), html, count=1)
+    return html
+
+
+def inject_support_links(html, lang):
+    fi = html.find('</footer>')
+    if fi == -1:
+        return html
+    cs = html.rfind('<div class="fc">', 0, fi)
+    if cs == -1:
+        return html
+    ce = html.find('</div>', cs)
+    if ce == -1 or ce > fi:
+        return html
+    col = html[cs:ce]
+    add = ''
+    if 'tel:+8618933373873' not in col:
+        add += '<a href="tel:+8618933373873">+86 189 3337 3873</a>'
+    if '/privacy/' not in col:
+        add += '<a href="/privacy/">' + cv(lang, 'privacy_label') + '</a>'
+    if not add:
+        return html
+    return html[:ce] + add + html[ce:]
+
+
+def inject_blog_cta(html, name, lang):
+    if not name.startswith('blog-') or 'article-cta' in html:
+        return html
+    cta = ('<section class="article-cta"><h2>' + cv(lang, 'blog_cta_h') + '</h2>'
+           '<p>' + cv(lang, 'blog_cta_p') + '</p>'
+           '<div class="article-cta-btns"><a class="btn-p" href="/#inquiry">'
+           + cv(lang, 'blog_cta_btn') + '</a>'
+           '<a class="btn-s" href="https://wa.me/8618933373873" target="_blank" rel="noopener noreferrer">WhatsApp</a>'
+           '</div></section>')
+    i = html.rfind('</main>')
+    if i == -1:
+        return html
+    return html[:i] + cta + html[i:]
+
+
+def inject_datasheet_button(html, name, lang):
+    if not name.startswith('products/') or 'ds-print' in html:
+        return html
+    btn = ('<p class="ds-print"><button type="button" onclick="window.print()">'
+           + cv(lang, 'ds_btn') + '</button></p>')
+    i = html.rfind('</main>')
+    if i == -1:
+        return html
+    return html[:i] + btn + html[i:]
+
+
+def inject_model_filter(html, name, lang):
+    if name != 'index' or 'sku-filter' in html:
+        return html
+    bar = ('<div class="sku-filter" id="skuFilter"><label for="skuSearch">'
+           + cv(lang, 'filter_h') + '</label><input id="skuSearch" type="search" placeholder="'
+           + cv(lang, 'filter_ph') + '"><div class="sku-bands">'
+           '<button type="button" data-band="all" class="active">' + cv(lang, 'filter_all') + '</button>'
+           '<button type="button" data-band="low">' + cv(lang, 'filter_low') + '</button>'
+           '<button type="button" data-band="mid">' + cv(lang, 'filter_mid') + '</button>'
+           '<button type="button" data-band="high">' + cv(lang, 'filter_high') + '</button>'
+           '</div></div>')
+    marker = '<section id="products"'
+    i = html.find(marker)
+    if i == -1:
+        return html
+    html = html[:i] + bar + html[i:]
+    js = ("""<script>
+(function(){
+  var root=document.getElementById('skuFilter'); if(!root) return;
+  var input=document.getElementById('skuSearch');
+  var btns=root.querySelectorAll('[data-band]');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.pml .pm'));
+  var band='all';
+  chips.forEach(function(a){
+    var m=(a.textContent||'').match(/(\\d+)\\s*W/i);
+    var w=m?parseInt(m[1],10):0;
+    a.dataset.band=w<100?'low':(w<300?'mid':'high');
+  });
+  function apply(){
+    var q=(input.value||'').trim().toLowerCase();
+    chips.forEach(function(a){
+      var okBand=band==='all'||a.dataset.band===band;
+      var okText=!q||(a.textContent||'').toLowerCase().indexOf(q)!==-1;
+      a.style.display=(okBand&&okText)?'':'none';
+    });
+  }
+  input.addEventListener('input',apply);
+  btns.forEach(function(b){b.addEventListener('click',function(){
+    btns.forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); band=b.getAttribute('data-band'); apply();
+  })});
+})();
+</script>""")
+    i = html.rfind('</body>')
+    if i == -1:
+        return html
+    return html[:i] + js + html[i:]
+
+
+CONSENT_RUNTIME = """<div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <div class="cb-inner"><p class="cb-text">__COOKIE_TEXT__</p><div class="cb-btns">
+  <button id="cookie-decline" class="cb-btn cb-decline" type="button">__DECLINE__</button>
+  <button id="cookie-accept" class="cb-btn cb-accept" type="button">__ACCEPT__</button>
+  </div></div>
+</div>
+<script>
+(function(){
+  var KEY='chugao_cookie_consent', applied=false;
+  function read(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function save(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  function banner(){return document.getElementById('cookie-banner')}
+  function show(){var b=banner();if(b)b.classList.add('show')}
+  function hide(){var b=banner();if(b)b.classList.remove('show')}
+  function loadThirdParty(){
+    if(!document.getElementById('ga4-manager')){
+      var s=document.createElement('script'); s.id='ga4-manager'; s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id=G-NV6VNJQ8MY';
+      document.head.appendChild(s);
+    }
+    var k=document.getElementById('knocket-pending');
+    if(k&&!document.getElementById('knocket-live')){
+      var q=document.createElement('script'); q.id='knocket-live'; q.async=true;
+      try{q.src=JSON.parse(k.textContent||'{}').src||''}catch(e){q.src=''}
+      if(q.src) document.body.appendChild(q);
+    }
+  }
+  function grant(){
+    if(applied)return; applied=true;
+    if(typeof window.gtag==='function'){
+      window.gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted',
+        'ad_user_data':'granted','ad_personalization':'granted'});
+      window.gtag('config','G-NV6VNJQ8MY');
+    }
+    loadThirdParty();
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    var c=read();
+    if(c==='accepted'){grant();hide()}
+    else if(c==='declined'){hide()}
+    else show();
+    var a=document.getElementById('cookie-accept'), d=document.getElementById('cookie-decline');
+    if(a)a.addEventListener('click',function(){save('accepted');grant();hide()});
+    if(d)d.addEventListener('click',function(){save('declined');hide()});
+  });
+})();
+</script>
+"""
+
+
+
+def inject_cgs_body(html, name, lang):
+    if name == CGS_LINE_KEY:
+        body = cgs_line_body(lang)
+    elif name in CGS_SKU_KEYS:
+        body = cgs_sku_body(CGS_SKU_KEYS[name], lang)
+    else:
+        return html
+    return re.sub(r'<main id="main".*?</main>', lambda m: body, html, count=1, flags=re.S)
+
+
+def inject_cgs_footer(html, lang):
+    fi = html.find('</footer>')
+    if fi == -1:
+        return html
+    fs = html.rfind('<footer', 0, fi)
+    cs = html.find('<div class="fc">', fs)
+    if cs == -1 or cs > fi:
+        return html
+    ce = html.find('</div>', cs)
+    col = html[cs:ce]
+    if '/products/cgs/' in col:
+        return html
+    label = CGS_TXT.get(lang, CGS_TXT['en'])['nav']
+    return html[:ce] + '<a href="/products/cgs/">' + label + '</a>' + html[ce:]
+
+
+def inject_cgs_home_promo(html, name, lang):
+    if name != 'index' or '/products/cgs/' in html:
+        return html
+    t = CGS_TXT.get(lang, CGS_TXT['en'])
+    promo = ('<div class="c"><div class="proof-strip"><div><strong>'
+             + t['nav'] + '</strong><p>' + t['intro'] + '</p></div>'
+             '<a class="btn-p" href="/products/cgs/">' + t['nav'] + '</a></div></div>')
+    i = html.find('<section id="products"')
+    if i == -1:
+        return html
+    return html[:i] + promo + html[i:]
+
+def inject_consent_runtime(html, lang):
+    html = strip_div_by_id(html, 'cookie-banner')
+    runtime = (CONSENT_RUNTIME
+               .replace('__COOKIE_TEXT__', cv(lang, 'cookie_text'))
+               .replace('__DECLINE__', cv(lang, 'cookie_decline'))
+               .replace('__ACCEPT__', cv(lang, 'cookie_accept')))
+    i = html.rfind('</body>')
+    if i == -1:
+        return html
+    return html[:i] + runtime + html[i:]
+
 def out_path(page_base, lang):
     if page_base == '/':
         return 'index.html' if lang == 'en' else f'{lang}/index.html'
@@ -465,6 +882,7 @@ def build_page(rel_html, T, META):
     src_path = os.path.join(SRC, rel_html)
     with open(src_path, encoding='utf-8') as f:
         raw = f.read()
+    raw = normalize_gtag(raw)
     name = rel_html[:-5]
     fan_out = name in LOCALIZED
     target_langs = LANGS if fan_out else ['en']
@@ -473,6 +891,14 @@ def build_page(rel_html, T, META):
     for lang in target_langs:
         html = translate(raw, T, lang)
         html = apply_translations(html, lang)
+        html = strip_legacy_cookie_logic(html)
+        html = inject_privacy_body(html, name, lang)
+        html = set_privacy_meta(html, name, lang)
+        html = inject_support_links(html, lang)
+        html = inject_cgs_footer(html, lang)
+        html = inject_cgs_home_promo(html, name, lang)
+        html = inject_datasheet_button(html, name, lang)
+        html = inject_model_filter(html, name, lang)
         html = apply_heading_overrides(html, name, lang)
         # Native-translated article bodies for the 3 newest Field Notes posts
         # (blog-6/7/8). Their English source is fanned out to every language,
@@ -483,6 +909,8 @@ def build_page(rel_html, T, META):
         if name in BLOG_BODY.get(lang, {}):
             html = re.sub(r'<main class="article">.*?</main>',
                           BLOG_BODY[lang][name], html, count=1, flags=re.S)
+        html = inject_cgs_body(html, name, lang)
+        html = inject_blog_cta(html, name, lang)
         html = set_html_lang(html, BCP[lang])
         if name == 'index':
             html = set_title_desc(html, META, lang)
@@ -490,6 +918,8 @@ def build_page(rel_html, T, META):
             # P1-3: localize blog <title>/description for the 6 full SUBTR langs
             # (es/pt/ru/fr/de/ar). en + zh/ja/ko/it keep the English template text.
             html = set_title_desc(html, BLOG_META[name], lang)
+        elif name in CGS_META and lang in CGS_META[name]:
+            html = set_title_desc(html, CGS_META[name], lang)
         elif name in PAGE_META and lang in PAGE_META[name]:
             # Buyer-intent TDK for the 4 product-line pages (en + 6 market langs).
             html = set_title_desc(html, PAGE_META[name], lang)
@@ -515,6 +945,7 @@ def build_page(rel_html, T, META):
         html = trim_meta(html)
         html = wrap_spec_tables(html)
         html = inject_knocket(html, name)
+        html = inject_consent_runtime(html, lang)
         out_rel = out_path(url, lang)
         out_abs = os.path.join(REPO, out_rel)
         os.makedirs(os.path.dirname(out_abs), exist_ok=True)

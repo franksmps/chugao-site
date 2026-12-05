@@ -46,6 +46,7 @@ var KEYS = [
 var T = {};
 
 T.en = {
+  inq_consent:"I agree to the privacy policy and consent to being contacted about this inquiry. *", f_privacy:"Privacy policy", inq_consent_needed:"Please tick the privacy consent box before sending.", inq_fallback:"Submission channel unavailable. Your message has been copied - send it via WhatsApp or paste it into an email.",
   n_h:"Home",n_a:"About",n_p:"Products",n_s:"Specs",n_w:"Why Us",n_b:"News",n_f:"FAQ",n_c:"Contact",
   h_badge:"Zhongshan factory since 2008",
   h_title:"LED switching power supplies, made in China",
@@ -105,7 +106,7 @@ T.en = {
   faq6_a:"Stock: 3-7 days. OEM: 25-30 days. Sample: 5 days, charged + shipping, refunded on bulk order.",
   cta_title:"Send a quote request",cta_sub:"Send specs, quantity, destination port. We reply in 1 hour.",
   cta_btn_c:"Send inquiry",cta_btn_w:"WhatsApp us",cta_btn_e:"Email us",
-  inq_title:"Inquiry form",inq_sub:"6 fields. We reply in 1 hour during GMT+8 business hours.",
+  inq_title:"Inquiry form",inq_sub:"7 fields. We reply within 1 hour during GMT+8 business hours (Mon-Sat 8:00-18:00).",
   inq_ok:"Sent. We reply within 1 hour during business hours.",
   inq_name:"Your name *",inq_email:"Email *",inq_phone:"Phone / WhatsApp",inq_company:"Company",
   inq_product:"Product *",inq_sel:"Pick a line",
@@ -180,6 +181,7 @@ T.en = {
 };
 
 T.zh = {
+  inq_consent:"我已阅读隐私政策，并同意就本次询盘与我联系。*", f_privacy:"隐私政策", inq_consent_needed:"请先勾选隐私同意后再发送。", inq_fallback:"提交通道暂不可用，内容已复制，请通过 WhatsApp 发送或粘贴到邮件中。",
   n_h:"首页",n_a:"关于",n_p:"产品",n_s:"规格",n_w:"优势",n_b:"资讯",n_f:"常见问题",n_c:"联系",
   h_badge:"中山工厂,2008 年起",
   h_title:"LED 开关电源,中山制造",
@@ -239,7 +241,7 @@ T.zh = {
   faq6_a:"现货 3-7 天。OEM 25-30 天。样品 5 天,收样品费 + 运费,大单退回。",
   cta_title:"发询价",cta_sub:"发规格、数量、目的港。1 小时内回。",
   cta_btn_c:"发询价单",cta_btn_w:"WhatsApp",cta_btn_e:"发邮件",
-  inq_title:"询价单",inq_sub:"6 个字段。中国工作时间(GMT+8)1 小时内回。",
+  inq_title:"询价单",inq_sub:"7 个字段。GMT+8 工作时间（周一至周六 8:00-18:00）1 小时内回复。",
   inq_ok:"已发,工作时间 1 小时内回。",
   inq_name:"您的姓名 *",inq_email:"邮箱 *",inq_phone:"电话 / WhatsApp",inq_company:"公司名",
   inq_product:"产品 *",inq_sel:"选产品线",
@@ -320,6 +322,7 @@ T.zh = {
 };
 
 T.es = {
+  inq_consent:"Acepto la política de privacidad y consiento que me contacten sobre esta consulta. *", f_privacy:"Política de privacidad", inq_consent_needed:"Marque la casilla de consentimiento antes de enviar.", inq_fallback:"El canal de envío no está disponible. El mensaje se ha copiado: envíelo por WhatsApp o péguelo en un correo.",
   n_h:"Inicio",
   n_a:"Sobre nosotros",
   n_p:"Productos",
@@ -432,7 +435,7 @@ T.es = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"Envíanos un email",
   inq_title:"Formulario de consulta",
-  inq_sub:"6 campos. Respondemos en 1 hora en horario laboral (GMT+8).",
+  inq_sub:"7 campos. Respondemos en 1 hora durante el horario laboral GMT+8 (lun-sáb 8:00-18:00).",
   inq_ok:"Enviado. Respondemos en 1 hora en horario laboral.",
   inq_name:"Tu nombre *",
   inq_email:"Email *",
@@ -500,6 +503,7 @@ T.es = {
 };
 
 T.fr = {
+  inq_consent:"J'accepte la politique de confidentialité et consens à être contacté au sujet de cette demande. *", f_privacy:"Politique de confidentialité", inq_consent_needed:"Veuillez cocher la case de consentement avant d'envoyer.", inq_fallback:"Canal d'envoi indisponible. Votre message a été copié : envoyez-le via WhatsApp ou collez-le dans un e-mail.",
   n_h:"Accueil",
   n_a:"À propos",
   n_p:"Produits",
@@ -612,7 +616,7 @@ T.fr = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"Envoyez-nous un email",
   inq_title:"Formulaire de demande",
-  inq_sub:"6 champs. Réponse en 1 heure aux heures de bureau (GMT+8).",
+  inq_sub:"7 champs. Réponse en 1 heure pendant les heures de bureau GMT+8 (lun-sam 8:00-18:00).",
   inq_ok:"Envoyé. Réponse en 1 heure aux heures de bureau.",
   inq_name:"Votre nom *",
   inq_email:"Email *",
@@ -680,6 +684,7 @@ T.fr = {
 };
 
 T.de = {
+  inq_consent:"Ich stimme der Datenschutzerklärung zu und willige ein, zu dieser Anfrage kontaktiert zu werden. *", f_privacy:"Datenschutzerklärung", inq_consent_needed:"Bitte aktivieren Sie das Zustimmungsfeld vor dem Senden.", inq_fallback:"Übertragungskanal nicht verfügbar. Ihre Nachricht wurde kopiert – senden Sie sie per WhatsApp oder fügen Sie sie in eine E-Mail ein.",
   n_h:"Start",
   n_a:"Über uns",
   n_p:"Produkte",
@@ -792,7 +797,7 @@ T.de = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"E-Mail senden",
   inq_title:"Anfrageformular",
-  inq_sub:"6 Felder. Antwort in 1 Stunde während der Geschäftszeiten (GMT+8).",
+  inq_sub:"7 Felder. Antwort innerhalb 1 Stunde während der Geschäftszeiten GMT+8 (Mo-Sa 8:00-18:00).",
   inq_ok:"Gesendet. Antwort innerhalb 1 Stunde während der Geschäftszeiten.",
   inq_name:"Ihr Name *",
   inq_email:"E-Mail *",
@@ -860,6 +865,7 @@ T.de = {
 };
 
 T.pt = {
+  inq_consent:"Concordo com a política de privacidade e consinto em ser contactado sobre este pedido. *", f_privacy:"Política de privacidade", inq_consent_needed:"Assinale a caixa de consentimento antes de enviar.", inq_fallback:"Canal de envio indisponível. A mensagem foi copiada: envie por WhatsApp ou cole num e-mail.",
   n_h:"Início",
   n_a:"Sobre",
   n_p:"Produtos",
@@ -972,7 +978,7 @@ T.pt = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"Envie um e-mail",
   inq_title:"Formulário de consulta",
-  inq_sub:"6 campos. Respondemos em 1 hora no horário comercial (GMT+8).",
+  inq_sub:"7 campos. Respondemos em 1 hora durante o horário comercial GMT+8 (seg-sáb 8:00-18:00).",
   inq_ok:"Enviado. Respondemos em 1 hora no horário comercial.",
   inq_name:"Seu nome *",
   inq_email:"E-mail *",
@@ -1040,6 +1046,7 @@ T.pt = {
 };
 
 T.ru = {
+  inq_consent:"Я согласен с политикой конфиденциальности и даю согласие на связь по этому запросу. *", f_privacy:"Политика конфиденциальности", inq_consent_needed:"Перед отправкой отметьте поле согласия.", inq_fallback:"Канал отправки недоступен. Сообщение скопировано — отправьте через WhatsApp или вставьте в письмо.",
   n_h:"Главная",
   n_a:"О нас",
   n_p:"Продукция",
@@ -1152,7 +1159,7 @@ T.ru = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"Напишите нам",
   inq_title:"Форма запроса",
-  inq_sub:"6 полей. Ответ за 1 час в рабочее время (GMT+8).",
+  inq_sub:"7 полей. Ответ в течение 1 часа в рабочее время GMT+8 (пн-сб 8:00-18:00).",
   inq_ok:"Отправлено. Ответим за 1 час в рабочее время.",
   inq_name:"Ваше имя *",
   inq_email:"Email *",
@@ -1220,6 +1227,7 @@ T.ru = {
 };
 
 T.ja = {
+  inq_consent:"プライバシーポリシーに同意し、このお問い合わせに関する連絡に同意します。*", f_privacy:"プライバシーポリシー", inq_consent_needed:"送信前に同意チェックボックスを選択してください。", inq_fallback:"送信チャネルが利用できません。内容をコピーしましたので、WhatsApp で送るかメールに貼り付けてください。",
   n_h:"ホーム",
   n_a:"会社概要",
   n_p:"製品",
@@ -1332,7 +1340,7 @@ T.ja = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"メールする",
   inq_title:"問い合わせフォーム",
-  inq_sub:"6 項目。営業時間 (GMT+8) 中は 1 時間以内に返信。",
+  inq_sub:"7 項目。GMT+8 営業時間（月〜土 8:00-18:00）内に 1 時間で返信します。",
   inq_ok:"送信しました。営業時間内に 1 時間以内に返信します。",
   inq_name:"お名前 *",
   inq_email:"メール *",
@@ -1400,6 +1408,7 @@ T.ja = {
 };
 
 T.ko = {
+  inq_consent:"개인정보 처리방침에 동의하며 본 문의 관련 연락에 동의합니다. *", f_privacy:"개인정보 처리방침", inq_consent_needed:"보내기 전에 동의 확인란을 선택해 주세요.", inq_fallback:"전송 채널을 사용할 수 없습니다. 내용이 복사되었습니다. WhatsApp으로 보내거나 이메일에 붙여넣어 주세요.",
   n_h:"홈",
   n_a:"회사 소개",
   n_p:"제품",
@@ -1512,7 +1521,7 @@ T.ko = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"이메일 보내기",
   inq_title:"문의 양식",
-  inq_sub:"6 개 항목. 영업 시간 (GMT+8) 중 1 시간 내 답변.",
+  inq_sub:"7개 항목. GMT+8 영업시간(월~토 8:00-18:00) 내 1시간 이내 회신합니다.",
   inq_ok:"보냈습니다. 영업 시간 내 1 시간 안에 답변드립니다.",
   inq_name:"이름 *",
   inq_email:"이메일 *",
@@ -1580,6 +1589,7 @@ T.ko = {
 };
 
 T.ar = {
+  inq_consent:"أوافق على سياسة الخصوصية وأسمح بالتواصل معي بخصوص هذا الاستفسار. *", f_privacy:"سياسة الخصوصية", inq_consent_needed:"يرجى تحديد مربع الموافقة قبل الإرسال.", inq_fallback:"قناة الإرسال غير متاحة. تم نسخ الرسالة، أرسلها عبر WhatsApp أو الصقها في بريد إلكتروني.",
   n_h:"الرئيسية",
   n_a:"من نحن",
   n_p:"المنتجات",
@@ -1692,7 +1702,7 @@ T.ar = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"أرسل بريدًا",
   inq_title:"نموذج الاستفسار",
-  inq_sub:"6 حقول. نرد خلال ساعة في ساعات العمل (GMT+8).",
+  inq_sub:"7 حقول. نرد خلال ساعة واحدة خلال ساعات العمل بتوقيت GMT+8 (الاثنين-السبت 8:00-18:00).",
   inq_ok:"أُرسل. نرد خلال ساعة في ساعات العمل.",
   inq_name:"الاسم *",
   inq_email:"البريد *",
@@ -1760,6 +1770,7 @@ T.ar = {
 };
 
 T.it = {
+  inq_consent:"Accetto la privacy policy e acconsento a essere contattato in merito a questa richiesta. *", f_privacy:"Privacy policy", inq_consent_needed:"Seleziona la casella di consenso prima di inviare.", inq_fallback:"Canale di invio non disponibile. Il messaggio è stato copiato: invialo via WhatsApp o incollalo in un'e-mail.",
   n_h:"Home",
   n_a:"Chi siamo",
   n_p:"Prodotti",
@@ -1872,7 +1883,7 @@ T.it = {
   cta_btn_w:"WhatsApp",
   cta_btn_e:"Invia email",
   inq_title:"Modulo richiesta",
-  inq_sub:"6 campi. Risposta in 1 ora durante l'orario di lavoro (GMT+8).",
+  inq_sub:"7 campi. Rispondiamo entro 1 ora durante l'orario lavorativo GMT+8 (lun-sab 8:00-18:00).",
   inq_ok:"Inviato. Risposta in 1 ora durante l'orario di lavoro.",
   inq_name:"Il tuo nome *",
   inq_email:"Email *",
@@ -2213,6 +2224,18 @@ function handleInquiry(e) {
   var submitBtn = form.querySelector('button[type="submit"]');
   var data = new FormData(form);
 
+  // GDPR: explicit consent is required before we process personal data.
+  var consentBox = form.querySelector('input[name="consent"]');
+  if (consentBox && !consentBox.checked) {
+    if (success) {
+      success.style.background = "#fef2f2"; success.style.color = "#991b1b";
+      success.textContent = tr("inq_consent_needed", "Please tick the privacy consent box before sending.");
+      success.classList.add("show");
+      setTimeout(function() { success.classList.remove("show"); }, 6000);
+    }
+    return false;
+  }
+
   // Honeypot: if the hidden field is filled, it is a bot. Pretend success, do nothing.
   if (data.get("_gotcha")) {
     form.reset();
@@ -2247,15 +2270,23 @@ function handleInquiry(e) {
     body += "Phone: " + (data.get("phone") || "") + "\n";
     body += "Company: " + (data.get("company") || "") + "\n";
     body += "Product: " + (data.get("product") || "") + "\n";
+    body += "Model: " + (data.get("model") || "") + "\n";
     body += "Quantity: " + (data.get("quantity") || "") + "\n";
     body += "Message: " + (data.get("message") || "") + "\n";
     body += "\nSent from: " + window.location.href;
-    var mailtoLink = "mailto:" + INQUIRY_EMAIL + "?subject=" + encodeURIComponent("New Product Inquiry - " + (data.get("product") || "General")) + "&body=" + encodeURIComponent(body);
+    var mailtoLink = "mailto:" + INQUIRY_EMAIL + "?subject=" + encodeURIComponent("New Product Inquiry - " + (data.get("model") || data.get("product") || "General")) + "&body=" + encodeURIComponent(body);
+    // Never lose a lead silently: copy the full text and offer a WhatsApp
+    // escape hatch with the inquiry pre-filled. The mail draft is only a
+    // secondary path (many visitors have no mail app configured).
+    try { fallbackCopySilent(body); } catch (e) {}
+    var waText = encodeURIComponent("New inquiry from CHUGAO website\n\n" + body);
     window.location.href = mailtoLink;
     if (success) {
-      success.textContent = tr("inq_mailto_note", "Email draft opened. Please press Send in your mail app, or use WhatsApp for instant contact.");
+      success.style.background = "#fffbeb"; success.style.color = "#92400e";
+      success.innerHTML = "<span>" + tr("inq_fallback", "Submission channel unavailable. Your message has been copied - send it via WhatsApp or paste it into an email.") +
+        "</span> <a href=\"https://wa.me/8618933373873?text=" + waText + "\" target=\"_blank\" rel=\"noopener noreferrer\" style=\"font-weight:700;text-decoration:underline\">WhatsApp</a>";
       success.classList.add("show");
-      setTimeout(function() { success.classList.remove("show"); }, 9000);
+      setTimeout(function() { success.classList.remove("show"); }, 20000);
     }
     if (typeof gtag !== "undefined") gtag("event", "inquiry_mailto");
     if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = submitLabel; }
@@ -2315,6 +2346,15 @@ function copyInquiry() {
     fallbackCopy(text);
   }
 }
+function fallbackCopySilent(text) {
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    try { navigator.clipboard.writeText(text); return; } catch (e) {}
+  }
+  var ta = document.createElement("textarea");
+  ta.value = text; document.body.appendChild(ta); ta.select();
+  try { document.execCommand("copy"); } catch (e) {}
+  document.body.removeChild(ta);
+}
 function fallbackCopy(text) {
   var ta = document.createElement("textarea");
   ta.value = text; document.body.appendChild(ta); ta.select();
@@ -2368,6 +2408,11 @@ function prefillInquiryProduct() {
     var m = q.match(/(?:^|&)product=([^&#]*)/);
     if (m) val = decodeURIComponent(m[1].replace(/\+/g, " "));
   } catch (e) { return; }
+  var modelMatch = q.match(/(?:^|&)model=([^&#]*)/);
+  var modelInput = document.getElementById("inq-model");
+  if (modelInput && modelMatch) {
+    try { modelInput.value = decodeURIComponent(modelMatch[1].replace(/\+/g, " ")); } catch (e) {}
+  }
   if (!val) return;
   for (var i = 0; i < sel.options.length; i++) {
     if (sel.options[i].value === val) {
@@ -2375,6 +2420,27 @@ function prefillInquiryProduct() {
       try { sel.dispatchEvent(new Event("change", { bubbles: true })); } catch (e2) {}
       break;
     }
+  }
+}
+
+function prefillWhatsAppLinks() {
+  var model = '';
+  var mi = document.getElementById('inq-model');
+  if (mi && mi.value) model = mi.value;
+  if (!model && /\/products\//.test(location.pathname)) {
+    var h1 = document.querySelector('h1');
+    if (h1) model = (h1.textContent || '').split('&mdash;')[0].split('|')[0].trim();
+  }
+  var links = document.querySelectorAll('a[href*="wa.me"]');
+  for (var i = 0; i < links.length; i++) {
+    var a = links[i];
+    if (a.getAttribute('data-wa-ready')) continue;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('text=') !== -1) { a.setAttribute('data-wa-ready', '1'); continue; }
+    var title = (document.title || 'CHUGAO').replace(/\s*\|\s*CHUGAO.*$/, '').trim();
+    var msg = 'Hi CHUGAO, I am interested in ' + title + (model ? ' - Model: ' + model : '') + '.';
+    a.setAttribute('href', href + (href.indexOf('?') === -1 ? '?' : '&') + 'text=' + encodeURIComponent(msg));
+    a.setAttribute('data-wa-ready', '1');
   }
 }
 
@@ -2395,6 +2461,7 @@ document.addEventListener("DOMContentLoaded", function() {
   if (SUPPORTED.indexOf(lang) === -1) lang = "en";
   setLang(lang);
   prefillInquiryProduct();
+  prefillWhatsAppLinks();
   observeFadeUp();
   if (DEBUG) console.log("[CHUGAO] Site initialized, language: " + lang);
 });

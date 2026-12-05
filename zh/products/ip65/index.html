@@ -40,6 +40,13 @@
 <link rel="icon" type="image/png" href="/logo.png">
 <link rel="stylesheet" href="/style.css?v=11">
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<!-- Google tag (gtag.js) - consent-gated -->
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{'ad_storage':'denied','analytics_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
+gtag('js',new Date());
+</script>
 <script type="application/ld+json" id="jsonld-breadcrumb">
 {"@context":"https://schema.org","@type":"BreadcrumbList","inLanguage":"zh-CN","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://www.chugaopower.com/zh/"},{"@type":"ListItem","position":2,"name":"IP65 防雨 LED 驱动电源（100-600W）","item":"https://www.chugaopower.com/zh/products/ip65/"}]}
 </script>
@@ -122,8 +129,8 @@
 <p>四条产品线覆盖大多数低压 LED 应用。按功率、防护等级和输入电压范围选择。</p>
 <div class="table-scroll" tabindex="0">
 <table class="spec-table">
-<tr><th>Line</th><th>LED 适配器（5-200W）</th><th>室内 LED 驱动电源（50-400W）</th><th>IP67 防水 LED 驱动电源（10-400W）</th><th>IP65 防雨 LED 驱动电源（100-600W）</th></tr>
-<tr><th>功率范围</th><td>5W - 200W</td><td>50W - 400W</td><td>10W - 400W</td><td>100W - 600W</td></tr><tr><th>防护等级</th><td>IP20 (indoor)</td><td>IP20</td><td>IP67 / IP68</td><td>IP65</td></tr><tr><th>输入电压</th><td>AC 100-240V universal</td><td>AC 190-264V</td><td>AC 90-305V</td><td>AC 190-264V</td></tr><tr><th>输出电压</th><td>DC 12/24/36/48V</td><td>DC 12/24V</td><td>DC 12/24V</td><td>DC 12/24V</td></tr></table>
+<tr><th>Line</th><th>LED 适配器（5-200W）</th><th>室内 LED 驱动电源（50-400W）</th><th>IP67 防水 LED 驱动电源（10-400W）</th><th>IP65 防雨 LED 驱动电源（100-600W）</th><th>CGS Slim LED Drivers (24-200W)</th></tr>
+<tr><th>功率范围</th><td>5W - 200W</td><td>50W - 400W</td><td>10W - 400W</td><td>100W - 600W</td><td>24W - 200W</td></tr><tr><th>防护等级</th><td>IP20 (indoor)</td><td>IP20</td><td>IP67 / IP68</td><td>IP65</td><td>IP20</td></tr><tr><th>输入电压</th><td>AC 100-240V universal</td><td>AC 190-264V</td><td>AC 90-305V</td><td>AC 190-264V</td><td>AC 190-240V</td></tr><tr><th>输出电压</th><td>DC 12/24/36/48V</td><td>DC 12/24V</td><td>DC 12/24V</td><td>DC 12/24V</td><td>DC 12/24V</td></tr></table>
 </div>
 <h2>制造与质量控制</h2>
 <p>生产由四条专线完成，先经 SMT 贴片与波峰焊，再在自有灌胶与外壳产线收尾。每块驱动电源都经过来料检验与自动化 ICT，并在包装前完成 48 小时高温满载老化。产线上我们检测输出电压、纹波、效率，以及四项保护功能——过压、过流、过温与短路——确保不良品在到达您之前被拦截。</p>
@@ -144,15 +151,62 @@
 
 
 <h2>楚高其他产品线</h2>
-<div class="bg" style="margin-top:24px"><a class="bc" href="/products/adapters/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-adapter.avif"><img src="/images/product-adapter.webp" alt="LED 适配器（5-200W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>LED 适配器（5-200W）</h3><p>查看规格参数 →</p></div></a><a class="bc" href="/products/indoor/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-indoor.avif"><img src="/images/product-indoor.webp" alt="室内 LED 驱动电源（50-400W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>室内 LED 驱动电源（50-400W）</h3><p>查看规格参数 →</p></div></a><a class="bc" href="/products/ip67/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-waterproof.avif"><img src="/images/product-waterproof.webp" alt="IP67 防水 LED 驱动电源（10-400W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP67 防水 LED 驱动电源（10-400W）</h3><p>查看规格参数 →</p></div></a><a class="bc" href="/products/ip65/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-rainproof.avif"><img src="/images/product-rainproof.webp" alt="IP65 防雨 LED 驱动电源（100-600W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP65 防雨 LED 驱动电源（100-600W）</h3><p>查看规格参数 →</p></div></a></div>
+<div class="bg" style="margin-top:24px"><a class="bc" href="/products/adapters/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-adapter.avif"><img src="/images/product-adapter.webp" alt="LED 适配器（5-200W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>LED 适配器（5-200W）</h3><p>查看规格参数 →</p></div></a><a class="bc" href="/products/indoor/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-indoor.avif"><img src="/images/product-indoor.webp" alt="室内 LED 驱动电源（50-400W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>室内 LED 驱动电源（50-400W）</h3><p>查看规格参数 →</p></div></a><a class="bc" href="/products/ip67/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-waterproof.avif"><img src="/images/product-waterproof.webp" alt="IP67 防水 LED 驱动电源（10-400W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP67 防水 LED 驱动电源（10-400W）</h3><p>查看规格参数 →</p></div></a><a class="bc" href="/products/ip65/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-rainproof.avif"><img src="/images/product-rainproof.webp" alt="IP65 防雨 LED 驱动电源（100-600W）" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP65 防雨 LED 驱动电源（100-600W）</h3><p>查看规格参数 →</p></div></a><a class="bc" href="/products/cgs/"><div class="bi"><picture><source type="image/avif" srcset="/images/cgs-24-12.avif"><img src="/images/cgs-24-12.webp" alt="CGS Slim LED Drivers (24-200W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>CGS Slim LED Drivers (24-200W)</h3><p>查看规格参数 →</p></div></a></div>
 <p style="margin-top:36px"><a href="/#inquiry?product=rainproof" class="btn-p">获取报价： IP65 防雨 LED 驱动电源（100-600W）</a>   <a href="/products/adapters/" data-i18n="n_p" style="color:var(--a);font-weight:600">产品</a></p>
 <h2>相关阅读</h2>
 <ul class="rl"><li><a href="/blog-2/">IP20、IP65、IP67、IP68 怎么选</a></li></ul>
 </div></section>
-</main>
+<p class="ds-print"><button type="button" onclick="window.print()">打印 / 保存规格书</button></p></main>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "inLanguage": "zh-CN", "name": "IP65 防雨 LED 驱动电源（100-600W）", "image": ["https://www.chugaopower.com/images/product-rainproof.webp"], "description": "适用于标识、广告牌与半户外安装的防雨驱动。金属外壳带散热网孔。", "brand": {"@type": "Brand", "name": "CHUGAO Power"}, "category": "LED power supply", "additionalProperty": [{"@type": "PropertyValue", "name": "Power range", "value": "100W - 600W"}, {"@type": "PropertyValue", "name": "防护等级", "value": "IP65"}, {"@type": "PropertyValue", "name": "输入电压", "value": "AC 190-264V"}, {"@type": "PropertyValue", "name": "输出电压", "value": "DC 12/24V"}], "offers": {"@type": "Offer", "url": "https://www.chugaopower.com/products/ip65.html/", "availability": "https://schema.org/InStock", "priceCurrency": "USD", "seller": {"@type": "Organization", "name": "Zhongshan Chugao Electronic Technology Co., Ltd."}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "zh-CN", "mainEntity": [{"@type": "Question", "name": "IP65 与 IP67 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "IP65 可阻挡雨水与粉尘，但不防喷水；IP67 完全密封，可短时浸水（最深 1 米）。"}}, {"@type": "Question", "name": "金属外壳可以用于户外吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。防腐金属外壳适用于半户外标识与广告牌。若需完全户外使用，请选用 IP67。"}}]}</script>
-<footer><div class="c"><div class="fg"><div class="fb"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO" class="logo-white" style="height:32px" loading="lazy"></a><p data-i18n="f_desc">楚高,中山 LED 电源工厂。厂家直供。</p></div><div class="fc"><h3 data-i18n="f_prod">产品</h3><a href="/products/">全部产品</a><a href="/products/adapters/">适配器</a><a href="/products/indoor/">室内驱动</a><a href="/products/ip67/">IP67 防水</a><a href="/products/ip65/">IP65 防雨</a><a href="/oem-odm/">OEM 与 ODM</a></div><div class="fc"><h3 data-i18n="f_comp">公司</h3><a href="/about/">关于我们</a><a href="/certs/">认证</a><a href="/faq/">常见问题</a></div><div class="fc"><h3 data-i18n="f_supp">支持</h3><a href="/#contact">联系我们</a><a href="mailto:info@chugaopower.com">电子邮件</a><a href="https://wa.me/8618933373873" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div><div class="fb2"><p>© 2026 Zhongshan Chugao Electronic Technology Co., Ltd. 版权所有。</p></div></div></footer>
+<footer><div class="c"><div class="fg"><div class="fb"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO" class="logo-white" style="height:32px" loading="lazy"></a><p data-i18n="f_desc">楚高,中山 LED 电源工厂。厂家直供。</p></div><div class="fc"><h3 data-i18n="f_prod">产品</h3><a href="/products/">全部产品</a><a href="/products/adapters/">适配器</a><a href="/products/indoor/">室内驱动</a><a href="/products/ip67/">IP67 防水</a><a href="/products/ip65/">IP65 防雨</a><a href="/oem-odm/">OEM 与 ODM</a><a href="/products/cgs/">CGS 超薄驱动</a></div><div class="fc"><h3 data-i18n="f_comp">公司</h3><a href="/about/">关于我们</a><a href="/certs/">认证</a><a href="/faq/">常见问题</a></div><div class="fc"><h3 data-i18n="f_supp">支持</h3><a href="/#contact">联系我们</a><a href="mailto:info@chugaopower.com">电子邮件</a><a href="https://wa.me/8618933373873" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="tel:+8618933373873">+86 189 3337 3873</a><a href="/privacy/">隐私政策</a></div></div><div class="fb2"><p>© 2026 Zhongshan Chugao Electronic Technology Co., Ltd. 版权所有。</p></div></div></footer>
 <script src="/main.min.js?v=4" defer></script>
 <script src="/analytics.js?v=1" defer></script>
-<script src="https://trtc.io/knocket-sdk/sdk.js?identifier=0ecd469fe07dfba919&v=1794034303758" async></script>
+<script type="application/json" id="knocket-pending">{"src": "https://trtc.io/knocket-sdk/sdk.js?identifier=0ecd469fe07dfba919&v=1794034303758"}</script>
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <div class="cb-inner"><p class="cb-text">我们使用 Cookie 进行匿名统计和在线客服。您接受前不会加载任何第三方服务。</p><div class="cb-btns">
+  <button id="cookie-decline" class="cb-btn cb-decline" type="button">拒绝</button>
+  <button id="cookie-accept" class="cb-btn cb-accept" type="button">接受</button>
+  </div></div>
+</div>
+<script>
+(function(){
+  var KEY='chugao_cookie_consent', applied=false;
+  function read(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function save(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  function banner(){return document.getElementById('cookie-banner')}
+  function show(){var b=banner();if(b)b.classList.add('show')}
+  function hide(){var b=banner();if(b)b.classList.remove('show')}
+  function loadThirdParty(){
+    if(!document.getElementById('ga4-manager')){
+      var s=document.createElement('script'); s.id='ga4-manager'; s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id=G-NV6VNJQ8MY';
+      document.head.appendChild(s);
+    }
+    var k=document.getElementById('knocket-pending');
+    if(k&&!document.getElementById('knocket-live')){
+      var q=document.createElement('script'); q.id='knocket-live'; q.async=true;
+      try{q.src=JSON.parse(k.textContent||'{}').src||''}catch(e){q.src=''}
+      if(q.src) document.body.appendChild(q);
+    }
+  }
+  function grant(){
+    if(applied)return; applied=true;
+    if(typeof window.gtag==='function'){
+      window.gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted',
+        'ad_user_data':'granted','ad_personalization':'granted'});
+      window.gtag('config','G-NV6VNJQ8MY');
+    }
+    loadThirdParty();
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    var c=read();
+    if(c==='accepted'){grant();hide()}
+    else if(c==='declined'){hide()}
+    else show();
+    var a=document.getElementById('cookie-accept'), d=document.getElementById('cookie-decline');
+    if(a)a.addEventListener('click',function(){save('accepted');grant();hide()});
+    if(d)d.addEventListener('click',function(){save('declined');hide()});
+  });
+})();
+</script>
 </body></html>

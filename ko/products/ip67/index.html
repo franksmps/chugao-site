@@ -40,6 +40,13 @@
 <link rel="icon" type="image/png" href="/logo.png">
 <link rel="stylesheet" href="/style.css?v=11">
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<!-- Google tag (gtag.js) - consent-gated -->
+<script>
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{'ad_storage':'denied','analytics_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});
+gtag('js',new Date());
+</script>
 <script type="application/ld+json" id="jsonld-breadcrumb">
 {"@context":"https://schema.org","@type":"BreadcrumbList","inLanguage":"ko","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://www.chugaopower.com/ko/"},{"@type":"ListItem","position":2,"name":"IP67 방수 LED 드라이버 (10-400W)","item":"https://www.chugaopower.com/ko/products/ip67/"}]}
 </script>
@@ -122,8 +129,8 @@
 <p>4개 라인으로 대부분의 저전압 LED 적용을 커버합니다. 전력, 보호 등급, 입력 전압 범위로 선택하세요.</p>
 <div class="table-scroll" tabindex="0">
 <table class="spec-table">
-<tr><th>Line</th><th>LED 어댑터 (5-200W)</th><th>실내용 LED 드라이버 (50-400W)</th><th>IP67 방수 LED 드라이버 (10-400W)</th><th>IP65 방우 LED 드라이버 (100-600W)</th></tr>
-<tr><th>전력 범위</th><td>5W - 200W</td><td>50W - 400W</td><td>10W - 400W</td><td>100W - 600W</td></tr><tr><th>방수/방진 등급</th><td>IP20 (indoor)</td><td>IP20</td><td>IP67 / IP68</td><td>IP65</td></tr><tr><th>입력 전압</th><td>AC 100-240V universal</td><td>AC 190-264V</td><td>AC 90-305V</td><td>AC 190-264V</td></tr><tr><th>출력 전압</th><td>DC 12/24/36/48V</td><td>DC 12/24V</td><td>DC 12/24V</td><td>DC 12/24V</td></tr></table>
+<tr><th>Line</th><th>LED 어댑터 (5-200W)</th><th>실내용 LED 드라이버 (50-400W)</th><th>IP67 방수 LED 드라이버 (10-400W)</th><th>IP65 방우 LED 드라이버 (100-600W)</th><th>CGS Slim LED Drivers (24-200W)</th></tr>
+<tr><th>전력 범위</th><td>5W - 200W</td><td>50W - 400W</td><td>10W - 400W</td><td>100W - 600W</td><td>24W - 200W</td></tr><tr><th>방수/방진 등급</th><td>IP20 (indoor)</td><td>IP20</td><td>IP67 / IP68</td><td>IP65</td><td>IP20</td></tr><tr><th>입력 전압</th><td>AC 100-240V universal</td><td>AC 190-264V</td><td>AC 90-305V</td><td>AC 190-264V</td><td>AC 190-240V</td></tr><tr><th>출력 전압</th><td>DC 12/24/36/48V</td><td>DC 12/24V</td><td>DC 12/24V</td><td>DC 12/24V</td><td>DC 12/24V</td></tr></table>
 </div>
 <h2>제조 및 품질 관리</h2>
 <p>제조는 4개 전용 라인에서 진행되며, SMT 실장과 웨이브 솔더링을 거쳐 자체 포팅 및 케이스 라인에서 마감합니다. 각 드라이버는 입고 부품 검사와 자동 ICT를 통과한 후 포장 전 고온에서 48시간 풀부하 에이징을 수행합니다. 라인에서는 출력 전압, 리플, 효율 및 4가지 보호 기능(과전압, 과전류, 과온도, 단락)을 점검하여 불량품이 고객에게 도달하기 전에 걸러냅니다.</p>
@@ -144,15 +151,62 @@
 
 
 <h2>CHUGAO의 다른 제품 라인</h2>
-<div class="bg" style="margin-top:24px"><a class="bc" href="/products/adapters/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-adapter.avif"><img src="/images/product-adapter.webp" alt="LED 어댑터 (5-200W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>LED 어댑터 (5-200W)</h3><p>사양 보기 →</p></div></a><a class="bc" href="/products/indoor/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-indoor.avif"><img src="/images/product-indoor.webp" alt="실내용 LED 드라이버 (50-400W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>실내용 LED 드라이버 (50-400W)</h3><p>사양 보기 →</p></div></a><a class="bc" href="/products/ip67/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-waterproof.avif"><img src="/images/product-waterproof.webp" alt="IP67 방수 LED 드라이버 (10-400W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP67 방수 LED 드라이버 (10-400W)</h3><p>사양 보기 →</p></div></a><a class="bc" href="/products/ip65/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-rainproof.avif"><img src="/images/product-rainproof.webp" alt="IP65 방우 LED 드라이버 (100-600W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP65 방우 LED 드라이버 (100-600W)</h3><p>사양 보기 →</p></div></a></div>
+<div class="bg" style="margin-top:24px"><a class="bc" href="/products/adapters/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-adapter.avif"><img src="/images/product-adapter.webp" alt="LED 어댑터 (5-200W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>LED 어댑터 (5-200W)</h3><p>사양 보기 →</p></div></a><a class="bc" href="/products/indoor/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-indoor.avif"><img src="/images/product-indoor.webp" alt="실내용 LED 드라이버 (50-400W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>실내용 LED 드라이버 (50-400W)</h3><p>사양 보기 →</p></div></a><a class="bc" href="/products/ip67/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-waterproof.avif"><img src="/images/product-waterproof.webp" alt="IP67 방수 LED 드라이버 (10-400W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP67 방수 LED 드라이버 (10-400W)</h3><p>사양 보기 →</p></div></a><a class="bc" href="/products/ip65/"><div class="bi"><picture><source type="image/avif" srcset="/images/product-rainproof.avif"><img src="/images/product-rainproof.webp" alt="IP65 방우 LED 드라이버 (100-600W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>IP65 방우 LED 드라이버 (100-600W)</h3><p>사양 보기 →</p></div></a><a class="bc" href="/products/cgs/"><div class="bi"><picture><source type="image/avif" srcset="/images/cgs-24-12.avif"><img src="/images/cgs-24-12.webp" alt="CGS Slim LED Drivers (24-200W)" loading="lazy" style="width:100%;height:100%;object-fit:cover"></picture></div><div class="bn"><h3>CGS Slim LED Drivers (24-200W)</h3><p>사양 보기 →</p></div></a></div>
 <p style="margin-top:36px"><a href="/#inquiry?product=waterproof" class="btn-p">견적 받기: IP67 방수 LED 드라이버 (10-400W)</a>   <a href="/products/adapters/" data-i18n="n_p" style="color:var(--a);font-weight:600">제품</a></p>
 <h2>관련 자료</h2>
 <ul class="rl"><li><a href="/blog-2/">IP20·IP65·IP67·IP68 비교</a></li></ul>
 </div></section>
-</main>
+<p class="ds-print"><button type="button" onclick="window.print()">사양서 인쇄 / 저장</button></p></main>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Product", "inLanguage": "ko", "name": "IP67 방수 LED 드라이버 (10-400W)", "image": ["https://www.chugaopower.com/images/product-waterproof.webp"], "description": "실외 LED 스트립, 분수, 선박 조명용 방수 드라이버. 비, 먼지, 염수 분무를 견디도록 제작.", "brand": {"@type": "Brand", "name": "CHUGAO Power"}, "category": "LED power supply", "additionalProperty": [{"@type": "PropertyValue", "name": "Power range", "value": "10W - 400W"}, {"@type": "PropertyValue", "name": "방수/방진 등급", "value": "IP67 / IP68"}, {"@type": "PropertyValue", "name": "입력 전압", "value": "AC 90-305V"}, {"@type": "PropertyValue", "name": "출력 전압", "value": "DC 12/24V"}], "offers": {"@type": "Offer", "url": "https://www.chugaopower.com/products/ip67.html/", "availability": "https://schema.org/InStock", "priceCurrency": "USD", "seller": {"@type": "Organization", "name": "Zhongshan Chugao Electronic Technology Co., Ltd."}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "ko", "mainEntity": [{"@type": "Question", "name": "IP67 드라이버는 침수해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "IP67은 단기 침수에 견딥니다. IP68 모델은 지속 침수를 견디며, 분수나 수영장에는 IP68을 사용하세요."}}, {"@type": "Question", "name": "실외에서 방수 드라이버를 배선하려면?", "acceptedAnswer": {"@type": "Answer", "text": "방수 커넥터를 사용하고 접점은 밀폐 접속함 안에 넣으세요. IP67 케이블 글랜드를 제공합니다."}}]}</script>
-<footer><div class="c"><div class="fg"><div class="fb"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO" class="logo-white" style="height:32px" loading="lazy"></a><p data-i18n="f_desc">CHUGAO 는 중국 중산에서 LED 전원 공급 장치를 제조. 공장 직송.</p></div><div class="fc"><h3 data-i18n="f_prod">제품</h3><a href="/products/">전체 제품</a><a href="/products/adapters/">어댑터</a><a href="/products/indoor/">실내 드라이버</a><a href="/products/ip67/">IP67 방수</a><a href="/products/ip65/">IP65 방우</a><a href="/oem-odm/">OEM 및 ODM</a></div><div class="fc"><h3 data-i18n="f_comp">회사</h3><a href="/about/">회사 소개</a><a href="/certs/">인증</a><a href="/faq/">자주 묻는 질문</a></div><div class="fc"><h3 data-i18n="f_supp">지원</h3><a href="/#contact">문의하기</a><a href="mailto:info@chugaopower.com">이메일</a><a href="https://wa.me/8618933373873" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div><div class="fb2"><p>© 2026 Zhongshan Chugao Electronic Technology Co., Ltd. 저작권 보유.</p></div></div></footer>
+<footer><div class="c"><div class="fg"><div class="fb"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO" class="logo-white" style="height:32px" loading="lazy"></a><p data-i18n="f_desc">CHUGAO 는 중국 중산에서 LED 전원 공급 장치를 제조. 공장 직송.</p></div><div class="fc"><h3 data-i18n="f_prod">제품</h3><a href="/products/">전체 제품</a><a href="/products/adapters/">어댑터</a><a href="/products/indoor/">실내 드라이버</a><a href="/products/ip67/">IP67 방수</a><a href="/products/ip65/">IP65 방우</a><a href="/oem-odm/">OEM 및 ODM</a><a href="/products/cgs/">CGS 드라이버</a></div><div class="fc"><h3 data-i18n="f_comp">회사</h3><a href="/about/">회사 소개</a><a href="/certs/">인증</a><a href="/faq/">자주 묻는 질문</a></div><div class="fc"><h3 data-i18n="f_supp">지원</h3><a href="/#contact">문의하기</a><a href="mailto:info@chugaopower.com">이메일</a><a href="https://wa.me/8618933373873" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="tel:+8618933373873">+86 189 3337 3873</a><a href="/privacy/">개인정보 처리방침</a></div></div><div class="fb2"><p>© 2026 Zhongshan Chugao Electronic Technology Co., Ltd. 저작권 보유.</p></div></div></footer>
 <script src="/main.min.js?v=4" defer></script>
 <script src="/analytics.js?v=1" defer></script>
-<script src="https://trtc.io/knocket-sdk/sdk.js?identifier=0ecd469fe07dfba919&v=1794034303758" async></script>
+<script type="application/json" id="knocket-pending">{"src": "https://trtc.io/knocket-sdk/sdk.js?identifier=0ecd469fe07dfba919&v=1794034303758"}</script>
+<div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie consent">
+  <div class="cb-inner"><p class="cb-text">익명 통계와 채팅을 위해 쿠키를 사용합니다. 동의 전에는 제3자 서비스를 불러오지 않습니다.</p><div class="cb-btns">
+  <button id="cookie-decline" class="cb-btn cb-decline" type="button">거부</button>
+  <button id="cookie-accept" class="cb-btn cb-accept" type="button">동의</button>
+  </div></div>
+</div>
+<script>
+(function(){
+  var KEY='chugao_cookie_consent', applied=false;
+  function read(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function save(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  function banner(){return document.getElementById('cookie-banner')}
+  function show(){var b=banner();if(b)b.classList.add('show')}
+  function hide(){var b=banner();if(b)b.classList.remove('show')}
+  function loadThirdParty(){
+    if(!document.getElementById('ga4-manager')){
+      var s=document.createElement('script'); s.id='ga4-manager'; s.async=true;
+      s.src='https://www.googletagmanager.com/gtag/js?id=G-NV6VNJQ8MY';
+      document.head.appendChild(s);
+    }
+    var k=document.getElementById('knocket-pending');
+    if(k&&!document.getElementById('knocket-live')){
+      var q=document.createElement('script'); q.id='knocket-live'; q.async=true;
+      try{q.src=JSON.parse(k.textContent||'{}').src||''}catch(e){q.src=''}
+      if(q.src) document.body.appendChild(q);
+    }
+  }
+  function grant(){
+    if(applied)return; applied=true;
+    if(typeof window.gtag==='function'){
+      window.gtag('consent','update',{'ad_storage':'granted','analytics_storage':'granted',
+        'ad_user_data':'granted','ad_personalization':'granted'});
+      window.gtag('config','G-NV6VNJQ8MY');
+    }
+    loadThirdParty();
+  }
+  document.addEventListener('DOMContentLoaded',function(){
+    var c=read();
+    if(c==='accepted'){grant();hide()}
+    else if(c==='declined'){hide()}
+    else show();
+    var a=document.getElementById('cookie-accept'), d=document.getElementById('cookie-decline');
+    if(a)a.addEventListener('click',function(){save('accepted');grant();hide()});
+    if(d)d.addEventListener('click',function(){save('declined');hide()});
+  });
+})();
+</script>
 </body></html>

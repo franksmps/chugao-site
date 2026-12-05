@@ -2,7 +2,8 @@
 # gen_pages.py -- generate the 7 P2-A static pages under src/ from templates.
 # These are English-only this round; the build pipeline will localize them once
 # their T keys are translated (flip LOCALIZED in build_i18n.py).
-import os, json
+import os, json, re
+from cgs_data import CGS_MODELS, CGS_META, LINE_KEY, cgs_line_body, cgs_sku_body
 
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src')
 DOMAIN = 'https://www.chugaopower.com'
@@ -241,6 +242,7 @@ PRODUCTS = [
     ('products/indoor', 'Indoor LED Drivers (50-400W)', '/images/product-indoor.webp'),
     ('products/ip67', 'IP67 Waterproof LED Drivers (10-400W)', '/images/product-waterproof.webp'),
     ('products/ip65', 'IP65 Rainproof LED Drivers (100-600W)', '/images/product-rainproof.webp'),
+    ('products/cgs', 'CGS Slim LED Drivers (24-200W)', CGS_MODELS[0]['img']),
 ]
 
 # Cross-line comparison table (reuses the exact spec strings already localized
@@ -250,6 +252,7 @@ PRODUCT_COMPARE = {
     'products/indoor':   ('50W - 400W', 'IP20', 'AC 190-264V', 'DC 12/24V'),
     'products/ip67':     ('10W - 400W', 'IP67 / IP68', 'AC 90-305V', 'DC 12/24V'),
     'products/ip65':     ('100W - 600W', 'IP65', 'AC 190-264V', 'DC 12/24V'),
+    'products/cgs':      ('24W - 200W', 'IP20', 'AC 190-240V', 'DC 12/24V'),
 }
 
 def _compare_table(current):
@@ -720,7 +723,7 @@ def sku_page(spec):
 <p><strong>Packing and shipping:</strong> export cartons of 20-25 kg, palletised on request, FOB Shenzhen or FOB Zhongshan. Every shipment includes a commercial invoice, packing list, certificate of origin, and CE/RoHS reports.</p>
 <p><strong>Warranty:</strong> 3 years on stock items. Send the model, quantity, and photos of any failure; replacements ship with your next order.</p>
 {sib_block}{other_block}
-<p style="margin-top:36px"><a href="/#inquiry?product={spec['inq']}" class="btn-p">Get a quote for {model}</a> &nbsp; <a href="{line_url}" style="color:var(--a);font-weight:600"><span>View all</span> {line_name}</a></p>
+<p style="margin-top:36px"><a href="/#inquiry?product={spec['inq']}&amp;model={model}" class="btn-p">Get a quote for {model}</a> &nbsp; <a href="{line_url}" style="color:var(--a);font-weight:600"><span>View all</span> {line_name}</a></p>
 </div></section>'''
     product_data = {
         "@context": "https://schema.org",
@@ -1021,5 +1024,28 @@ SKU_SPECS = [
 ]
 for _s in SKU_SPECS:
     sku_page(_s)
+
+
+# ---------------------------------------------------------------------------
+# CGS ultra-slim constant-voltage drivers: one line page + 12 model pages.
+# The localized body is generated in cgs_data.py and swapped in by build_i18n;
+# these src/ templates only need to exist so the builder walks them.
+# ---------------------------------------------------------------------------
+def _inner(body):
+    return re.sub(r'</?main[^>]*>', '', body).strip()
+
+
+_cgs_line_meta = CGS_META[LINE_KEY]['en']
+page('products/cgs.html', _cgs_line_meta['title'], _cgs_line_meta['desc'],
+     _inner(cgs_line_body('en')),
+     breadcrumb('CGS Slim LED Drivers', '/products/cgs/'),
+     og_image=CGS_MODELS[0]['jpg'])
+for _m in CGS_MODELS:
+    _key = 'products/' + _m['slug']
+    _meta = CGS_META[_key]['en']
+    page(_key + '.html', _meta['title'], _meta['desc'],
+         _inner(cgs_sku_body(_m, 'en')),
+         breadcrumb(_m['model'], '/products/' + _m['slug'] + '/'),
+         og_image=_m['jpg'])
 
 print("All pages generated.")

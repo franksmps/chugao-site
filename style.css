@@ -399,3 +399,22 @@ body:has(.cookie-banner.show) .wa-float,body:has(.cookie-banner.show) .btt{opaci
 
 /* certs.html uses .table-wrap with no rule of its own; make it scrollable. */
 .table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+
+
+/* --- Conversion utilities: model filter + datasheet print. --- */
+.sku-filter{margin:0 0 28px;padding:16px 18px;border:1px solid var(--b);border-radius:12px;background:var(--bg)}
+.sku-filter>label{display:block;font-weight:700;margin-bottom:8px}
+.sku-filter input[type=search]{width:100%;max-width:420px;padding:10px 12px;border:1px solid var(--b);border-radius:8px;background:#fff;color:#0f172a}
+.sku-bands{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.sku-bands button{padding:8px 14px;min-height:40px;border:1px solid var(--b);border-radius:999px;background:#fff;color:#334155;cursor:pointer}
+.sku-bands button.active{background:var(--a);border-color:var(--a);color:#fff}
+.ds-print{margin-top:18px}
+.ds-print button{padding:10px 18px;min-height:44px;border:1px solid var(--b);border-radius:8px;background:#fff;color:var(--a);font-weight:700;cursor:pointer}
+@media(max-width:768px){.sku-filter{padding:14px}.sku-bands button{flex:1 1 auto}}
+@media print{
+  .wa-float,.btt,.cookie-banner,.sku-filter,#backToTop,.lang-selector,.mm,header nav,footer{display:none!important}
+  body{background:#fff;color:#000}
+  .ds-print{display:none}
+  main,.c{max-width:none}
+  table{page-break-inside:avoid}
+}
