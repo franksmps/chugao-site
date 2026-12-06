@@ -150,8 +150,9 @@ header{position:fixed;top:0;left:0;right:0;height:68px;background:rgba(255,255,2
 /* CGS card grids: explicit columns so 6 / 12 cards never leave an orphan row */
 .cgs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;justify-content:stretch}
 .cgs-grid .bc{max-width:none;width:100%}
-@media(max-width:1024px){.cgs-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:640px){.cgs-grid{grid-template-columns:1fr;gap:18px}}
+.cgs-grid .bi{max-width:300px;margin:0 auto}
+@media(max-width:640px){.cgs-grid{grid-template-columns:repeat(2,1fr);gap:14px}.cgs-grid .bi{max-width:200px}}
+@media(max-width:380px){.cgs-grid{grid-template-columns:1fr;gap:18px}.cgs-grid .bi{max-width:280px}}
 .bm{font-size:12px;color:var(--ts);margin-bottom:8px}
 .bn h3{font-size:16px;font-weight:700;color:var(--p);margin-bottom:8px;line-height:1.4}
 .bn h3:hover{color:var(--p);cursor:default}
