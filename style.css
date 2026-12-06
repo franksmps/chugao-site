@@ -138,14 +138,20 @@ header{position:fixed;top:0;left:0;right:0;height:68px;background:rgba(255,255,2
 .rl{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:10px}
 .rl a{color:var(--a);font-weight:600;text-decoration:none}
 .rl a:hover{text-decoration:underline}
-.bi{width:100%;aspect-ratio:1/1;height:auto;overflow:hidden;background:linear-gradient(135deg,#eff6ff,#dbeafe);display:flex;align-items:center;justify-content:center}
-.bi picture,.bi img{display:block;width:100%;height:100%;object-fit:contain}
+.bi{width:100%;aspect-ratio:1/1;overflow:hidden;background:linear-gradient(135deg,#eff6ff,#dbeafe);display:flex;align-items:center;justify-content:center}
+.bi picture{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.bi img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
 .bi svg{width:60px;height:60px;opacity:0.5}
 .sib-list{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px 18px}
 .sib-list li{padding:9px 12px;background:var(--w);border:1px solid var(--b);border-radius:10px;font-size:14px}
 .sib-list a{color:var(--a);font-weight:600;text-decoration:none}
 .sib-list a:hover{text-decoration:underline}
 .bn{padding:20px}
+/* CGS card grids: explicit columns so 6 / 12 cards never leave an orphan row */
+.cgs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;justify-content:stretch}
+.cgs-grid .bc{max-width:none;width:100%}
+@media(max-width:1024px){.cgs-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.cgs-grid{grid-template-columns:1fr;gap:18px}}
 .bm{font-size:12px;color:var(--ts);margin-bottom:8px}
 .bn h3{font-size:16px;font-weight:700;color:var(--p);margin-bottom:8px;line-height:1.4}
 .bn h3:hover{color:var(--p);cursor:default}

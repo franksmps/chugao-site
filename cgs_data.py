@@ -247,7 +247,7 @@ def cgs_line_body(lang):
 ''' + _crumb(t, t['series']) + '''
 <h1>''' + _e(t['h1']) + '''</h1>
 <p class="ss" style="margin:0 auto 44px">''' + _e(t['intro']) + '''</p>
-<div class="bg" style="margin-bottom:52px">''' + cards + '''</div>
+<div class="bg cgs-grid" style="margin-bottom:52px">''' + cards + '''</div>
 <h2>''' + _e(t['table_title']) + '''</h2>
 <div class="table-scroll" tabindex="0"><table class="spec-table">
 <tr><th>''' + _e(t['model']) + '''</th><th>''' + _e(t['power']) + '''</th><th>''' + _e(t['output']) + '''</th><th>''' + _e(t['current']) + '''</th><th>''' + _e(t['size']) + '''</th></tr>

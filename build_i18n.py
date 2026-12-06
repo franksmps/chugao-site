@@ -872,7 +872,7 @@ def inject_cgs_home_promo(html, name, lang):
         '<section class="sec" id="cgs-feature"><div class="c">'
         '<h2 class="st tc">NEW · ' + t['nav'] + '</h2>'
         '<p class="ss">' + t['intro'] + '</p>'
-        '<div class="bg">' + cards + '</div>'
+        '<div class="bg cgs-grid">' + cards + '</div>'
         '<p style="text-align:center;margin-top:24px"><a class="btn-p" href="/products/cgs/">'
         + t['more_models'] + ' &rarr;</a></p>'
         '</div></section>')
