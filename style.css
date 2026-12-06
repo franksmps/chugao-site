@@ -426,3 +426,17 @@ body:has(.cookie-banner.show) .wa-float,body:has(.cookie-banner.show) .btt{opaci
   main,.c{max-width:none}
   table{page-break-inside:avoid}
 }
+
+/* === MOBILE_FIX_2026_12_06 ===
+   1) .bg is flex, so the old `grid-template-columns:1fr` mobile rule was a
+      no-op -> add real flex behaviour for narrow screens.
+   2) .bc kept max-width:215px on phones -> cards never used the full width. */
+@media(max-width:768px){
+  .bg{gap:18px}
+  .bg .bc{flex:1 1 100%;max-width:none;width:100%}
+  .bg .bi{max-width:340px;margin:0 auto}
+  .bg .bn{padding:16px 18px}
+}
+@media(max-width:480px){
+  .bg .bi{max-width:260px}
+}
