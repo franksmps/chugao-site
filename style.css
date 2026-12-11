@@ -477,3 +477,27 @@ body:has(.cookie-banner.show) .wa-float,body:has(.cookie-banner.show) .btt{opaci
   .table-scroll::after{content:'';position:absolute;top:0;right:0;bottom:8px;width:28px;
     background:linear-gradient(to left,rgba(255,255,255,.92),transparent);pointer-events:none}
 }
+
+/* === NAV_DROPDOWN_2026_12_11 ===
+   Product-line dropdown: hover + :focus-within so it also works from the
+   keyboard. Pure CSS, no JS. Mobile uses a native <details> sub-list. */
+.nl .has-sub{position:relative}
+.nl-sub{position:absolute;top:100%;left:0;min-width:220px;margin:0;padding:8px 0;list-style:none;
+  background:var(--w);border:1px solid var(--b);border-radius:10px;box-shadow:var(--lg);
+  opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease,visibility .18s;
+  z-index:var(--z-dropdown,3000)}
+.nl .has-sub:hover .nl-sub,.nl .has-sub:focus-within .nl-sub{opacity:1;visibility:visible;transform:none}
+.nl-sub a{display:block;padding:10px 18px;font-size:14px;white-space:nowrap;border-radius:0}
+.nl-sub a::after{display:none}
+.nl-sub a:hover{background:var(--bg);color:var(--a)}
+.nl-sub-all{border-top:1px solid var(--b);margin-top:6px;padding-top:6px}
+.nl-sub-all a{font-weight:600;color:var(--a)}
+[dir="rtl"] .nl-sub{left:auto;right:0}
+.mm-sub{border-bottom:1px solid var(--b)}
+.mm-sub summary{padding:14px 0;font-size:17px;font-weight:500;color:var(--t);cursor:pointer;list-style:none;
+  display:flex;align-items:center;justify-content:space-between}
+.mm-sub summary::-webkit-details-marker{display:none}
+.mm-sub summary::after{content:'+';font-size:20px;font-weight:400;color:var(--ts);line-height:1}
+.mm-sub[open] summary::after{content:'\2212'}
+.mm-sub a{padding:12px 0 12px 16px;font-size:16px;color:var(--ts);border-bottom:none}
+.mm-sub a:last-child{border-bottom:none}

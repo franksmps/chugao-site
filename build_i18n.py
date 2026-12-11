@@ -12,6 +12,9 @@ from privacy_body import PRIVACY_BODY, PRIVACY_META
 from cgs_data import (CGS_META, CGS_MODELS, CGS_SKU_KEYS, TXT as CGS_TXT,
                       LINE_KEY as CGS_LINE_KEY, cgs_line_body, cgs_sku_body)
 from blog_body_zh import BLOG_BODY
+from blog_topics import (TOPICS as BLOG_TOPICS, ALL_POSTS as BLOG_POSTS,
+                         TOPIC_TEXT as BLOG_TOPIC_TEXT, NAV_LABEL as BLOG_NAV_LABEL,
+                         format_date as blog_format_date)
 import importlib.util as _ilu
 import os as _os
 
@@ -901,6 +904,110 @@ def out_path(page_base, lang):
         return os.path.join(base, 'index.html')
     return os.path.join(lang, base, 'index.html')
 
+# ---------- blog listing (P1-3 topic grouping) ----------
+def _blog_post_title(slug, lang):
+    """Localized card title: the article's own <h1> when a native body exists,
+    otherwise the BLOG_META title with its trailing '| ...' suffix removed."""
+    body = BLOG_BODY.get(lang, {}).get(slug)
+    if body:
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', body, flags=re.S)
+        if m:
+            t = html_lib.unescape(re.sub(r'<[^>]+>', '', m.group(1))).strip()
+            if t:
+                return t
+    t = BLOG_META.get(slug, {}).get(lang, {}).get('title', '')
+    return re.sub(r'\s*\|[^|]*$', '', t).strip()
+
+
+def _blog_post_desc(slug, lang):
+    return BLOG_META.get(slug, {}).get(lang, {}).get('desc', '')
+
+
+def localize_blog_listing(html, lang):
+    """Fill the data-tagged slots of src/blog.html for a non-English language.
+
+    src/blog.html holds the English markup and tags every translatable slot
+    with data-bl-h1 / data-bl-sub / data-topic / data-post. Card titles reuse
+    the localized <h1> already stored in BLOG_BODY and card excerpts reuse
+    BLOG_META[slug][lang]['desc'], so this needs no new translation strings.
+    """
+    if lang == 'en' or 'class="bl-topics"' not in html:
+        return html
+
+    def esc(s):
+        return html_lib.escape(s, quote=False)
+
+    def sub_tag(pattern, text, src):
+        return re.sub(pattern, lambda m: m.group(1) + text + m.group(2), src,
+                      count=1, flags=re.S)
+
+    bm = BLOG_META.get('blog', {}).get(lang, {})
+    # BLOG_META['blog'][lang]['title'] is the SEO title ("<short name> -
+    # <tagline> | CHUGAO"). The English <h1> is just the short name, so trim
+    # both the pipe suffix and the tagline to keep the heading consistent.
+    h1 = re.sub(r'\s*\|[^|]*$', '', bm.get('title', '') or '').strip()
+    h1 = re.sub(r'\s+[-–—]\s+.*$', '', h1).strip()
+    if h1:
+        html = sub_tag(r'(<h1\b[^>]*\bdata-bl-h1\b[^>]*>).*?(</h1>)', esc(h1), html)
+    if bm.get('desc'):
+        html = sub_tag(r'(<p\b[^>]*\bdata-bl-sub\b[^>]*>).*?(</p>)', esc(bm['desc']), html)
+
+    label = BLOG_NAV_LABEL.get(lang)
+    if label:
+        html = re.sub(r'(<nav\b[^>]*\bclass="bl-topics"[^>]*\baria-label=")[^"]*(")',
+                      lambda m: m.group(1) + html_lib.escape(label) + m.group(2),
+                      html, count=1)
+
+    pack = BLOG_TOPIC_TEXT.get(lang, {})
+    for tid, _posts in BLOG_TOPICS:
+        name, desc = pack.get(tid, ('', ''))
+        if name:
+            html = sub_tag(r'(<a\b[^>]*\bdata-topic="%s"[^>]*>).*?(</a>)' % tid, esc(name), html)
+            html = sub_tag(r'(<h2\b[^>]*\bdata-topic="%s"[^>]*>).*?(</h2>)' % tid, esc(name), html)
+        if desc:
+            html = sub_tag(r'(<p\b[^>]*\bdata-topic="%s"[^>]*>).*?(</p>)' % tid, esc(desc), html)
+
+    for slug in BLOG_POSTS:
+        m = re.search(r'<a\b[^>]*\bdata-post="%s"[^>]*>.*?</a>' % re.escape(slug),
+                      html, flags=re.S)
+        if not m:
+            continue
+        block = m.group(0)
+        tm = re.search(r'<time\b[^>]*\bdatetime="(\d{4})-(\d{2})', block)
+        if tm:
+            iso = '%s-%s-01' % (tm.group(1), tm.group(2))
+            block = sub_tag(r'(<time\b[^>]*>).*?(</time>)',
+                            esc(blog_format_date(iso, lang)), block)
+        title = _blog_post_title(slug, lang)
+        if title:
+            block = sub_tag(r'(<h3\b[^>]*\bclass="bl-title"[^>]*>).*?(</h3>)', esc(title), block)
+        desc = _blog_post_desc(slug, lang)
+        if desc:
+            block = sub_tag(r'(<p\b[^>]*\bclass="bl-excerpt"[^>]*>).*?(</p>)', esc(desc), block)
+        html = html[:m.start()] + block + html[m.end():]
+
+    # ItemList structured data: swap the English item names for localized ones.
+    def itemlist(m):
+        try:
+            obj = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        for it in obj.get('itemListElement', []):
+            um = re.search(r'/(blog-\d+)/$', it.get('url', ''))
+            if um:
+                t = _blog_post_title(um.group(1), lang)
+                if t:
+                    it['name'] = t
+        return (m.group(1)
+                + json.dumps(obj, ensure_ascii=False, separators=(',', ':'))
+                + m.group(3))
+
+    return re.sub(
+        r'(<script type="application/ld\+json">)'
+        r'(\{"@context":"https://schema\.org","@type":"ItemList".*?)'
+        r'(</script>)', itemlist, html, count=1, flags=re.S)
+
+
 def build_page(rel_html, T, META):
     name = rel_html[:-5]                 # strip .html
     url = '/' if name == 'index' else '/' + name
@@ -926,6 +1033,7 @@ def build_page(rel_html, T, META):
         html = inject_datasheet_button(html, name, lang)
         html = inject_model_filter(html, name, lang)
         html = apply_heading_overrides(html, name, lang)
+        html = localize_blog_listing(html, lang)
         # Native-translated article bodies for the 3 newest Field Notes posts
         # (blog-6/7/8). Their English source is fanned out to every language,
         # but zh/ja/ko/it get a natively-translated body. Swap the whole

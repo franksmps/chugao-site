@@ -46,6 +46,7 @@ var KEYS = [
 var T = {};
 
 T.en = {
+    nav_cgs: "CGS slim drivers", nav_all: "All products",
   inq_consent:"I agree to the privacy policy and consent to being contacted about this inquiry. *", f_privacy:"Privacy policy", inq_consent_needed:"Please tick the privacy consent box before sending.", inq_fallback:"Submission channel unavailable. Your message has been copied - send it via WhatsApp or paste it into an email.",
   n_h:"Home",n_a:"About",n_p:"Products",n_s:"Specs",n_w:"Why Us",n_b:"News",n_f:"FAQ",n_c:"Contact",
   h_badge:"Zhongshan factory since 2008",
@@ -181,6 +182,7 @@ T.en = {
 };
 
 T.zh = {
+    nav_cgs: "CGS 超薄驱动", nav_all: "全部产品",
   inq_consent:"我已阅读隐私政策，并同意就本次询盘与我联系。*", f_privacy:"隐私政策", inq_consent_needed:"请先勾选隐私同意后再发送。", inq_fallback:"提交通道暂不可用，内容已复制，请通过 WhatsApp 发送或粘贴到邮件中。",
   n_h:"首页",n_a:"关于",n_p:"产品",n_s:"规格",n_w:"优势",n_b:"资讯",n_f:"常见问题",n_c:"联系",
   h_badge:"中山工厂,2008 年起",
@@ -322,6 +324,7 @@ T.zh = {
 };
 
 T.es = {
+    nav_cgs: "Drivers CGS", nav_all: "Todos los productos",
   inq_consent:"Acepto la política de privacidad y consiento que me contacten sobre esta consulta. *", f_privacy:"Política de privacidad", inq_consent_needed:"Marque la casilla de consentimiento antes de enviar.", inq_fallback:"El canal de envío no está disponible. El mensaje se ha copiado: envíelo por WhatsApp o péguelo en un correo.",
   n_h:"Inicio",
   n_a:"Sobre nosotros",
@@ -503,6 +506,7 @@ T.es = {
 };
 
 T.fr = {
+    nav_cgs: "Drivers CGS", nav_all: "Tous les produits",
   inq_consent:"J'accepte la politique de confidentialité et consens à être contacté au sujet de cette demande. *", f_privacy:"Politique de confidentialité", inq_consent_needed:"Veuillez cocher la case de consentement avant d'envoyer.", inq_fallback:"Canal d'envoi indisponible. Votre message a été copié : envoyez-le via WhatsApp ou collez-le dans un e-mail.",
   n_h:"Accueil",
   n_a:"À propos",
@@ -684,6 +688,7 @@ T.fr = {
 };
 
 T.de = {
+    nav_cgs: "CGS-Treiber", nav_all: "Alle Produkte",
   inq_consent:"Ich stimme der Datenschutzerklärung zu und willige ein, zu dieser Anfrage kontaktiert zu werden. *", f_privacy:"Datenschutzerklärung", inq_consent_needed:"Bitte aktivieren Sie das Zustimmungsfeld vor dem Senden.", inq_fallback:"Übertragungskanal nicht verfügbar. Ihre Nachricht wurde kopiert – senden Sie sie per WhatsApp oder fügen Sie sie in eine E-Mail ein.",
   n_h:"Start",
   n_a:"Über uns",
@@ -865,6 +870,7 @@ T.de = {
 };
 
 T.pt = {
+    nav_cgs: "Drivers CGS", nav_all: "Todos os produtos",
   inq_consent:"Concordo com a política de privacidade e consinto em ser contactado sobre este pedido. *", f_privacy:"Política de privacidade", inq_consent_needed:"Assinale a caixa de consentimento antes de enviar.", inq_fallback:"Canal de envio indisponível. A mensagem foi copiada: envie por WhatsApp ou cole num e-mail.",
   n_h:"Início",
   n_a:"Sobre",
@@ -1046,6 +1052,7 @@ T.pt = {
 };
 
 T.ru = {
+    nav_cgs: "Драйверы CGS", nav_all: "Все продукты",
   inq_consent:"Я согласен с политикой конфиденциальности и даю согласие на связь по этому запросу. *", f_privacy:"Политика конфиденциальности", inq_consent_needed:"Перед отправкой отметьте поле согласия.", inq_fallback:"Канал отправки недоступен. Сообщение скопировано — отправьте через WhatsApp или вставьте в письмо.",
   n_h:"Главная",
   n_a:"О нас",
@@ -1227,6 +1234,7 @@ T.ru = {
 };
 
 T.ja = {
+    nav_cgs: "CGS ドライバー", nav_all: "すべての製品",
   inq_consent:"プライバシーポリシーに同意し、このお問い合わせに関する連絡に同意します。*", f_privacy:"プライバシーポリシー", inq_consent_needed:"送信前に同意チェックボックスを選択してください。", inq_fallback:"送信チャネルが利用できません。内容をコピーしましたので、WhatsApp で送るかメールに貼り付けてください。",
   n_h:"ホーム",
   n_a:"会社概要",
@@ -1408,6 +1416,7 @@ T.ja = {
 };
 
 T.ko = {
+    nav_cgs: "CGS 드라이버", nav_all: "모든 제품",
   inq_consent:"개인정보 처리방침에 동의하며 본 문의 관련 연락에 동의합니다. *", f_privacy:"개인정보 처리방침", inq_consent_needed:"보내기 전에 동의 확인란을 선택해 주세요.", inq_fallback:"전송 채널을 사용할 수 없습니다. 내용이 복사되었습니다. WhatsApp으로 보내거나 이메일에 붙여넣어 주세요.",
   n_h:"홈",
   n_a:"회사 소개",
@@ -1589,6 +1598,7 @@ T.ko = {
 };
 
 T.ar = {
+    nav_cgs: "مشغلات CGS", nav_all: "جميع المنتجات",
   inq_consent:"أوافق على سياسة الخصوصية وأسمح بالتواصل معي بخصوص هذا الاستفسار. *", f_privacy:"سياسة الخصوصية", inq_consent_needed:"يرجى تحديد مربع الموافقة قبل الإرسال.", inq_fallback:"قناة الإرسال غير متاحة. تم نسخ الرسالة، أرسلها عبر WhatsApp أو الصقها في بريد إلكتروني.",
   n_h:"الرئيسية",
   n_a:"من نحن",
@@ -1770,6 +1780,7 @@ T.ar = {
 };
 
 T.it = {
+    nav_cgs: "Driver CGS", nav_all: "Tutti i prodotti",
   inq_consent:"Accetto la privacy policy e acconsento a essere contattato in merito a questa richiesta. *", f_privacy:"Privacy policy", inq_consent_needed:"Seleziona la casella di consenso prima di inviare.", inq_fallback:"Canale di invio non disponibile. Il messaggio è stato copiato: invialo via WhatsApp o incollalo in un'e-mail.",
   n_h:"Home",
   n_a:"Chi siamo",
