@@ -79,6 +79,7 @@
   if(lang==='ar'){root.dir='rtl';}
   document.getElementById('t-h').textContent=d.h;
   document.getElementById('t-btn').textContent=d.btn;
+  document.getElementById('t-btn').href=(lang==='en'?'/':('/'+lang+'/'));
   document.getElementById('t-hint').textContent=d.hint;
   var ll=document.getElementById('t-links');
   var hrefs=['/#products','/blog/','/#contact'];

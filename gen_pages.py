@@ -28,7 +28,7 @@ def page(path, title, desc, body, json_ld=None, og_image='/images/factory.jpg'):
 <meta property="og:image" content="{DOMAIN}{og_image}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/logo.png">
-<link rel="stylesheet" href="/style.css?v=13">
+<link rel="stylesheet" href="/style.css?v=14">
 <link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
 </head>
 <body>
@@ -167,6 +167,10 @@ faq_body = f'''
 <p class="ss">Plain answers about orders, certification, and product selection.</p>
 <div class="faq-list">{faq_items}</div>
 <p>Still have a question? <a href="/#contact">Contact our sales team</a> - we reply within 1 hour during China business hours.</p>
+<div class="proof-strip">
+<div><strong>Need documents before you order?</strong><p>CE, RoHS, UL and BIS PDFs go out with the quote, not after production.</p></div>
+<a class="btn-p" href="/certs/">See certifications</a>
+</div>
 </div></section>'''
 page('faq.html', 'FAQ - CHUGAO LED power supply questions answered',
      'Minimum order, certifications (CE/RoHS/UL/BIS), warranty, OEM, payment terms, lead time, and how to choose IP rating for LED drivers.',
@@ -230,6 +234,10 @@ certs_body = '''
 
 <h2>Need a specific certificate?</h2>
 <p>Standards and proof requirements differ by country. Tell us the destination market and the model you plan to import, and we will confirm which certificate applies and how long it takes. See the <a href="/faq/">FAQ</a> for lead times and minimum order quantities, or <a href="/#contact">contact sales</a> for a quote.</p>
+<div class="proof-strip">
+<div><strong>Want the whole quote up front?</strong><p>Tell us the model, quantity and destination market - certificate PDFs come with the quote.</p></div>
+<a class="btn-p" href="/#inquiry">Request a quote</a>
+</div>
 </div></section>'''
 page('certs.html', 'Certifications - CE, RoHS, UL, BIS for CHUGAO LED drivers',
      'CHUGAO LED power supplies carry CE and RoHS on every model, UL per model, and BIS for India on request. Certificate PDFs provided before order.',
@@ -1036,16 +1044,63 @@ def _inner(body):
 
 
 _cgs_line_meta = CGS_META[LINE_KEY]['en']
+# No baked BreadcrumbList here: build_i18n.build_page() injects a localized one
+# for every non-index page, so emitting one here left two conflicting blocks on
+# the 13 CGS pages (English names + English URLs beside the localized pair).
+# ItemList on the line page mirrors the blog listing: Google can read the
+# 12 SKUs as a collection instead of an orphan grid of links.
+_cgs_items = [{"@type": "ListItem", "position": _i + 1,
+               "name": _m['model'],
+               "url": DOMAIN + "/products/" + _m['slug'] + "/"}
+              for _i, _m in enumerate(CGS_MODELS)]
+_cgs_list_json = '<script type="application/ld+json">' + json.dumps(
+    {"@context": "https://schema.org", "@type": "ItemList",
+     "inLanguage": "en", "name": "CHUGAO CGS slim LED drivers",
+     "numberOfItems": len(_cgs_items), "itemListElement": _cgs_items},
+    ensure_ascii=False) + '</script>'
 page('products/cgs.html', _cgs_line_meta['title'], _cgs_line_meta['desc'],
-     _inner(cgs_line_body('en')),
-     breadcrumb('CGS Slim LED Drivers', '/products/cgs/'),
+     _inner(cgs_line_body('en')), _cgs_list_json,
      og_image=CGS_MODELS[0]['jpg'])
+
+# Each CGS SKU gets the same Product + Offer + FAQPage schema the other 27
+# SKU pages carry. Previously these 12 templates only had BreadcrumbList.
 for _m in CGS_MODELS:
     _key = 'products/' + _m['slug']
     _meta = CGS_META[_key]['en']
+    _pd = {
+        "@context": "https://schema.org", "@type": "Product", "inLanguage": "en",
+        "name": _m['model'] + " slim constant-voltage LED driver",
+        "image": [DOMAIN + _m['jpg']],
+        "description": _meta['desc'],
+        "brand": {"@type": "Brand", "name": "CHUGAO Power"},
+        "category": "LED power supply",
+        "additionalProperty": [
+            {"@type": "PropertyValue", "name": "Power", "value": str(_m['watt']) + "W"},
+            {"@type": "PropertyValue", "name": "Output voltage", "value": "DC " + str(_m['volt']) + "V"},
+            {"@type": "PropertyValue", "name": "Output current", "value": _m['current']},
+            {"@type": "PropertyValue", "name": "Housing size", "value": _m['size']},
+        ],
+        "offers": {
+            "@type": "Offer", "url": DOMAIN + "/" + _key + "/",
+            "availability": "https://schema.org/InStock", "priceCurrency": "USD",
+            "seller": {"@type": "Organization",
+                       "name": "Zhongshan Chugao Electronic Technology Co., Ltd."}
+        }
+    }
+    _faq = {
+        "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en",
+        "mainEntity": [
+            {"@type": "Question", "name": "What is the minimum order quantity for the " + _m['model'] + "?",
+             "acceptedAnswer": {"@type": "Answer", "text": "50 pieces for stock models, 500 pieces for custom OEM."}},
+            {"@type": "Question", "name": "What is the lead time for the " + _m['model'] + "?",
+             "acceptedAnswer": {"@type": "Answer", "text": "Stock ships in 3-7 days; OEM production takes 25-30 days."}},
+            {"@type": "Question", "name": "What certifications does the " + _m['model'] + " carry?",
+             "acceptedAnswer": {"@type": "Answer", "text": "EAC, CE and RoHS as standard; 3-year warranty on stock items."}},
+        ]
+    }
+    _json = '<script type="application/ld+json">' + json.dumps(_pd, ensure_ascii=False) + '</script>' + \
+            '<script type="application/ld+json" id="jsonld-faq">' + json.dumps(_faq, ensure_ascii=False) + '</script>'
     page(_key + '.html', _meta['title'], _meta['desc'],
-         _inner(cgs_sku_body(_m, 'en')),
-         breadcrumb(_m['model'], '/products/' + _m['slug'] + '/'),
-         og_image=_m['jpg'])
+         _inner(cgs_sku_body(_m, 'en')), _json, og_image=_m['jpg'])
 
 print("All pages generated.")

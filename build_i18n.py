@@ -15,6 +15,9 @@ from blog_body_zh import BLOG_BODY
 from blog_topics import (TOPICS as BLOG_TOPICS, ALL_POSTS as BLOG_POSTS,
                          TOPIC_TEXT as BLOG_TOPIC_TEXT, NAV_LABEL as BLOG_NAV_LABEL,
                          format_date as blog_format_date)
+from ui_chrome_i18n import (SIMPLE as UI_SIMPLE, COUNTRIES as UI_COUNTRIES,
+                            SKU_SUB as UI_SKU_SUB)
+from corp_page_i18n import TEXT as CORP_TEXT, MARKUP as CORP_MARKUP
 import importlib.util as _ilu
 import os as _os
 
@@ -1008,6 +1011,181 @@ def localize_blog_listing(html, lang):
         r'(</script>)', itemlist, html, count=1, flags=re.S)
 
 
+# ---------- internal link localization ----------
+# Static files that live at the domain root and must never get a language
+# prefix. Everything else that starts with '/' is a page.
+_ASSET_EXT = {
+    'pdf', 'png', 'jpg', 'jpeg', 'webp', 'avif', 'svg', 'gif', 'ico', 'bmp',
+    'css', 'js', 'mjs', 'map', 'json', 'xml', 'txt', 'csv',
+    'zip', 'gz', 'doc', 'docx', 'xls', 'xlsx', 'ppt', 'pptx',
+    'mp4', 'webm', 'mp3', 'woff', 'woff2', 'ttf', 'otf', 'eot',
+}
+
+
+def _is_asset_path(path):
+    seg = path.rsplit('/', 1)[-1]
+    return '.' in seg and seg.rsplit('.', 1)[-1].lower() in _ASSET_EXT
+
+
+def _fix_url(u, lang):
+    """Language-prefix a same-site page URL.
+
+    rewrite_urls() only turns relative URLs into root-absolute ones and leaves
+    '/'-prefixed values untouched, so every non-English page used to link to
+    the English version of its target. This returns the corrected URL, or None
+    when the value must be left alone (external URL, asset, fragment, or an
+    already-localized path).
+
+    Also repairs gen_pages' offers.url, which bakes the src filename in and
+    produced 'https://www.chugaopower.com/products/adapters.html/'.
+    """
+    if u.startswith(DOMAIN):
+        head, path = DOMAIN, u[len(DOMAIN):]
+    elif u.startswith('/') and not u.startswith('//'):
+        head, path = '', u
+    else:
+        return None
+    m = re.search(r'[?#]', path)
+    core, frag = (path[:m.start()], path[m.start():]) if m else (path, '')
+    if not core or _is_asset_path(core):
+        return None
+    changed = False
+    if core.endswith('.html/'):
+        core, changed = core[:-len('.html/')] + '/', True
+    elif core.endswith('.html'):
+        return None                      # root redirect stubs have no localized twin
+    if lang != 'en':
+        if core == '/' + lang or core.startswith('/' + lang + '/'):
+            return None
+        core, changed = ('/' + lang + '/') if core == '/' else ('/' + lang + core), True
+    return (head + core + frag) if changed else None
+
+
+def localize_internal_links(html, lang):
+    """Prefix root-relative <a href> page links with the language directory.
+
+    Runs after rewrite_urls() and before inject_switcher(), so the language
+    switcher (which builds its own per-language hrefs) is never touched.
+    """
+    def fix(m):
+        new = _fix_url(m.group(2), lang)
+        return m.group(0) if new is None else m.group(1) + new + m.group(3)
+    return re.sub(r'(<a\b[^>]*?\bhref=")([^"]*)(")', fix, html, flags=re.S)
+
+
+def localize_jsonld_urls(html, lang):
+    """Same treatment for the "url" / "item" values inside JSON-LD blocks.
+
+    Textual on purpose: re-serializing would rewrite the separators of every
+    schema block on the site.
+    """
+    def fix(m):
+        new = _fix_url(m.group(2), lang)
+        return m.group(0) if new is None else m.group(1) + new + m.group(3)
+
+    def block(m):
+        body = re.sub(r'("(?:url|item)"\s*:\s*")([^"]*)(")', fix, m.group(2))
+        return m.group(1) + body + m.group(3)
+
+    return re.sub(r'(<script type="application/ld\+json"[^>]*>)(.*?)(</script>)',
+                  block, html, flags=re.S)
+
+
+def localize_corp_pages(html, lang):
+    """Translate the remaining long-form text on about/certs/faq/oem-odm.
+
+    Must run AFTER apply_translations(): SUBTR contains short substrings that
+    would otherwise fire inside these long sentences and block a full match.
+    Keys are exact English strings; HTML is already unescaped at this point.
+    """
+    if lang == 'en':
+        return html
+    text_pack = CORP_TEXT.get(lang, {})
+    for en, tr in text_pack.items():
+        if en in html:
+            html = html.replace(en, tr)
+    markup_pack = CORP_MARKUP.get(lang, {})
+    for en, tr in markup_pack.items():
+        if en in html:
+            html = html.replace(en, tr)
+    return html
+
+
+def localize_ui_chrome(html, lang):
+    """Localize the remaining fixed homepage / product-page strings.
+
+    These strings are deliberately NOT in SUBTR: its unguarded substring pass
+    would rewrite words such as "China" inside descriptions and JSON-LD. Here
+    the replacement is scoped to text nodes (SIMPLE), the flag-bar markup
+    (COUNTRIES), and the SKU subtitle paragraph (SKU_SUB).
+    """
+    if lang == 'en':
+        return html
+
+    simple = UI_SIMPLE.get(lang, {})
+    if simple:
+        parts = re.split(r'(<[^>]+>)', html)
+        skipping = False
+        for i in range(1, len(parts), 2):
+            tag = parts[i]
+            if re.match(r'<(script|style|title|textarea)\b', tag, re.I):
+                skipping = True
+                continue
+            if re.match(r'</(script|style|title|textarea)\b', tag, re.I):
+                skipping = False
+                continue
+            if skipping or i + 1 >= len(parts):
+                continue
+            seg = parts[i + 1]
+            for en, loc in simple.items():
+                if en in seg:
+                    seg = seg.replace(en, html_lib.escape(loc, quote=False))
+            parts[i + 1] = seg
+
+        # Same strings also occur as image alt text (e.g. the CGS product
+        # cross-links). Replace only exact alt values; no other attributes.
+        def fix_alt(m):
+            loc = simple.get(m.group(2))
+            if not loc:
+                return m.group(0)
+            return m.group(1) + html_lib.escape(loc, quote=True) + m.group(3)
+
+        for i in range(1, len(parts), 2):
+            parts[i] = re.sub(r'(\balt=")([^"]*)(")', fix_alt, parts[i])
+        html = ''.join(parts)
+
+    cmap = UI_COUNTRIES.get(lang, {})
+    if cmap:
+        def fix_flag(m):
+            en = m.group(2)
+            loc = cmap.get(en)
+            if not loc or loc == en:
+                return m.group(0)
+            attr = html_lib.escape(loc, quote=True)
+            return (m.group(1) + attr + m.group(3) + attr +
+                    m.group(5) + html_lib.escape(loc, quote=False) + m.group(7))
+
+        html = re.sub(
+            r'(<span class="fb-f" title=")([^"]+)(" aria-label=")([^"]+)(">.*?<span class="fb-n">)([^<]+)(</span></span>)',
+            fix_flag, html, flags=re.S)
+
+    tpl = UI_SKU_SUB.get(lang)
+    if tpl:
+        def fix_sub(m):
+            try:
+                loc = tpl.format(w=m.group(2), v=m.group(3),
+                                 c=m.group(4).strip(), s=m.group(5).strip())
+            except (KeyError, ValueError):
+                return m.group(0)
+            return m.group(1) + html_lib.escape(loc, quote=False) + m.group(6)
+
+        html = re.sub(
+            r'(<p\b[^>]*class="ss"[^>]*>)(\d+)W constant-voltage LED driver · DC (\d+)V\s+([^·<]+?) ·\s*([^<]+)(</p>)',
+            fix_sub, html, flags=re.S)
+
+    return html
+
+
 def build_page(rel_html, T, META):
     name = rel_html[:-5]                 # strip .html
     url = '/' if name == 'index' else '/' + name
@@ -1024,6 +1202,7 @@ def build_page(rel_html, T, META):
     for lang in target_langs:
         html = translate(raw, T, lang)
         html = apply_translations(html, lang)
+        html = localize_corp_pages(html, lang)
         html = strip_legacy_cookie_logic(html)
         html = inject_privacy_body(html, name, lang)
         html = set_privacy_meta(html, name, lang)
@@ -1045,6 +1224,7 @@ def build_page(rel_html, T, META):
                           BLOG_BODY[lang][name], html, count=1, flags=re.S)
         html = inject_cgs_body(html, name, lang)
         html = inject_blog_cta(html, name, lang)
+        html = localize_ui_chrome(html, lang)
         html = set_html_lang(html, BCP[lang])
         if name == 'index':
             html = set_title_desc(html, META, lang)
@@ -1065,11 +1245,36 @@ def build_page(rel_html, T, META):
         html = inject_og_url(html, page_url, lang)
         html = inject_twitter_image(html, get_og_image(html))
         html = rewrite_urls(html)
+        html = localize_internal_links(html, lang)
+        html = localize_jsonld_urls(html, lang)
         html = inject_switcher(html, lang, page_url)
         html = set_rss_link(html, lang)
         # Breadcrumb only. Product / FAQPage schema already come from gen_pages.py
         # and are localized in place by apply_translations; emitting them again
         # here would create duplicate, conflicting schema.
+        # Product index: expose the four lines as an ItemList (the blog index
+        # already has one). Names come from the localized card headings, so no
+        # new translation strings are needed.
+        if name == 'products':
+            _lines = [html_lib.unescape(re.sub(r'<[^>]+>', '', h)).strip()
+                      for h in re.findall(r'<h3[^>]*>(.*?)</h3>', html, flags=re.S)
+                      if 'data-i18n' not in h][:4]
+            if _lines:
+                _base = DOMAIN + ('' if lang == 'en' else '/' + lang)
+                html = inject_jsonld(html, {
+                    "@context": "https://schema.org", "@type": "ItemList",
+                    "inLanguage": BCP[lang], "name": "CHUGAO product lines",
+                    "numberOfItems": len(_lines),
+                    "itemListElement": [
+                        {"@type": "ListItem", "position": _i + 1,
+                         "name": _n,
+                         "url": _base + _p + '/'}
+                        for _i, (_n, _p) in enumerate(zip(
+                            _lines, ['/products/adapters', '/products/indoor',
+                                     '/products/ip67', '/products/ip65']))
+                    ],
+                }, 'jsonld-itemlist')
+
         h1 = get_h1_text(html)
         if name != 'index' and h1:
             # Localize the baked-in Article "headline" to the page's <h1> (which
