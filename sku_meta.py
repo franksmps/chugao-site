@@ -331,43 +331,43 @@ SKU_META = {
   },
   "zh": {
    "title": "C-100W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
-   "desc": "中国 C-100W 100W 室内 LED 驱动电源, 12V/24V, 主动 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "desc": "中国 C-100W 100W 室内 LED 驱动电源, 12V/24V, 非 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
    "title": "C-100W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China C-100W 100W driver LED de interior, 12V/24V, PFC activo. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "desc": "China C-100W 100W driver LED de interior, 12V/24V, sin PFC. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
    "title": "C-100W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China C-100W 100W driver LED de interior, 12V/24V, PFC ativo. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "desc": "China C-100W 100W driver LED de interior, 12V/24V, sem PFC. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
    "title": "C-100W драйвер LED для помещений 12V/24V Производитель | CHUGAO OEM ODM",
-   "desc": "Китай C-100W 100W драйвер LED для помещений, 12V/24V, активный PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "desc": "Китай C-100W 100W драйвер LED для помещений, 12V/24V, без PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
    "title": "C-100W driver LED d’intérieur 12V/24V Fabricant | CHUGAO OEM ODM",
-   "desc": "Chine C-100W 100W driver LED d’intérieur, 12V/24V, PFC actif. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "desc": "Chine C-100W 100W driver LED d’intérieur, 12V/24V, sans PFC. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
    "title": "C-100W LED-Treiber Innen 12V/24V Hersteller | CHUGAO OEM ODM",
-   "desc": "China C-100W 100W LED-Treiber Innen, 12V/24V, aktiver PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "desc": "China C-100W 100W LED-Treiber Innen, 12V/24V, ohne PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
    "title": "C-100W مشغل LED داخلي 12V/24V مصنع | CHUGAO OEM ODM",
-   "desc": "الصين C-100W 100W مشغل LED داخلي, 12V/24V, PFC نشط. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "desc": "الصين C-100W 100W مشغل LED داخلي, 12V/24V, بدون PFC. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
    "title": "C-100W 屋内用 LED ドライバー 12V/24V 製造元 | CHUGAO OEM ODM",
-   "desc": "中国 C-100W 100W 屋内用 LED ドライバー, 12V/24V, アクティブ PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "desc": "中国 C-100W 100W 屋内用 LED ドライバー, 12V/24V, 非PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
    "title": "C-100W 실내용 LED 구동장치 12V/24V 제조사 | CHUGAO OEM ODM",
-   "desc": "중국 C-100W 100W 실내용 LED 구동장치, 12V/24V, 액티브 PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "desc": "중국 C-100W 100W 실내용 LED 구동장치, 12V/24V, 비PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
    "title": "C-100W driver LED da interno 12V/24V Fabbrica | CHUGAO OEM ODM",
-   "desc": "Cina C-100W 100W driver LED da interno, 12V/24V, PFC attivo. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "desc": "Cina C-100W 100W driver LED da interno, 12V/24V, senza PFC. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/c-200w": {
@@ -377,43 +377,43 @@ SKU_META = {
   },
   "zh": {
    "title": "C-200W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
-   "desc": "中国 C-200W 200W 室内 LED 驱动电源, 12V/24V, 主动 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "desc": "中国 C-200W 200W 室内 LED 驱动电源, 12V/24V, 非 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
    "title": "C-200W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China C-200W 200W driver LED de interior, 12V/24V, PFC activo. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "desc": "China C-200W 200W driver LED de interior, 12V/24V, sin PFC. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
    "title": "C-200W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China C-200W 200W driver LED de interior, 12V/24V, PFC ativo. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "desc": "China C-200W 200W driver LED de interior, 12V/24V, sem PFC. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
    "title": "C-200W драйвер LED для помещений 12V/24V Производитель | CHUGAO OEM ODM",
-   "desc": "Китай C-200W 200W драйвер LED для помещений, 12V/24V, активный PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "desc": "Китай C-200W 200W драйвер LED для помещений, 12V/24V, без PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
    "title": "C-200W driver LED d’intérieur 12V/24V Fabricant | CHUGAO OEM ODM",
-   "desc": "Chine C-200W 200W driver LED d’intérieur, 12V/24V, PFC actif. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "desc": "Chine C-200W 200W driver LED d’intérieur, 12V/24V, sans PFC. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
    "title": "C-200W LED-Treiber Innen 12V/24V Hersteller | CHUGAO OEM ODM",
-   "desc": "China C-200W 200W LED-Treiber Innen, 12V/24V, aktiver PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "desc": "China C-200W 200W LED-Treiber Innen, 12V/24V, ohne PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
    "title": "C-200W مشغل LED داخلي 12V/24V مصنع | CHUGAO OEM ODM",
-   "desc": "الصين C-200W 200W مشغل LED داخلي, 12V/24V, PFC نشط. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "desc": "الصين C-200W 200W مشغل LED داخلي, 12V/24V, بدون PFC. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
    "title": "C-200W 屋内用 LED ドライバー 12V/24V 製造元 | CHUGAO OEM ODM",
-   "desc": "中国 C-200W 200W 屋内用 LED ドライバー, 12V/24V, アクティブ PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "desc": "中国 C-200W 200W 屋内用 LED ドライバー, 12V/24V, 非PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
    "title": "C-200W 실내용 LED 구동장치 12V/24V 제조사 | CHUGAO OEM ODM",
-   "desc": "중국 C-200W 200W 실내용 LED 구동장치, 12V/24V, 액티브 PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "desc": "중국 C-200W 200W 실내용 LED 구동장치, 12V/24V, 비PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
    "title": "C-200W driver LED da interno 12V/24V Fabbrica | CHUGAO OEM ODM",
-   "desc": "Cina C-200W 200W driver LED da interno, 12V/24V, PFC attivo. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "desc": "Cina C-200W 200W driver LED da interno, 12V/24V, senza PFC. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/cgc-100w": {
@@ -423,43 +423,43 @@ SKU_META = {
   },
   "zh": {
    "title": "CGC-100W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-100W 100W 室内 LED 驱动电源, 12V/24V, 主动 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "desc": "中国 CGC-100W 100W 室内 LED 驱动电源, 12V/24V, 非 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
    "title": "CGC-100W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-100W 100W driver LED de interior, 12V/24V, PFC activo. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "desc": "China CGC-100W 100W driver LED de interior, 12V/24V, sin PFC. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
    "title": "CGC-100W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-100W 100W driver LED de interior, 12V/24V, PFC ativo. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "desc": "China CGC-100W 100W driver LED de interior, 12V/24V, sem PFC. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
    "title": "CGC-100W драйвер LED для помещений 12V/24V Производитель | CHUGAO OEM ODM",
-   "desc": "Китай CGC-100W 100W драйвер LED для помещений, 12V/24V, активный PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "desc": "Китай CGC-100W 100W драйвер LED для помещений, 12V/24V, без PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
    "title": "CGC-100W driver LED d’intérieur 12V/24V Fabricant | CHUGAO OEM ODM",
-   "desc": "Chine CGC-100W 100W driver LED d’intérieur, 12V/24V, PFC actif. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "desc": "Chine CGC-100W 100W driver LED d’intérieur, 12V/24V, sans PFC. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
    "title": "CGC-100W LED-Treiber Innen 12V/24V Hersteller | CHUGAO OEM ODM",
-   "desc": "China CGC-100W 100W LED-Treiber Innen, 12V/24V, aktiver PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "desc": "China CGC-100W 100W LED-Treiber Innen, 12V/24V, ohne PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
    "title": "CGC-100W مشغل LED داخلي 12V/24V مصنع | CHUGAO OEM ODM",
-   "desc": "الصين CGC-100W 100W مشغل LED داخلي, 12V/24V, PFC نشط. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "desc": "الصين CGC-100W 100W مشغل LED داخلي, 12V/24V, بدون PFC. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
    "title": "CGC-100W 屋内用 LED ドライバー 12V/24V 製造元 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-100W 100W 屋内用 LED ドライバー, 12V/24V, アクティブ PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "desc": "中国 CGC-100W 100W 屋内用 LED ドライバー, 12V/24V, 非PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
    "title": "CGC-100W 실내용 LED 구동장치 12V/24V 제조사 | CHUGAO OEM ODM",
-   "desc": "중국 CGC-100W 100W 실내용 LED 구동장치, 12V/24V, 액티브 PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "desc": "중국 CGC-100W 100W 실내용 LED 구동장치, 12V/24V, 비PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
    "title": "CGC-100W driver LED da interno 12V/24V Fabbrica | CHUGAO OEM ODM",
-   "desc": "Cina CGC-100W 100W driver LED da interno, 12V/24V, PFC attivo. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "desc": "Cina CGC-100W 100W driver LED da interno, 12V/24V, senza PFC. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/cgc-200w": {
@@ -469,43 +469,43 @@ SKU_META = {
   },
   "zh": {
    "title": "CGC-200W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-200W 200W 室内 LED 驱动电源, 12V/24V, 主动 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "desc": "中国 CGC-200W 200W 室内 LED 驱动电源, 12V/24V, 非 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
    "title": "CGC-200W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-200W 200W driver LED de interior, 12V/24V, PFC activo. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "desc": "China CGC-200W 200W driver LED de interior, 12V/24V, sin PFC. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
    "title": "CGC-200W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-200W 200W driver LED de interior, 12V/24V, PFC ativo. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "desc": "China CGC-200W 200W driver LED de interior, 12V/24V, sem PFC. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
    "title": "CGC-200W драйвер LED для помещений 12V/24V Производитель | CHUGAO OEM ODM",
-   "desc": "Китай CGC-200W 200W драйвер LED для помещений, 12V/24V, активный PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "desc": "Китай CGC-200W 200W драйвер LED для помещений, 12V/24V, без PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
    "title": "CGC-200W driver LED d’intérieur 12V/24V Fabricant | CHUGAO OEM ODM",
-   "desc": "Chine CGC-200W 200W driver LED d’intérieur, 12V/24V, PFC actif. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "desc": "Chine CGC-200W 200W driver LED d’intérieur, 12V/24V, sans PFC. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
    "title": "CGC-200W LED-Treiber Innen 12V/24V Hersteller | CHUGAO OEM ODM",
-   "desc": "China CGC-200W 200W LED-Treiber Innen, 12V/24V, aktiver PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "desc": "China CGC-200W 200W LED-Treiber Innen, 12V/24V, ohne PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
    "title": "CGC-200W مشغل LED داخلي 12V/24V مصنع | CHUGAO OEM ODM",
-   "desc": "الصين CGC-200W 200W مشغل LED داخلي, 12V/24V, PFC نشط. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "desc": "الصين CGC-200W 200W مشغل LED داخلي, 12V/24V, بدون PFC. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
    "title": "CGC-200W 屋内用 LED ドライバー 12V/24V 製造元 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-200W 200W 屋内用 LED ドライバー, 12V/24V, アクティブ PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "desc": "中国 CGC-200W 200W 屋内用 LED ドライバー, 12V/24V, 非PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
    "title": "CGC-200W 실내용 LED 구동장치 12V/24V 제조사 | CHUGAO OEM ODM",
-   "desc": "중국 CGC-200W 200W 실내용 LED 구동장치, 12V/24V, 액티브 PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "desc": "중국 CGC-200W 200W 실내용 LED 구동장치, 12V/24V, 비PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
    "title": "CGC-200W driver LED da interno 12V/24V Fabbrica | CHUGAO OEM ODM",
-   "desc": "Cina CGC-200W 200W driver LED da interno, 12V/24V, PFC attivo. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "desc": "Cina CGC-200W 200W driver LED da interno, 12V/24V, senza PFC. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/cgc-400w": {
@@ -515,43 +515,43 @@ SKU_META = {
   },
   "zh": {
    "title": "CGC-400W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-400W 400W 室内 LED 驱动电源, 12V/24V, 主动 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "desc": "中国 CGC-400W 400W 室内 LED 驱动电源, 12V/24V, 非 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
    "title": "CGC-400W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-400W 400W driver LED de interior, 12V/24V, PFC activo. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "desc": "China CGC-400W 400W driver LED de interior, 12V/24V, sin PFC. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
    "title": "CGC-400W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-400W 400W driver LED de interior, 12V/24V, PFC ativo. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "desc": "China CGC-400W 400W driver LED de interior, 12V/24V, sem PFC. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
    "title": "CGC-400W драйвер LED для помещений 12V/24V Производитель | CHUGAO OEM ODM",
-   "desc": "Китай CGC-400W 400W драйвер LED для помещений, 12V/24V, активный PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "desc": "Китай CGC-400W 400W драйвер LED для помещений, 12V/24V, без PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
    "title": "CGC-400W driver LED d’intérieur 12V/24V Fabricant | CHUGAO OEM ODM",
-   "desc": "Chine CGC-400W 400W driver LED d’intérieur, 12V/24V, PFC actif. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "desc": "Chine CGC-400W 400W driver LED d’intérieur, 12V/24V, sans PFC. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
    "title": "CGC-400W LED-Treiber Innen 12V/24V Hersteller | CHUGAO OEM ODM",
-   "desc": "China CGC-400W 400W LED-Treiber Innen, 12V/24V, aktiver PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "desc": "China CGC-400W 400W LED-Treiber Innen, 12V/24V, ohne PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
    "title": "CGC-400W مشغل LED داخلي 12V/24V مصنع | CHUGAO OEM ODM",
-   "desc": "الصين CGC-400W 400W مشغل LED داخلي, 12V/24V, PFC نشط. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "desc": "الصين CGC-400W 400W مشغل LED داخلي, 12V/24V, بدون PFC. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
    "title": "CGC-400W 屋内用 LED ドライバー 12V/24V 製造元 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-400W 400W 屋内用 LED ドライバー, 12V/24V, アクティブ PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "desc": "中国 CGC-400W 400W 屋内用 LED ドライバー, 12V/24V, 非PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
    "title": "CGC-400W 실내용 LED 구동장치 12V/24V 제조사 | CHUGAO OEM ODM",
-   "desc": "중국 CGC-400W 400W 실내용 LED 구동장치, 12V/24V, 액티브 PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "desc": "중국 CGC-400W 400W 실내용 LED 구동장치, 12V/24V, 비PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
    "title": "CGC-400W driver LED da interno 12V/24V Fabbrica | CHUGAO OEM ODM",
-   "desc": "Cina CGC-400W 400W driver LED da interno, 12V/24V, PFC attivo. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "desc": "Cina CGC-400W 400W driver LED da interno, 12V/24V, senza PFC. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/c-60w": {
@@ -561,43 +561,43 @@ SKU_META = {
   },
   "zh": {
    "title": "C-60W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
-   "desc": "中国 C-60W 60W 室内 LED 驱动电源, 12V/24V, 主动 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "desc": "中国 C-60W 60W 室内 LED 驱动电源, 12V/24V, 非 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
    "title": "C-60W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China C-60W 60W driver LED de interior, 12V/24V, PFC activo. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "desc": "China C-60W 60W driver LED de interior, 12V/24V, sin PFC. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
    "title": "C-60W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China C-60W 60W driver LED de interior, 12V/24V, PFC ativo. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "desc": "China C-60W 60W driver LED de interior, 12V/24V, sem PFC. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
    "title": "C-60W драйвер LED для помещений 12V/24V Производитель | CHUGAO OEM ODM",
-   "desc": "Китай C-60W 60W драйвер LED для помещений, 12V/24V, активный PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "desc": "Китай C-60W 60W драйвер LED для помещений, 12V/24V, без PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
    "title": "C-60W driver LED d’intérieur 12V/24V Fabricant | CHUGAO OEM ODM",
-   "desc": "Chine C-60W 60W driver LED d’intérieur, 12V/24V, PFC actif. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "desc": "Chine C-60W 60W driver LED d’intérieur, 12V/24V, sans PFC. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
    "title": "C-60W LED-Treiber Innen 12V/24V Hersteller | CHUGAO OEM ODM",
-   "desc": "China C-60W 60W LED-Treiber Innen, 12V/24V, aktiver PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "desc": "China C-60W 60W LED-Treiber Innen, 12V/24V, ohne PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
    "title": "C-60W مشغل LED داخلي 12V/24V مصنع | CHUGAO OEM ODM",
-   "desc": "الصين C-60W 60W مشغل LED داخلي, 12V/24V, PFC نشط. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "desc": "الصين C-60W 60W مشغل LED داخلي, 12V/24V, بدون PFC. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
    "title": "C-60W 屋内用 LED ドライバー 12V/24V 製造元 | CHUGAO OEM ODM",
-   "desc": "中国 C-60W 60W 屋内用 LED ドライバー, 12V/24V, アクティブ PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "desc": "中国 C-60W 60W 屋内用 LED ドライバー, 12V/24V, 非PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
    "title": "C-60W 실내용 LED 구동장치 12V/24V 제조사 | CHUGAO OEM ODM",
-   "desc": "중국 C-60W 60W 실내용 LED 구동장치, 12V/24V, 액티브 PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "desc": "중국 C-60W 60W 실내용 LED 구동장치, 12V/24V, 비PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
    "title": "C-60W driver LED da interno 12V/24V Fabbrica | CHUGAO OEM ODM",
-   "desc": "Cina C-60W 60W driver LED da interno, 12V/24V, PFC attivo. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "desc": "Cina C-60W 60W driver LED da interno, 12V/24V, senza PFC. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/cgc-48w": {
@@ -607,43 +607,43 @@ SKU_META = {
   },
   "zh": {
    "title": "CGC-48W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-48W 48W 室内 LED 驱动电源, 12V/24V, 主动 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "desc": "中国 CGC-48W 48W 室内 LED 驱动电源, 12V/24V, 非 PFC. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
    "title": "CGC-48W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-48W 48W driver LED de interior, 12V/24V, PFC activo. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "desc": "China CGC-48W 48W driver LED de interior, 12V/24V, sin PFC. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
    "title": "CGC-48W driver LED de interior 12V/24V Fabricante | CHUGAO OEM ODM",
-   "desc": "China CGC-48W 48W driver LED de interior, 12V/24V, PFC ativo. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "desc": "China CGC-48W 48W driver LED de interior, 12V/24V, sem PFC. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
    "title": "CGC-48W драйвер LED для помещений 12V/24V Производитель | CHUGAO OEM ODM",
-   "desc": "Китай CGC-48W 48W драйвер LED для помещений, 12V/24V, активный PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "desc": "Китай CGC-48W 48W драйвер LED для помещений, 12V/24V, без PFC. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
    "title": "CGC-48W driver LED d’intérieur 12V/24V Fabricant | CHUGAO OEM ODM",
-   "desc": "Chine CGC-48W 48W driver LED d’intérieur, 12V/24V, PFC actif. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "desc": "Chine CGC-48W 48W driver LED d’intérieur, 12V/24V, sans PFC. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
    "title": "CGC-48W LED-Treiber Innen 12V/24V Hersteller | CHUGAO OEM ODM",
-   "desc": "China CGC-48W 48W LED-Treiber Innen, 12V/24V, aktiver PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "desc": "China CGC-48W 48W LED-Treiber Innen, 12V/24V, ohne PFC. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
    "title": "CGC-48W مشغل LED داخلي 12V/24V مصنع | CHUGAO OEM ODM",
-   "desc": "الصين CGC-48W 48W مشغل LED داخلي, 12V/24V, PFC نشط. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "desc": "الصين CGC-48W 48W مشغل LED داخلي, 12V/24V, بدون PFC. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
    "title": "CGC-48W 屋内用 LED ドライバー 12V/24V 製造元 | CHUGAO OEM ODM",
-   "desc": "中国 CGC-48W 48W 屋内用 LED ドライバー, 12V/24V, アクティブ PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "desc": "中国 CGC-48W 48W 屋内用 LED ドライバー, 12V/24V, 非PFC. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
    "title": "CGC-48W 실내용 LED 구동장치 12V/24V 제조사 | CHUGAO OEM ODM",
-   "desc": "중국 CGC-48W 48W 실내용 LED 구동장치, 12V/24V, 액티브 PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "desc": "중국 CGC-48W 48W 실내용 LED 구동장치, 12V/24V, 비PFC. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
    "title": "CGC-48W driver LED da interno 12V/24V Fabbrica | CHUGAO OEM ODM",
-   "desc": "Cina CGC-48W 48W driver LED da interno, 12V/24V, PFC attivo. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "desc": "Cina CGC-48W 48W driver LED da interno, 12V/24V, senza PFC. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/cgb-100w": {
@@ -1158,44 +1158,44 @@ SKU_META = {
    "desc": "China FYG-400W 400W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
-   "title": "FYG-400W IP65 防雨 LED 驱动电源 12V/24V | CHUGAO OEM ODM",
-   "desc": "中国 FYG-400W 400W IP65 防雨 LED 驱动电源, 12V/24V, 金属外壳. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "title": "FYG-400W IP43 防雨 LED 驱动电源 12V/24V | CHUGAO OEM ODM",
+   "desc": "中国 FYG-400W 400W IP43 防雨 LED 驱动电源, 12V/24V, 金属外壳. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
-   "title": "FYG-400W driver LED IP65 anti-lluvia 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-400W 400W driver LED IP65 anti-lluvia, 12V/24V, carcasa metálica. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "title": "FYG-400W driver LED IP43 anti-lluvia 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-400W 400W driver LED IP43 anti-lluvia, 12V/24V, carcasa metálica. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
-   "title": "FYG-400W driver LED IP65 à prova de chuva 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-400W 400W driver LED IP65 à prova de chuva, 12V/24V, caixa metálica. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "title": "FYG-400W driver LED IP43 à prova de chuva 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-400W 400W driver LED IP43 à prova de chuva, 12V/24V, caixa metálica. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
-   "title": "FYG-400W дождезащищённый драйвер LED IP65 12V/24V | CHUGAO OEM ODM",
-   "desc": "Китай FYG-400W 400W дождезащищённый драйвер LED IP65, 12V/24V, металлокорпус. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "title": "FYG-400W дождезащищённый драйвер LED IP43 12V/24V | CHUGAO OEM ODM",
+   "desc": "Китай FYG-400W 400W дождезащищённый драйвер LED IP43, 12V/24V, металлокорпус. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
-   "title": "FYG-400W driver LED IP65 anti-pluie 12V/24V | CHUGAO OEM ODM",
-   "desc": "Chine FYG-400W 400W driver LED IP65 anti-pluie, 12V/24V, boîtier métallique. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "title": "FYG-400W driver LED IP43 anti-pluie 12V/24V | CHUGAO OEM ODM",
+   "desc": "Chine FYG-400W 400W driver LED IP43 anti-pluie, 12V/24V, boîtier métallique. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
-   "title": "FYG-400W IP65 regengeschützter LED-Treiber 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-400W 400W IP65 regengeschützter LED-Treiber, 12V/24V, Metallgehäuse. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "title": "FYG-400W IP43 regengeschützter LED-Treiber 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-400W 400W IP43 regengeschützter LED-Treiber, 12V/24V, Metallgehäuse. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
-   "title": "FYG-400W مشغل LED مقاوم للمطر IP65 12V/24V | CHUGAO OEM ODM",
-   "desc": "الصين FYG-400W 400W مشغل LED مقاوم للمطر IP65, 12V/24V, هيكل معدني. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "title": "FYG-400W مشغل LED مقاوم للمطر IP43 12V/24V | CHUGAO OEM ODM",
+   "desc": "الصين FYG-400W 400W مشغل LED مقاوم للمطر IP43, 12V/24V, هيكل معدني. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
-   "title": "FYG-400W IP65 防雨 LED ドライバー 12V/24V | CHUGAO OEM ODM",
-   "desc": "中国 FYG-400W 400W IP65 防雨 LED ドライバー, 12V/24V, 金属ケース. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "title": "FYG-400W IP43 防雨 LED ドライバー 12V/24V | CHUGAO OEM ODM",
+   "desc": "中国 FYG-400W 400W IP43 防雨 LED ドライバー, 12V/24V, 金属ケース. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
-   "title": "FYG-400W IP65 방우 LED 구동장치 12V/24V | CHUGAO OEM ODM",
-   "desc": "중국 FYG-400W 400W IP65 방우 LED 구동장치, 12V/24V, 금속 케이스. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "title": "FYG-400W IP43 방우 LED 구동장치 12V/24V | CHUGAO OEM ODM",
+   "desc": "중국 FYG-400W 400W IP43 방우 LED 구동장치, 12V/24V, 금속 케이스. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
-   "title": "FYG-400W driver LED anti-pioggia IP65 12V/24V | CHUGAO OEM ODM",
-   "desc": "Cina FYG-400W 400W driver LED anti-pioggia IP65, 12V/24V, custodia metallica. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "title": "FYG-400W driver LED anti-pioggia IP43 12V/24V | CHUGAO OEM ODM",
+   "desc": "Cina FYG-400W 400W driver LED anti-pioggia IP43, 12V/24V, custodia metallica. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  },
  "products/fyg-600w": {
@@ -1204,44 +1204,44 @@ SKU_META = {
    "desc": "China FYG-600W 600W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
-   "title": "FYG-600W IP65 防雨 LED 驱动电源 12V/24V | CHUGAO OEM ODM",
-   "desc": "中国 FYG-600W 600W IP65 防雨 LED 驱动电源, 12V/24V, 金属外壳. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
+   "title": "FYG-600W IP43 防雨 LED 驱动电源 12V/24V | CHUGAO OEM ODM",
+   "desc": "中国 FYG-600W 600W IP43 防雨 LED 驱动电源, 12V/24V, 金属外壳. CE/RoHS, 3 年质保, 50 台起订, OEM ODM."
   },
   "es": {
-   "title": "FYG-600W driver LED IP65 anti-lluvia 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-600W 600W driver LED IP65 anti-lluvia, 12V/24V, carcasa metálica. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
+   "title": "FYG-600W driver LED IP43 anti-lluvia 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-600W 600W driver LED IP43 anti-lluvia, 12V/24V, carcasa metálica. CE/RoHS, garantía 3 años, pedido mínimo 50 uds, OEM ODM."
   },
   "pt": {
-   "title": "FYG-600W driver LED IP65 à prova de chuva 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-600W 600W driver LED IP65 à prova de chuva, 12V/24V, caixa metálica. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
+   "title": "FYG-600W driver LED IP43 à prova de chuva 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-600W 600W driver LED IP43 à prova de chuva, 12V/24V, caixa metálica. CE/RoHS, garantia 3 anos, pedido mínimo 50 peças, OEM ODM."
   },
   "ru": {
-   "title": "FYG-600W дождезащищённый драйвер LED IP65 12V/24V | CHUGAO OEM ODM",
-   "desc": "Китай FYG-600W 600W дождезащищённый драйвер LED IP65, 12V/24V, металлокорпус. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
+   "title": "FYG-600W дождезащищённый драйвер LED IP43 12V/24V | CHUGAO OEM ODM",
+   "desc": "Китай FYG-600W 600W дождезащищённый драйвер LED IP43, 12V/24V, металлокорпус. CE/RoHS, гарантия 3 года, минимальный заказ 50 шт, OEM ODM."
   },
   "fr": {
-   "title": "FYG-600W driver LED IP65 anti-pluie 12V/24V | CHUGAO OEM ODM",
-   "desc": "Chine FYG-600W 600W driver LED IP65 anti-pluie, 12V/24V, boîtier métallique. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
+   "title": "FYG-600W driver LED IP43 anti-pluie 12V/24V | CHUGAO OEM ODM",
+   "desc": "Chine FYG-600W 600W driver LED IP43 anti-pluie, 12V/24V, boîtier métallique. CE/RoHS, garantie 3 ans, commande minimum 50 pièces, OEM ODM."
   },
   "de": {
-   "title": "FYG-600W IP65 regengeschützter LED-Treiber 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-600W 600W IP65 regengeschützter LED-Treiber, 12V/24V, Metallgehäuse. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
+   "title": "FYG-600W IP43 regengeschützter LED-Treiber 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-600W 600W IP43 regengeschützter LED-Treiber, 12V/24V, Metallgehäuse. CE/RoHS, 3 Jahre Garantie, Mindestmenge 50 Stk, OEM ODM."
   },
   "ar": {
-   "title": "FYG-600W مشغل LED مقاوم للمطر IP65 12V/24V | CHUGAO OEM ODM",
-   "desc": "الصين FYG-600W 600W مشغل LED مقاوم للمطر IP65, 12V/24V, هيكل معدني. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
+   "title": "FYG-600W مشغل LED مقاوم للمطر IP43 12V/24V | CHUGAO OEM ODM",
+   "desc": "الصين FYG-600W 600W مشغل LED مقاوم للمطر IP43, 12V/24V, هيكل معدني. CE/RoHS, ضمان 3 سنوات, الحد الأدنى 50 قطعة, OEM ODM."
   },
   "ja": {
-   "title": "FYG-600W IP65 防雨 LED ドライバー 12V/24V | CHUGAO OEM ODM",
-   "desc": "中国 FYG-600W 600W IP65 防雨 LED ドライバー, 12V/24V, 金属ケース. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
+   "title": "FYG-600W IP43 防雨 LED ドライバー 12V/24V | CHUGAO OEM ODM",
+   "desc": "中国 FYG-600W 600W IP43 防雨 LED ドライバー, 12V/24V, 金属ケース. CE/RoHS, 3 年保証, 最小ロット 50 台, OEM ODM."
   },
   "ko": {
-   "title": "FYG-600W IP65 방우 LED 구동장치 12V/24V | CHUGAO OEM ODM",
-   "desc": "중국 FYG-600W 600W IP65 방우 LED 구동장치, 12V/24V, 금속 케이스. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
+   "title": "FYG-600W IP43 방우 LED 구동장치 12V/24V | CHUGAO OEM ODM",
+   "desc": "중국 FYG-600W 600W IP43 방우 LED 구동장치, 12V/24V, 금속 케이스. CE/RoHS, 3년 보증, 최소 주문 50대, OEM ODM."
   },
   "it": {
-   "title": "FYG-600W driver LED anti-pioggia IP65 12V/24V | CHUGAO OEM ODM",
-   "desc": "Cina FYG-600W 600W driver LED anti-pioggia IP65, 12V/24V, custodia metallica. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
+   "title": "FYG-600W driver LED anti-pioggia IP43 12V/24V | CHUGAO OEM ODM",
+   "desc": "Cina FYG-600W 600W driver LED anti-pioggia IP43, 12V/24V, custodia metallica. CE/RoHS, garanzia 3 anni, ordine minimo 50 pz, OEM ODM."
   }
  }
 }
