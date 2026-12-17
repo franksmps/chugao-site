@@ -53,7 +53,7 @@ T.en = {
   h_title:"LED switching power supplies, made in China",
   h_sub:"Adapters 5-200W, indoor 6-1000W, IP67 10-400W, IP43 100-600W. Factory price. CE / RoHS on all. UL on request.",
   h_btn_p:"See products",h_btn_q:"Get a quote",
-  s_y:"18",s_y_l:"years in business",s_c:"42",s_c_l:"countries shipped to",s_m:"68",s_m_l:"active SKUs",
+  s_y:"2008",s_y_l:"in business since",s_c:"42",s_c_l:"countries shipped to",s_m:"68",s_m_l:"active SKUs",
   h_img_cap:"CHUGAO LED power supplies, made in Zhongshan, China",
   t_ce:"CE",t_ul:"UL on request",t_rohs:"RoHS",t_iso:"ISO 9001",t_bis:"BIS (India)",t_moq:"50 pcs MOQ",t_ship:"FOB Shenzhen / Zhongshan",
   a_title:"About CHUGAO",
@@ -2070,8 +2070,6 @@ function setLang(lang) {
         continue;
       }
     }
-    // Auto-calculate years in business from founding year (2008) so it never goes stale
-    if (key === "s_y") { val = String(new Date().getFullYear() - 2008); }
     if (node.tagName === "INPUT" || node.tagName === "TEXTAREA") {
       node.placeholder = val;
     } else {
