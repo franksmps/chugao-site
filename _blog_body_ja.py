@@ -51,13 +51,13 @@ BLOG_BODY['ja']['blog-1'] = """<main class="article">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">IP 等級</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">粉塵</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">水</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">用途</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP20</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">保護なし</td><td style="padding:10px 14px;border:1px solid var(--b)">水保護なし</td><td style="padding:10px 14px;border:1px solid var(--b)">屋内の乾燥場所のみ</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">粉塵密閉</td><td style="padding:10px 14px;border:1px solid var(--b)">ウォータージェット（全方向）</td><td style="padding:10px 14px;border:1px solid var(--b)">屋外露出・洗浄エリア</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">粉塵密閉</td><td style="padding:10px 14px;border:1px solid var(--b)">ウォータージェット（全方向）</td><td style="padding:10px 14px;border:1px solid var(--b)">屋外露出・洗浄エリア</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">粉塵密閉</td><td style="padding:10px 14px;border:1px solid var(--b)">1m までの浸水</td><td style="padding:10px 14px;border:1px solid var(--b)">一時的な水没・浸水リスク</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">粉塵密閉</td><td style="padding:10px 14px;border:1px solid var(--b)">連続浸水</td><td style="padding:10px 14px;border:1px solid var(--b)">水中器具・深い水没</td></tr>
 </tbody>
 </table>
 
-<p>迷ったら、必要と思うより 1 段階上を選んでください。100W ドライバーでの IP20 と IP65 の価格差は、工場直販価格で通常 3 ドル未満です。</p>
+<p>迷ったら、必要と思うより 1 段階上を選んでください。100W ドライバーでの IP20 と IP43 の価格差は、工場直販価格で通常 3 ドル未満です。</p>
 
 <h2>ステップ 3：入力電圧の互換性を確認する</h2>
 
@@ -70,16 +70,16 @@ BLOG_BODY['ja']['blog-1'] = """<main class="article">
 <li><strong>産業／船舶：</strong>多くの場合 277V、380V、または 480V 三相</li>
 </ul>
 
-<p>入力範囲は製品ラインによって異なります。アダプターは 100–240V AC、屋内・IP65・IP67 モデルは 190–264V（IP67 は最大 340V）に対応します。お使いのモデルの正確な入力範囲は<a href="/#specs">仕様表</a>で確認し、仕向地の系統電圧と一致することを確かめてください。</p>
+<p>入力範囲は製品ラインによって異なります。アダプターは 100–240V AC、屋内・IP43・IP67 モデルは 190–264V（IP67 は最大 340V）に対応します。お使いのモデルの正確な入力範囲は<a href="/#specs">仕様表</a>で確認し、仕向地の系統電圧と一致することを確かめてください。</p>
 
 <h2>クイック確認チェックリスト</h2>
 
 <ol>
 <li>LED 総負荷ワット数を合計 &rarr; 1.25 を掛ける &rarr; 最も近い標準ドライバーサイズに切り上げる。</li>
-<li>設置環境を確認 &rarr; 屋内（IP20）、屋外／防雨（IP65）、または水没リスク（IP67/IP68）。</li>
+<li>設置環境を確認 &rarr; 屋内（IP20）、屋外／防雨（IP43）、または水没リスク（IP67/IP68）。</li>
 <li>仕向国の系統電圧を確認 &rarr; 110V 地域か 220V 地域か。</li>
 <li>任意：調光が必要ですか？（0-10V、PWM、DALI、Triac——発注時に指定）</li>
-<li>任意：UL 認証が必要ですか？（コスト増、モデルごとに 2〜3 週間のリードタイム）</li>
+<li>任意：UL 認証が必要ですか？（コスト増、モデルごとに 4〜6 週間のリードタイム）</li>
 </ol>
 
 <div class="cta-box">
@@ -89,19 +89,19 @@ BLOG_BODY['ja']['blog-1'] = """<main class="article">
 </div>
 
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">看板やテープ照明向けの広入力・コンセント／デスクトップ型アダプター。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">パネル・ダウンライト・商業器具向けの高効率ドライバー。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">屋外・景観プロジェクト向けの水没対応電源。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">看板やテープ照明向けの広入力・コンセント／デスクトップ型アダプター。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">パネル・ダウンライト・商業器具向けの高効率ドライバー。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">屋外・景観プロジェクト向けの水没対応電源。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP65・IP67・IP68 の選び方</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP43・IP67・IP68 の選び方</span></a>
   <a class="rel-card" href="/blog-3/"><span class="rel-cat">業界動向</span><span class="rel-title">2026 年の LED 市場：私たちが見ているもの</span></a>
   <a class="rel-card" href="/blog-4/"><span class="rel-cat">規制</span><span class="rel-title">LED ドライバーの BIS 認証：インド輸入ガイド</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">技術深掘り</span><span class="rel-title">LED ドライバーの寿命：MTBF、L70、実際の使用年数</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="記事ナビゲーション"><a class="pn-prev" href="/blog/"><span class="pn-lab">すべての記事</span><span class="pn-t">現場ノート</span></a><a class="pn-next" href="/blog-2/" rel="next"><span class="pn-lab">次の記事</span><span class="pn-t">IP20・IP65・IP67・IP68 の選び方</span></a></nav>
+<nav class="post-nav" aria-label="記事ナビゲーション"><a class="pn-prev" href="/blog/"><span class="pn-lab">すべての記事</span><span class="pn-t">現場ノート</span></a><a class="pn-next" href="/blog-2/" rel="next"><span class="pn-lab">次の記事</span><span class="pn-t">IP20・IP43・IP67・IP68 の選び方</span></a></nav>
 </main>"""
 
 
@@ -223,7 +223,7 @@ BLOG_BODY['ja']['blog-2'] = """<main class="article">
 <a href="/#inquiry" class="btn">おすすめを聞く</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">建物ファサードや看板向けの粉塵密閉・耐ジェット電源。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">トンネル・プール・浸水しやすいエリア向けの一時浸水保護。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">建物ファサードや看板向けの粉塵密閉・耐ジェット電源。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">トンネル・プール・浸水しやすいエリア向けの一時浸水保護。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
@@ -265,12 +265,12 @@ BLOG_BODY['ja']['blog-3'] = """<main class="article">
 
 <h2>トレンド 1：IP67 が既定の要求に</h2>
 
-<p>3 年前、屋外の標準仕様は IP65 でした。2025 年には、<strong>屋外ドライバー受注の 62% が IP67 を指定</strong>しました。100W で価格差は 1 台 1〜3 ドルまで縮まり、お客様は保証クレームに対応するより、浸水の余裕を選んでいます。</p>
+<p>3 年前、屋外の標準仕様は IP43 でした。2025 年には、<strong>屋外ドライバー受注の 62% が IP67 を指定</strong>しました。100W で価格差は 1 台 1〜3 ドルまで縮まり、お客様は保証クレームに対応するより、浸水の余裕を選んでいます。</p>
 
 <p>これは特に次の分野で顕著です。</p>
 <ul>
 <li><strong>景観照明の施工業者</strong>——一度の大雨で、週末を費やしてドライバーを交換することになります</li>
-<li><strong>看板メーカー</strong>——取付点に結露がたまり、IP65 では完全に対応できません</li>
+<li><strong>看板メーカー</strong>——取付点に結露がたまり、IP43 では完全に対応できません</li>
 <li><strong>インフラプロジェクト</strong>（駐車場、トンネル、交通）——仕様策定者は今や既定で IP67 を書きます</li>
 </ul>
 
@@ -352,19 +352,19 @@ BLOG_BODY['ja']['blog-3'] = """<main class="article">
 <a href="/#inquiry" class="btn">問い合わせを始める</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">屋外・景観照明向けで最も成長している輸出ライン。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">看板筐体やファサード照明向けの大量生産主力。</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">世界の小売・住宅プロジェクト向けのコンパクトなアダプター。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">屋外・景観照明向けで最も成長している輸出ライン。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">看板筐体やファサード照明向けの大量生産主力。</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">世界の小売・住宅プロジェクト向けのコンパクトなアダプター。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技術</span><span class="rel-title">3 ステップで正しい LED 電源を選ぶ</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP65・IP67・IP68 の選び方</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP43・IP67・IP68 の選び方</span></a>
   <a class="rel-card" href="/blog-4/"><span class="rel-cat">規制</span><span class="rel-title">LED ドライバーの BIS 認証：インド輸入ガイド</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">技術深掘り</span><span class="rel-title">LED ドライバーの寿命：MTBF、L70、実際の使用年数</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="記事ナビゲーション"><a class="pn-prev" href="/blog-2/" rel="prev"><span class="pn-lab">前の記事</span><span class="pn-t">IP20・IP65・IP67・IP68 の選び方</span></a><a class="pn-next" href="/blog-4/" rel="next"><span class="pn-lab">次の記事</span><span class="pn-t">LED ドライバーの BIS 認証：インド輸入ガイド</span></a></nav>
+<nav class="post-nav" aria-label="記事ナビゲーション"><a class="pn-prev" href="/blog-2/" rel="prev"><span class="pn-lab">前の記事</span><span class="pn-t">IP20・IP43・IP67・IP68 の選び方</span></a><a class="pn-next" href="/blog-4/" rel="next"><span class="pn-lab">次の記事</span><span class="pn-t">LED ドライバーの BIS 認証：インド輸入ガイド</span></a></nav>
 </main>"""
 
 
@@ -452,13 +452,13 @@ BLOG_BODY['ja']['blog-4'] = """<main class="article">
 </div>
 
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">インド向け出荷に対応した BIS 登録モデル。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">インド準拠のラベルを備えた BIS 適用電源。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">インド向け出荷に対応した BIS 登録モデル。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">インド準拠のラベルを備えた BIS 適用電源。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技術</span><span class="rel-title">3 ステップで正しい LED 電源を選ぶ</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP65・IP67・IP68 の選び方</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP43・IP67・IP68 の選び方</span></a>
   <a class="rel-card" href="/blog-3/"><span class="rel-cat">業界動向</span><span class="rel-title">2026 年の LED 市場：私たちが見ているもの</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">技術深掘り</span><span class="rel-title">LED ドライバーの寿命：MTBF、L70、実際の使用年数</span></a>
   </div>
@@ -529,7 +529,7 @@ BLOG_BODY['ja']['blog-5'] = """<main class="article">
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">小売看板（1 日 8〜12 時間）</td><td style="padding:10px 14px;border:1px solid var(--b)">アダプター／屋内 IP20</td><td style="padding:10px 14px;border:1px solid var(--b)">8〜12 年</td><td style="padding:10px 14px;border:1px solid var(--b)">1 日の稼働時間が短く、単体寿命の短さを相殺</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">屋外ファサード照明（1 日 12 時間以上）</td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 防水</td><td style="padding:10px 14px;border:1px solid var(--b)">10〜14 年</td><td style="padding:10px 14px;border:1px solid var(--b)">密閉ポッティングが湿度と温度変化に対応</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">産業 24/7（倉庫）</td><td style="padding:10px 14px;border:1px solid var(--b)">IP65 防雨または産業用 CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5〜7 年</td><td style="padding:10px 14px;border:1px solid var(--b)">連続高温運転が摩耗を加速</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">産業 24/7（倉庫）</td><td style="padding:10px 14px;border:1px solid var(--b)">IP43 防雨または産業用 CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5〜7 年</td><td style="padding:10px 14px;border:1px solid var(--b)">連続高温運転が摩耗を加速</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">海洋／噴水</td><td style="padding:10px 14px;border:1px solid var(--b)">IP68 定格モデル</td><td style="padding:10px 14px;border:1px solid var(--b)">8〜12 年</td><td style="padding:10px 14px;border:1px solid var(--b)">完全浸水定格、塩水噴霧試験済み</td></tr>
 </tbody>
 </table>
@@ -557,19 +557,19 @@ BLOG_BODY['ja']['blog-5'] = """<main class="article">
 </div>
 
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">すべての定格に MTBF データを備えた長寿命アダプター。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">商業・建築器具向けの L70 定格ドライバー。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">屋外での長い供用寿命のためのポッティング密閉。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">50,000 時間以上の屋外運転向けに設計された堅牢なドライバー。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">すべての定格に MTBF データを備えた長寿命アダプター。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">商業・建築器具向けの L70 定格ドライバー。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">屋外での長い供用寿命のためのポッティング密閉。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">50,000 時間以上の屋外運転向けに設計された堅牢なドライバー。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技術</span><span class="rel-title">3 ステップで正しい LED 電源を選ぶ</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP65・IP67・IP68 の選び方</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP43・IP67・IP68 の選び方</span></a>
   <a class="rel-card" href="/blog-3/"><span class="rel-cat">業界動向</span><span class="rel-title">2026 年の LED 市場：私たちが見ているもの</span></a>
   <a class="rel-card" href="/blog-4/"><span class="rel-cat">規制</span><span class="rel-title">LED ドライバーの BIS 認証：インド輸入ガイド</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="記事ナビゲーション"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">前の記事</span><span class="pn-t">LED ドライバーの BIS 認証：インド輸入ガイド</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">次の記事</span><span class="pn-t">IP67 と IP65 の LED ドライバー：どちらの等級が必要？</span></a></nav>
+<nav class="post-nav" aria-label="記事ナビゲーション"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">前の記事</span><span class="pn-t">LED ドライバーの BIS 認証：インド輸入ガイド</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">次の記事</span><span class="pn-t">IP67 と IP43 の LED ドライバー：どちらの等級が必要？</span></a></nav>
 </main>"""
 
 
@@ -608,7 +608,7 @@ BLOG_BODY['ja']['blog-9'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">保持する出力</td><td style="padding:10px 14px;border:1px solid var(--b)">電圧（12/24/36/48V）</td><td style="padding:10px 14px;border:1px solid var(--b)">電流（350-1500mA）</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">駆動対象</td><td style="padding:10px 14px;border:1px solid var(--b)">テープ、モジュール、看板</td><td style="padding:10px 14px;border:1px solid var(--b)">素の大出力 LED、ダウンライト</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">基板上の安定化</td><td style="padding:10px 14px;border:1px solid var(--b)">LED 製品側</td><td style="padding:10px 14px;border:1px solid var(--b)">ドライバー側</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">CHUGAO の代表ライン</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">アダプター 5-200W</a>、<a href="/products/indoor/">屋内 50-400W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">屋内／IP67（要望に応じて）</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">CHUGAO の代表ライン</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">アダプター 5-200W</a>、<a href="/products/indoor/">屋内 6-1000W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">屋内／IP67（要望に応じて）</td></tr>
 </tbody>
 </table>
 
@@ -635,7 +635,7 @@ BLOG_BODY['ja']['blog-9'] = """<main class="article">
 <a href="/#inquiry" class="btn">CV か CC かを確認</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">シーリングやパネル灯向けのアクティブ PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">シーリングやパネル灯向けの非PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
@@ -679,7 +679,7 @@ BLOG_BODY['ja']['blog-10'] = """<main class="article">
 
 <h2>PWM：最も滑らか、看板に最適</h2>
 
-<p>PWM 調光は DC 出力を高周波で切り刻みます。電流レベルを変えないため、調光しても色温度のずれがありません——<a href="/products/ip65/">看板</a> や、フリッカーが許されないカメラ・放送環境で重要です。PWM は DC 側にあるため、定電圧ドライバーと組み合わせます。</p>
+<p>PWM 調光は DC 出力を高周波で切り刻みます。電流レベルを変えないため、調光しても色温度のずれがありません——<a href="/products/ip43/">看板</a> や、フリッカーが許されないカメラ・放送環境で重要です。PWM は DC 側にあるため、定電圧ドライバーと組み合わせます。</p>
 
 <h2>DALI：アドレッサブルなビル制御</h2>
 
@@ -711,12 +711,12 @@ BLOG_BODY['ja']['blog-10'] = """<main class="article">
 <a href="/#inquiry" class="btn">調光タイプを確認</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">シーリングやパネル灯向けのアクティブ PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">シーリングやパネル灯向けの非PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-11/"><span class="rel-cat">購入ガイド</span><span class="rel-title">力率改善とフリッカー防止 LED ドライバー</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技術ガイド</span><span class="rel-title">定電圧か定電流か：どちらの LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP67 か IP65 か：どちらの防水 LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技術</span><span class="rel-title">3 ステップで正しい LED 電源を選ぶ</span></a>
+  <a class="rel-card" href="/blog-11/"><span class="rel-cat">購入ガイド</span><span class="rel-title">力率改善とフリッカー防止 LED ドライバー</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技術ガイド</span><span class="rel-title">定電圧か定電流か：どちらの LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP67 か IP43 か：どちらの防水 LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技術</span><span class="rel-title">3 ステップで正しい LED 電源を選ぶ</span></a>
   </div>
 </section>
 
@@ -727,72 +727,74 @@ BLOG_BODY['ja']['blog-10'] = """<main class="article">
 BLOG_BODY['ja']['blog-11'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; 現場ノートに戻る</a>
 
-<h1>力率改善とフリッカー防止 LED ドライバー</h1>
-<div class="meta">購入ガイド &middot; 2026 年 9 月 &middot; 約 7 分で読めます</div>
+<h1>非PFC LEDドライバー：適する場面と確認事項</h1>
+<div class="meta">バイヤーズガイド &middot; 2026年9月 &middot; 読了約6分</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="力率とフリッカー防止 LED ドライバーの仕様" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Non-PFC LED driver specification" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>「力率」と「フリッカー」は、小売の箱には決して載らないのに、設置が検査に通るか、人に頭痛を起こさせるかを決める 2 つの仕様です。どちらもドライバー段で決まるので、買い手が実際に求めるべきことを示します。</p>
+<p>CHUGAOのLEDドライバーの大半は<strong>非PFC</strong>設計です——能動的な力率改善段がありません。これは意図的なトレードオフであり、欠けた機能ではなく、実際の設置の多くに適しています。本ガイドでは、非PFCドライバーが適する場面、譲るもの、指定前に行う確認を説明します。</p>
 
-<h2>力率：なぜ電力会社が気にするか</h2>
+<h2>非PFCが実際に意味すること</h2>
 
-<p>力率（PF）は、使用する有効電力と系統から引き出す総電力の比です。PF 0.5 の安価なドライバーは必要な 2 倍の電流を引き、配線を過負荷にし、商業ビルでは限界値を超えさせます。多くの地域で 5W 以上では PF 0.9 以上が要求されるようになり、EN 61000-3-2 はまさにこの理由で高調波限界を定めています。</p>
+<p>力率（PF）は、負荷が実際に使う有効電力と、系統から引き込む総電力の比です。アクティブPFCドライバーは補正段を追加し、負荷範囲全体でPFを高く保ちます。非PFCドライバーはその段を省きます：部品が少なく、筐体が小さく、コストが低い——そして力率が低いため、同じワットをLEDに届けるのにより大きな電流を引き込みます。</p>
 
 <div class="highlight">
-<strong>アクティブ PFC 対パッシブ：</strong> 当社の <a href="/products/indoor/">屋内ドライバー</a> は<strong>アクティブ PFC</strong> を採用し、負荷範囲全体で PF 0.95+ に達します——全負荷時のみ効くパッシブな「力率改善」シールではありません。200 台の天井では、これがきれいな分電盤とブレーカーが落ちるかの違いになります。
+<strong>正直な要約：</strong>当社の<a href="/products/indoor/">室内ドライバー</a>、<a href="/products/ip67/">IP67防水</a>、<a href="/products/ip43/">IP43防雨</a>ラインは大半が非PFC設計です。注文前に、必要なモデルの正確な仕様を営業チームに確認してください。特に市場がPFや高調波の上限を定めている場合は必須です。
 </div>
 
-<h2>フリッカー：なぜ人が気にするか</h2>
+<h2>非PFCドライバーが適する場面</h2>
 
-<p>LED のフリッカーはドライバーの DC 出力のリップルから生じます。安価なドライバーはリップルを 20〜30% まで許し、肉眼では気づかないかもしれませんが、カメラやセンサー、そして一部の人は確実に感じます——動画の縞、CCTV のストロボ、オフィスでの眼精疲労として現れます。高品質なドライバーはリップルを 5〜8% 未満に抑え、「フリッカーフリー」と表示されます。</p>
+<ul>
+<li><strong>サインとストリップ照明</strong>——チャンネル文字、ライトボックス、LEDストリップ。負荷が控えめで1点あたりのコストが重要。</li>
+<li><strong>住宅・小規模商業の器具</strong>——余裕のある回路上のシーリングライト、パネル、ダウンライト。</li>
+<li><strong>屋外・半屋外の設置</strong>——専用回路で給電するサイン、ファサード、景観照明。</li>
+<li><strong>価格に敏感な量産プロジェクト</strong>——ドライバーが大きな部品表の小さな一部で、1セントが重要な場合。</li>
+</ul>
+
+<h2>計画すべきトレードオフ</h2>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
-<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">症状</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">原因</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">対策</th></tr></thead>
+<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">要素</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">非PFCドライバー</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">対策</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">カメラ／CCTV の縞</td><td style="padding:10px 14px;border:1px solid var(--b)">出力リップルが高い</td><td style="padding:10px 14px;border:1px solid var(--b)">フリッカーフリー、リップル &lt;8%</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">負荷時のブレーカー落ち</td><td style="padding:10px 14px;border:1px solid var(--b)">力率が低い</td><td style="padding:10px 14px;border:1px solid var(--b)">アクティブ PFC、PF 0.95+</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">調光時のブーン</td><td style="padding:10px 14px;border:1px solid var(--b)">調光の不整合</td><td style="padding:10px 14px;border:1px solid var(--b)">一致した調光規格（調光ガイド参照）</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">コスト</td><td style="padding:10px 14px;border:1px solid var(--b)">低い——補正段なし</td><td style="padding:10px 14px;border:1px solid var(--b)">PFが規制されていない場所で節約を活かす</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">サイズ</td><td style="padding:10px 14px;border:1px solid var(--b)">筐体が小さく、器具に組み込みやすい</td><td style="padding:10px 14px;border:1px solid var(--b)">寸法が筐体に合うか確認する</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">電流</td><td style="padding:10px 14px;border:1px solid var(--b)">同じワットで電流が大きい</td><td style="padding:10px 14px;border:1px solid var(--b)">ブレーカーと配線に余裕を持たせ、回路を限界まで使わない</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">高調波</td><td style="padding:10px 14px;border:1px solid var(--b)">電源側の高調波含有率が高い</td><td style="padding:10px 14px;border:1px solid var(--b)">指定前に地域の上限（例：EN 61000-3-2）を確認する</td></tr>
 </tbody>
 </table>
 
-<h2>フリッカーフリーが譲れない場所</h2>
+<h2>別の仕様を指定すべきとき</h2>
 
-<ul>
-<li><strong>オフィスと学校</strong>——終日露出。粗悪なドライバーは疲労の苦情を招きます。</li>
-<li><strong>小売と博物館</strong>——フリッカーは製品の色と撮影を台無しにします。</li>
-<li><strong>CCTV と交通拠点</strong>——縞がナンバープレートや顔を判読不能にします。</li>
-<li><strong>カメラに映るあらゆる現場</strong>——スマホで撮るなら、フリッカーフリーを指定してください。</li>
-</ul>
+<p>共用回路の大規模な商業天井、電力会社からPFペナルティを受ける現場、最低PFや高調波クラスが義務付けられた市場であれば、注文前にご相談ください。必要なモデルの正確な仕様を確認し、ロットと一緒に試験レポートを提供します。承認したものがそのまま出荷されます。</p>
 
-<h2>データシートの読み方</h2>
+<h2>注文前の確認</h2>
 
 <ol>
-<li><strong>PF：</strong>100% 時だけでなく負荷範囲全体の数値を求めてください。アクティブ PFC は高く保ち、パッシブは保てません。</li>
-<li><strong>リップル／フリッカー率：</strong>多くの仕様策定者が使う SVM 指標で 8% 未満が「フリッカーフリー」。</li>
-<li><strong>THD</strong>（全高調波歪）：低いほど供給側でクリーン。アクティブ PFC ドライバーは EN 61000-3-2 の限界を大きく下回ります。</li>
+<li><strong>PF要件</strong>：市場や顧客仕様が最低力率や高調波上限を定めていますか？</li>
+<li><strong>回路の余裕</strong>：LEDワットだけでなく、大きな電流を考慮して接続負荷を合計してください。</li>
+<li><strong>リップルとフリッカー</strong>：オフィス、小売、カメラのある現場では、選んだモデルの出力リップルを確認してください。</li>
+<li><strong>正確なモデル仕様</strong>：シリーズの見出しではなく、具体的なモデルのデータシートでPF、入力範囲、保護機能を確認してください。</li>
 </ol>
 
-<p>CHUGAO の屋内および IP67 ドライバーはすべて、PF 0.95+ とフリッカーフリー出力を標準として製造しており、有償オプションではありません。お客様の市場に特定の高調波限界があればお知らせください。ロットに試験報告書を添えて供給します。</p>
+<h2>お客様から必要な情報</h2>
 
-<h2>ご提供いただきたい情報</h2>
-
-<p>現場タイプ（オフィス、小売、CCTV 設置）、ワット数と電圧、および現地の PF／高調波限界をお送りください。それを満たすドライバーを確認し、ご注文前に報告書をお送りします。</p>
+<p>現場タイプ、ワット数と電圧、地域のPF・高調波上限をお送りください。非PFCモデルが適するか、別の仕様が必要かを確認します——注文前に、検査後ではありません。</p>
 
 <div class="cta-box">
-<h3>オフィスやカメラ現場向けの仕様ですか？</h3>
-<p>現場タイプ、ワット数、現地の PF／高調波限界をお送りください。フリッカーフリーで高 PF のドライバーを確認し、試験報告書を提供します。</p>
-<a href="/#inquiry" class="btn">クリーンなドライバー仕様を取得</a>
+<h3>非PFCがプロジェクトに合うか分からない？</h3>
+<p>現場タイプ、ワット数、地域のPF/高調波上限をお送りください。正しいドライバー仕様を確認し、試験レポートを提供します。</p>
+<a href="/#inquiry" class="btn">正確な仕様を問い合わせる</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">シーリングやパネル灯向けのアクティブ PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">シーリングやパネル灯向けの非PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-10/"><span class="rel-cat">技術ガイド</span><span class="rel-title">LED ドライバーの調光を解説：0-10V、PWM、DALI、TRIAC</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">技術深掘り</span><span class="rel-title">LED ドライバーの寿命：MTBF、L70、実際の使用年数</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技術ガイド</span><span class="rel-title">定電圧か定電流か：どちらの LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP65・IP67・IP68 の比較</span></a>
+  <a class="rel-card" href="/blog-10/"><span class="rel-cat">技術ガイド</span><span class="rel-title">LED ドライバーの調光を解説：0-10V、PWM、DALI、TRIAC</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">技術深掘り</span><span class="rel-title">LED ドライバーの寿命：MTBF、L70、実際の使用年数</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技術ガイド</span><span class="rel-title">定電圧か定電流か：どちらの LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP43・IP67・IP68 の比較</span></a>
   </div>
 </section>
 
@@ -854,7 +856,7 @@ BLOG_BODY['ja']['blog-12'] = """<main class="article">
 <li><strong>「屋内なら安全。」</strong> エレベーターやコンプレッサーと同じフィーダーにつながる屋内ドライバーも開閉スパイクに遭います——内蔵クランプ定格を確認してください。</li>
 </ul>
 
-<p>当社の <a href="/products/ip67/">IP67 防水ドライバー</a> と <a href="/products/ip65/">IP65 防雨ドライバー</a> は内部サージクランプを標準装備しています。露出した現場では給電部への外部 SPD を推奨し、お客様と一緒に選定します。</p>
+<p>当社の <a href="/products/ip67/">IP67 防水ドライバー</a> と <a href="/products/ip43/">IP43 防雨ドライバー</a> は内部サージクランプを標準装備しています。露出した現場では給電部への外部 SPD を推奨し、お客様と一緒に選定します。</p>
 
 <h2>ご提供いただきたい情報</h2>
 
@@ -866,12 +868,12 @@ BLOG_BODY['ja']['blog-12'] = """<main class="article">
 <a href="/#inquiry" class="btn">サージ計画を取得</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">シーリングやパネル灯向けのアクティブ PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">シーリングやパネル灯向けの非PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP67 か IP65 か：どちらの防水 LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-13/"><span class="rel-cat">購入ガイド</span><span class="rel-title">屋外・過酷な現場向け LED 電源の選び方</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP65・IP67・IP68 の比較</span></a><a class="rel-card" href="/blog-11/"><span class="rel-cat">購入ガイド</span><span class="rel-title">力率改善とフリッカー防止 LED ドライバー</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP67 か IP43 か：どちらの防水 LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-13/"><span class="rel-cat">購入ガイド</span><span class="rel-title">屋外・過酷な現場向け LED 電源の選び方</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP43・IP67・IP68 の比較</span></a><a class="rel-card" href="/blog-11/"><span class="rel-cat">購入ガイド</span><span class="rel-title">力率改善とフリッカー防止 LED ドライバー</span></a>
   </div>
 </section>
 
@@ -897,15 +899,15 @@ BLOG_BODY['ja']['blog-13'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">環境</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">等級</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">CHUGAO 製品</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">屋内乾燥</td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">屋内 50-400W</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">半屋外、雨 + 粉塵</td><td style="padding:10px 14px;border:1px solid var(--b)">IP65</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip65/">IP65 100-600W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">屋内乾燥</td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">屋内 6-1000W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">半屋外、雨 + 粉塵</td><td style="padding:10px 14px;border:1px solid var(--b)">IP43</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip43/">IP43 100-600W</a></td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">湿潤・浸水・沿岸</td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 / IP68</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip67/">IP67 10-400W</a></td></tr>
 </tbody>
 </table>
 
 <h2>ステップ 1：水がドライバーに届くか？</h2>
 
-<p>ドライバーが密閉された看板ボックスやキャノピー内にあるなら、雨は流れ落ちて溜まりません——<a href="/products/ip65/">IP65</a> で十分で、しかも冷却に優れます。水が筐体の周りに溜まりうるなら、完全ポッティングの <a href="/products/ip67/">IP67</a> に格上げしてください。</p>
+<p>ドライバーが密閉された看板ボックスやキャノピー内にあるなら、雨は流れ落ちて溜まりません——<a href="/products/ip43/">IP43</a> で十分で、しかも冷却に優れます。水が筐体の周りに溜まりうるなら、完全ポッティングの <a href="/products/ip67/">IP67</a> に格上げしてください。</p>
 
 <h2>ステップ 2：沿岸か、水洗いされるか？</h2>
 
@@ -913,10 +915,10 @@ BLOG_BODY['ja']['blog-13'] = """<main class="article">
 
 <h2>ステップ 3：どれだけ熱くなるか？</h2>
 
-<p>密閉は水を防ぎますが熱を閉じ込めます。ポッティングされた IP67 は筐体のみで放熱するため、高温の密閉空間では定格負荷の 70〜80% で選定し、風の当たる場所に取り付け、IP67 は 400W で頭打ち、通気式 IP65 は 600W に達することを受け入れてください。これは物理であって、アップセルではありません。</p>
+<p>密閉は水を防ぎますが熱を閉じ込めます。ポッティングされた IP67 は筐体のみで放熱するため、高温の密閉空間では定格負荷の 70〜80% で選定し、風の当たる場所に取り付け、IP67 は 400W で頭打ち、通気式 IP43 は 600W に達することを受け入れてください。これは物理であって、アップセルではありません。</p>
 
 <div class="highlight">
-<strong>熱は静かなる殺し屋：</strong> 定格より 10&deg;C 超えるごとに、コンデンサ寿命はほぼ半減します。密閉ピットで焼かれる 400W IP67 ドライバーは、日陰で正しく選定され通気された IP65 より早く壊れます。ワット数だけでなく周囲温度に等級を合わせてください。
+<strong>熱は静かなる殺し屋：</strong> 定格より 10&deg;C 超えるごとに、コンデンサ寿命はほぼ半減します。密閉ピットで焼かれる 400W IP67 ドライバーは、日陰で正しく選定され通気された IP43 より早く壊れます。ワット数だけでなく周囲温度に等級を合わせてください。
 </div>
 
 <h2>ステップ 4：調光されるか、サージにさらされるか？</h2>
@@ -925,9 +927,9 @@ BLOG_BODY['ja']['blog-13'] = """<main class="article">
 
 <h2>一行で結論</h2>
 
-<p><strong>乾燥 &rarr; 屋内。雨はあるが水は溜まらない &rarr; IP65。水・沿岸・水洗い &rarr; IP67。屋外で 400W 超 &rarr; 遮蔽下の通気 IP65。</strong></p>
+<p><strong>乾燥 &rarr; 屋内。雨はあるが水は溜まらない &rarr; IP43。水・沿岸・水洗い &rarr; IP67。屋外で 400W 超 &rarr; 遮蔽下の通気 IP43。</strong></p>
 
-<p>設置場所の写真と、負荷ワット数と配線長をお送りください。どちらの製品を買うべきか正直にお伝えします——安い IP65 が正解のときも含めて。</p>
+<p>設置場所の写真と、負荷ワット数と配線長をお送りください。どちらの製品を買うべきか正直にお伝えします——安い IP43 が正解のときも含めて。</p>
 
 <div class="cta-box">
 <h3>現場に必要な等級が分かりませんか？</h3>
@@ -935,12 +937,12 @@ BLOG_BODY['ja']['blog-13'] = """<main class="article">
 <a href="/#inquiry" class="btn">等級の推奨を取得</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">シーリングやパネル灯向けのアクティブ PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">シーリングやパネル灯向けの非PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP67 か IP65 か：どちらの防水 LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-12/"><span class="rel-cat">技術ガイド</span><span class="rel-title">LED ドライバーのサージ保護：雷と過渡現象</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP65・IP67・IP68 の比較</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">技術ガイド</span><span class="rel-title">LED 電源の容量決め：ワット数・余裕・突入電流</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP67 か IP43 か：どちらの防水 LED ドライバーが必要ですか？</span></a><a class="rel-card" href="/blog-12/"><span class="rel-cat">技術ガイド</span><span class="rel-title">LED ドライバーのサージ保護：雷と過渡現象</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技術ガイド</span><span class="rel-title">IP20・IP43・IP67・IP68 の比較</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">技術ガイド</span><span class="rel-title">LED 電源の容量決め：ワット数・余裕・突入電流</span></a>
   </div>
 </section>
 
@@ -1010,7 +1012,7 @@ BLOG_BODY['ja']['blog-14'] = """<main class="article">
 <a href="/#inquiry" class="btn">ケーブルサイズを確認</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">シーリングやパネル灯向けのアクティブ PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO 製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">テープ、モジュール、看板向けのコンパクトな 12V/24V ユニット。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">シーリングやパネル灯向けの非PFC 付き定電圧。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">湿潤・沿岸地向けの完全ポッティング、塩水噴霧試験済み。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">看板や半屋外設置向けの通気金属ケース。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">その他の現場ノート</h2>
@@ -1079,7 +1081,7 @@ BLOG_BODY['ja']['blog-15'] = """<main class="article">
 
 <h2>防水ドライバーは熱に強いわけではない</h2>
 
-<p>IP67 は完全ポッティングで水を遮断しますが、ポッティングは熱も閉じ込めます。だから同じ電力でも、<a href="/products/ip67/">防水ドライバー</a>は開架の<a href="/products/indoor/">屋内ドライバー</a>より低い周囲（または低い基準）からデレーティングすることが多いのです。高温で日射の強い屋外設置には、余裕はより多く必要で、少なくてよいことはありません。通気型の<a href="/products/ip65/">IP65 防雨シリーズ</a>も同じ理屈で、呼吸するため低温ですが、完全水没には向きません。</p>
+<p>IP67 は完全ポッティングで水を遮断しますが、ポッティングは熱も閉じ込めます。だから同じ電力でも、<a href="/products/ip67/">防水ドライバー</a>は開架の<a href="/products/indoor/">屋内ドライバー</a>より低い周囲（または低い基準）からデレーティングすることが多いのです。高温で日射の強い屋外設置には、余裕はより多く必要で、少なくてよいことはありません。通気型の<a href="/products/ip43/">IP43 防雨シリーズ</a>も同じ理屈で、呼吸するため低温ですが、完全水没には向きません。</p>
 
 <h2>高温・密閉場所向けの選定</h2>
 
@@ -1093,7 +1095,7 @@ BLOG_BODY['ja']['blog-15'] = """<main class="article">
 <a href="/#inquiry" class="btn">デレーティング選定の相談</a>
 </div>
 
-<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO の製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">ストリップ・モジュール・看板向けの 12V/24V コンパクト機。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 50-400W</span><span class="pc-desc">アクティブ PFC 内蔵の定電圧。シーリング・パネル照明に。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">完全ポッティング、塩水噴霧試験済み。湿潤・沿岸環境向け。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨ドライバー 100-600W</span><span class="pc-desc">通気メタル筐体。看板・半屋外設置向け。</span></a></div></section>
+<section class="product-crosslink" aria-label="関連製品"><h2 class="related-h">CHUGAO の製品を見る</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED アダプター 5-200W</span><span class="pc-desc">ストリップ・モジュール・看板向けの 12V/24V コンパクト機。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">屋内 LED ドライバー 6-1000W</span><span class="pc-desc">非非PFCの定電圧。シーリング・パネル照明に。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水ドライバー 10-400W</span><span class="pc-desc">完全ポッティング、塩水噴霧試験済み。湿潤・沿岸環境向け。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨ドライバー 100-600W</span><span class="pc-desc">通気メタル筐体。看板・半屋外設置向け。</span></a></div></section>
 
 <section class="related" aria-label="関連記事">
   <h2 class="related-h">現場ノートをもっと読む</h2>

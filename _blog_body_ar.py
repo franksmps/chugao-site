@@ -2,15 +2,15 @@ BLOG_BODY['ar'] = {}
 BLOG_BODY['ar']['blog-6'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; العودة إلى ملاحظات الميدان</a>
 
-<h1>IP67 مقابل IP65 لمصدر طاقة LED: أي تصنيف تحتاج؟</h1>
+<h1>IP67 مقابل IP43 لمصدر طاقة LED: أي تصنيف تحتاج؟</h1>
 <div class="meta">دليل تقني &middot; يونيو 2026 &middot; 9 دقائق قراءة</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="مصدر طاقة LED مقاوم للماء IP67 بجانب مصدر IP65 مقاوم للمطر" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="مصدر طاقة LED مقاوم للماء IP67 بجانب مصدر IP43 مقاوم للمطر" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>"مقاوم للماء" ليست مواصفة واحدة — بل هي نتيجة اختبار. قد يبدو مصدر IP65 ومصدر IP67 متطابقين تقريبًا في ورقة البيانات، لكنهما ينجوان من مهام مختلفة تمامًا، واختيار الخاطئ منهما هو السبب الأكثر شيوعًا للأعطال المبكرة في التركيبات الخارجية التي نراها في الميدان.</p>
+<p>"مقاوم للماء" ليست مواصفة واحدة — بل هي نتيجة اختبار. قد يبدو مصدر IP43 ومصدر IP67 متطابقين تقريبًا في ورقة البيانات، لكنهما ينجوان من مهام مختلفة تمامًا، واختيار الخاطئ منهما هو السبب الأكثر شيوعًا للأعطال المبكرة في التركيبات الخارجية التي نراها في الميدان.</p>
 
 <p>يوضح هذا الدليل ما يحمي منه كل تصنيف فعليًا، وأين يتوقف كل منهما عن العمل، وكيف تتخذ القرار — دون أن تدفع ثمن حماية لا تحتاجها.</p>
 
@@ -21,19 +21,19 @@ BLOG_BODY['ar']['blog-6'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">الرمز</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">الاختبار الذي يجب أن يجتازه</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">ما يمكنه تحمله</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">تيار مائي بقطر 6.3 مم من أي اتجاه، لمدة 3 دقائق</td><td style="padding:10px 14px;border:1px solid var(--b)">المطر، التناثر، الغسيل بالخرطوم من مسافة، الغبار</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">تيار مائي بقطر 6.3 مم من أي اتجاه، لمدة 3 دقائق</td><td style="padding:10px 14px;border:1px solid var(--b)">المطر، التناثر، الغسيل بالخرطوم من مسافة، الغبار</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">الغمر في ماء بعمق 1 م لمدة 30 دقيقة</td><td style="padding:10px 14px;border:1px solid var(--b)">الفيضان المؤقت، المياه الراكدة، الغسيل، رذاذ الملح</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">الغمر المستمر، بعمق متفق عليه مع الصانع</td><td style="padding:10px 14px;border:1px solid var(--b)">النوافير، المسابح، الآبار الأرضية</td></tr>
 </tbody>
 </table>
 
 <div class="highlight">
-<strong>مهم:</strong> IP67 لا يحل محل IP65. قد يجتاز المصدر الغمر (IP67) ويظل مصنفًا بـ "5" فقط ضد التيارات المائية إذا اختبره الصانع بهذه الطريقة. ولهذا تحمل سلسلة CHUGAO المقاومة للماء علامة <strong>IP67 / IP68</strong> وتخضع أيضًا لاختبار التيار المائي — اسأل موردك عن الاختبارات التي أجريت فعليًا، لا فقط عن الرقم المطبوع.
+<strong>مهم:</strong> IP67 لا يحل محل IP43. قد يجتاز المصدر الغمر (IP67) ويظل مصنفًا بـ "5" فقط ضد التيارات المائية إذا اختبره الصانع بهذه الطريقة. ولهذا تحمل سلسلة CHUGAO المقاومة للماء علامة <strong>IP67 / IP68</strong> وتخضع أيضًا لاختبار التيار المائي — اسأل موردك عن الاختبارات التي أجريت فعليًا، لا فقط عن الرقم المطبوع.
 </div>
 
-<h2>أين يكون IP65 هو الخيار الصحيح</h2>
+<h2>أين يكون IP43 هو الخيار الصحيح</h2>
 
-<p>IP65 هو الخيار الأفضل قيمةً كلما تعرض المصدر للطقس لكنه لا يجلس في الماء أبدًا:</p>
+<p>IP43 هو الخيار الأفضل قيمةً كلما تعرض المصدر للطقس لكنه لا يجلس في الماء أبدًا:</p>
 
 <ul>
 <li><strong>اللافتات وحروف القنوات</strong> — يعيش المصدر داخل صندوق لافتة مغلق.</li>
@@ -42,7 +42,7 @@ BLOG_BODY['ar']['blog-6'] = """<main class="article">
 <li><strong>قدرة عالية، 100-600 واط</strong> — تفقد الحالة المعدنية المُهوّاة الحرارة بأفضل بكثير من وحدة مغلقة محشوة، وهذا بالضبط سبب وصول هذه السلسلة إلى 600 واط.</li>
 </ul>
 
-<p>إذا كان تركيبك أيًا مما سبق، فإن <a href="/products/ip65/">مصادر IP65 المقاومة للمطر</a> لدينا تكلف أقل وتعمل ببرودة أكثر من نظيرتها المحشوة. دفع ثمن IP67 هنا لا يشتري لك سوى مصدر أكثر حرارة.</p>
+<p>إذا كان تركيبك أيًا مما سبق، فإن <a href="/products/ip43/">مصادر IP43 المقاومة للمطر</a> لدينا تكلف أقل وتعمل ببرودة أكثر من نظيرتها المحشوة. دفع ثمن IP67 هنا لا يشتري لك سوى مصدر أكثر حرارة.</p>
 
 <h2>أين يجب أن تنتقل إلى IP67</h2>
 
@@ -58,12 +58,12 @@ BLOG_BODY['ar']['blog-6'] = """<main class="article">
 
 <h2>المقايضة التي لا يضعها أحد على ورقة البيانات</h2>
 
-<p>يحتفظ الإغلاق بالماء بالخارج، لكنه يحتفظ أيضًا بالحرارة بالداخل. تُشتت الوحدة المحشوة IP67 الحرارة عبر غلافها فقط، لذا تعمل بحرارة أعلى من حالة IP65 المُهوّاة عند نفس الحمل. النتائج العملية:</p>
+<p>يحتفظ الإغلاق بالماء بالخارج، لكنه يحتفظ أيضًا بالحرارة بالداخل. تُشتت الوحدة المحشوة IP67 الحرارة عبر غلافها فقط، لذا تعمل بحرارة أعلى من حالة IP43 المُهوّاة عند نفس الحمل. النتائج العملية:</p>
 
 <ol>
 <li><strong>اترك هامشًا أكبر.</strong> حدد مصدر IP67 عند 70-80% من الحمل المُصنف بدلًا من 80-90% عندما تكون الوحدة في مكان ساخن مغلق.</li>
 <li><strong>ركّبها في الهواء لا مدفونة.</strong> مصدر محشو يُسقط في حفرة مغلقة بلا تيار هواء سيُطهى بغض النظر عن رمز IP الخاص به.</li>
-<li><strong>توقع حدًا أعلى أقصر.</strong> ولهذا تتوقف سلسلة CHUGAO IP67 عند 400 واط بينما تصل سلسلة IP65 المُهوّاة إلى 600 واط — فيزياء، لا تسويق.</li>
+<li><strong>توقع حدًا أعلى أقصر.</strong> ولهذا تتوقف سلسلة CHUGAO IP67 عند 400 واط بينما تصل سلسلة IP43 المُهوّاة إلى 600 واط — فيزياء، لا تسويق.</li>
 </ol>
 
 <h2>ماذا تدفع ثمنه فعليًا</h2>
@@ -73,26 +73,26 @@ BLOG_BODY['ar']['blog-6'] = """<main class="article">
 <h2>أربعة أسئلة تحسم الأمر</h2>
 
 <ol>
-<li><strong>هل يمكن للماء أن يتجمع حيث يجلس المصدر؟</strong> نعم &rarr; IP67. لا &rarr; IP65 كافٍ.</li>
+<li><strong>هل يمكن للماء أن يتجمع حيث يجلس المصدر؟</strong> نعم &rarr; IP67. لا &rarr; IP43 كافٍ.</li>
 <li><strong>هل هو ساحلي، أو سيُرش بالخرطوم؟</strong> نعم &rarr; IP67 مع اختبار رذاذ الملح.</li>
-<li><strong>هل تحتاج أكثر من 400 واط؟</strong> نعم &rarr; سلسلة IP65 المُهوّاة، مركبة تحت غطاء.</li>
-<li><strong>هل المصدر داخل تركيب مغلق أو صندوق لافتة؟</strong> نعم &rarr; IP65 كافٍ، وسيعمل ببرودة أكثر.</li>
+<li><strong>هل تحتاج أكثر من 400 واط؟</strong> نعم &rarr; سلسلة IP43 المُهوّاة، مركبة تحت غطاء.</li>
+<li><strong>هل المصدر داخل تركيب مغلق أو صندوق لافتة؟</strong> نعم &rarr; IP43 كافٍ، وسيعمل ببرودة أكثر.</li>
 </ol>
 
-<p>لا تزال مترددًا؟ أرسل لنا صورة لموقع التركيب والحمل. سنخبرك بصدق أي سلسلة تشتري — بما في ذلك متى يكون IP65 الأرخص هو الإجابة الصحيحة. كل وحدة نشحنها، في أي من السلسلتين، حاصلة على شهادتي CE وRoHS، وتخضع لحرق كامل الحمل 48 ساعة قبل التعبئة، وتحمل ضمان 3 سنوات، مع حد أدنى 50 قطعة وخيارات OEM/ODM.</p>
+<p>لا تزال مترددًا؟ أرسل لنا صورة لموقع التركيب والحمل. سنخبرك بصدق أي سلسلة تشتري — بما في ذلك متى يكون IP43 الأرخص هو الإجابة الصحيحة. كل وحدة نشحنها، في أي من السلسلتين، حاصلة على شهادتي CE وRoHS، وتخضع لحرق كامل الحمل ساعتين قبل التعبئة، وتحمل ضمان 3 سنوات، مع حد أدنى 50 قطعة وخيارات OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>لا تزال غير متأكد أي تصنيف يحتاجه موقعك؟</h3>
-<p>أرسل صورة لموقع التركيب إضافة إلى حملك بالواط. سنخبرك أي سلسلة تشتري — بما في ذلك متى يكون IP65 الأرخص هو الإجابة الصحيحة.</p>
+<p>أرسل صورة لموقع التركيب إضافة إلى حملك بالواط. سنخبرك أي سلسلة تشتري — بما في ذلك متى يكون IP43 الأرخص هو الإجابة الصحيحة.</p>
 <a href="/#inquiry" class="btn">احصل على توصية بالتصنيف</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200 واط</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مصادر LED داخلية 50-400 واط</span><span class="pc-desc">جهد ثابت مع PFC نشط لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مصادر IP67 مقاومة للماء 10-400 واط</span><span class="pc-desc">محشوة بالكامل، مختبرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مصادر IP65 مقاومة للمطر 100-600 واط</span><span class="pc-desc">حالة معدنية مُهوّاة للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200 واط</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مصادر LED داخلية 50-400 واط</span><span class="pc-desc">جهد ثابت بدون PFC لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مصادر IP67 مقاومة للماء 10-400 واط</span><span class="pc-desc">محشوة بالكامل، مختبرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مصادر IP43 مقاومة للمطر 100-600 واط</span><span class="pc-desc">حالة معدنية مُهوّاة للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP65 مقابل IP67 مقابل IP68</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">تقنية LED</span><span class="rel-title">اختر مصدر طاقة LED المناسب في 3 خطوات</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">غوص تقني عميق</span><span class="rel-title">عمر مصدر طاقة LED: MTBF وL70 ولفترة طويلة حقًا</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">دليل المشتري</span><span class="rel-title">12V مقابل 24V لمصدر طاقة LED: كيف تختار</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP43 مقابل IP67 مقابل IP68</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">تقنية LED</span><span class="rel-title">اختر مصدر طاقة LED المناسب في 3 خطوات</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">غوص تقني عميق</span><span class="rel-title">عمر مصدر طاقة LED: MTBF وL70 ولفترة طويلة حقًا</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">دليل المشتري</span><span class="rel-title">12V مقابل 24V لمصدر طاقة LED: كيف تختار</span></a>
   </div>
 </section>
 
@@ -172,7 +172,7 @@ BLOG_BODY['ar']['blog-7'] = """<main class="article">
 <p><strong>تشغيلات أقل من 5 م، أنظمة البطاريات، أو استبدال متكافئ &rarr; 12V.</strong><br>
 <strong>تشغيلات تزيد عن 5 م، أسقف تجارية، أو أحمال فوق 100 واط &rarr; 24V.</strong></p>
 
-<p>كل مصدر CHUGAO حاصل على شهادتي CE وRoHS، ويخضع لحرق كامل الحمل 48 ساعة، ويُشحن بضمان 3 سنوات. الحد الأدنى للطلب 50 قطعة، ونبني إصدارات 12V/24V/36V/48V حسب مواصفاتك تحت OEM/ODM.</p>
+<p>كل مصدر CHUGAO حاصل على شهادتي CE وRoHS، ويخضع لحرق كامل الحمل ساعتين، ويُشحن بضمان 3 سنوات. الحد الأدنى للطلب 50 قطعة، ونبني إصدارات 12V/24V/36V/48V حسب مواصفاتك تحت OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>هل تحتاج الجهد الصحيح لطول تشغيلك؟</h3>
@@ -180,16 +180,16 @@ BLOG_BODY['ar']['blog-7'] = """<main class="article">
 <a href="/#inquiry" class="btn">احصل على توصية بالجهد</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200 واط</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مصادر LED داخلية 50-400 واط</span><span class="pc-desc">جهد ثابت مع PFC نشط لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مصادر IP67 مقاومة للماء 10-400 واط</span><span class="pc-desc">محشوة بالكامل، مختبرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مصادر IP65 مقاومة للمطر 100-600 واط</span><span class="pc-desc">حالة معدنية مُهوّاة للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200 واط</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مصادر LED داخلية 50-400 واط</span><span class="pc-desc">جهد ثابت بدون PFC لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مصادر IP67 مقاومة للماء 10-400 واط</span><span class="pc-desc">محشوة بالكامل، مختبرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مصادر IP43 مقاومة للمطر 100-600 واط</span><span class="pc-desc">حالة معدنية مُهوّاة للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">تقنية LED</span><span class="rel-title">اختر مصدر طاقة LED المناسب في 3 خطوات</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP67 مقابل IP65 لمصدر طاقة LED: أي تصنيف تحتاج؟</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">دليل تقني</span><span class="rel-title">كيفية تحديد حجم مصدر طاقة LED: الواط والهامش وتيار الاندفاع</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP65 مقابل IP67 مقابل IP68</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">تقنية LED</span><span class="rel-title">اختر مصدر طاقة LED المناسب في 3 خطوات</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP67 مقابل IP43 لمصدر طاقة LED: أي تصنيف تحتاج؟</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">دليل تقني</span><span class="rel-title">كيفية تحديد حجم مصدر طاقة LED: الواط والهامش وتيار الاندفاع</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP43 مقابل IP67 مقابل IP68</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">المقال السابق</span><span class="pn-t">IP67 مقابل IP65 لمصدر طاقة LED: أي تصنيف تحتاج؟</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">المقال التالي</span><span class="pn-t">كيفية تحديد حجم مصدر طاقة LED: الواط والهامش وتيار الاندفاع</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">المقال السابق</span><span class="pn-t">IP67 مقابل IP43 لمصدر طاقة LED: أي تصنيف تحتاج؟</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">المقال التالي</span><span class="pn-t">كيفية تحديد حجم مصدر طاقة LED: الواط والهامش وتيار الاندفاع</span></a></nav>
 </main>"""
 
 BLOG_BODY['ar']['blog-8'] = """<main class="article">
@@ -253,7 +253,7 @@ BLOG_BODY['ar']['blog-8'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">سقف داخلي مفتوح</td><td style="padding:10px 14px;border:1px solid var(--b)">25-35&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">هامش 20% القياسي كافٍ</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">تجويف سقف مغلق</td><td style="padding:10px 14px;border:1px solid var(--b)">45-55&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">أضف هامش 30-40%، أو انقل المصدر إلى هواء مفتوح</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">خارجي تحت الشمس المباشرة</td><td style="padding:10px 14px;border:1px solid var(--b)">50-65&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">ظلّل الوحدة، أو اصعد مقاسًا واحدًا واستخدم طرازًا محشوًا <a href="/products/ip67/">IP67</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">داخل صندوق لافتة مغلق</td><td style="padding:10px 14px;border:1px solid var(--b)">45-60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">هوّئ الصندوق، أو استخدم حالة <a href="/products/ip65/">IP65</a> مُهوّاة</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">داخل صندوق لافتة مغلق</td><td style="padding:10px 14px;border:1px solid var(--b)">45-60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">هوّئ الصندوق، أو استخدم حالة <a href="/products/ip43/">IP43</a> مُهوّاة</td></tr>
 </tbody>
 </table>
 
@@ -281,12 +281,12 @@ BLOG_BODY['ar']['blog-8'] = """<main class="article">
 <a href="/#inquiry" class="btn">احصل على فحص للتحديد</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200 واط</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مصادر LED داخلية 50-400 واط</span><span class="pc-desc">جهد ثابت مع PFC نشط لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مصادر IP67 مقاومة للماء 10-400 واط</span><span class="pc-desc">محشوة بالكامل، مختبرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مصادر IP65 مقاومة للمطر 100-600 واط</span><span class="pc-desc">حالة معدنية مُهوّاة للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200 واط</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مصادر LED داخلية 50-400 واط</span><span class="pc-desc">جهد ثابت بدون PFC لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مصادر IP67 مقاومة للماء 10-400 واط</span><span class="pc-desc">محشوة بالكامل، مختبرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مصادر IP43 مقاومة للمطر 100-600 واط</span><span class="pc-desc">حالة معدنية مُهوّاة للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">تقنية LED</span><span class="rel-title">اختر مصدر طاقة LED المناسب في 3 خطوات</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">دليل المشتري</span><span class="rel-title">12V مقابل 24V لمصدر طاقة LED: كيف تختار</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP67 مقابل IP65 لمصدر طاقة LED: أي تصنيف تحتاج؟</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">غوص تقني عميق</span><span class="rel-title">عمر مصدر طاقة LED: MTBF وL70 ولفترة طويلة حقًا</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">تقنية LED</span><span class="rel-title">اختر مصدر طاقة LED المناسب في 3 خطوات</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">دليل المشتري</span><span class="rel-title">12V مقابل 24V لمصدر طاقة LED: كيف تختار</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP67 مقابل IP43 لمصدر طاقة LED: أي تصنيف تحتاج؟</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">غوص تقني عميق</span><span class="rel-title">عمر مصدر طاقة LED: MTBF وL70 ولفترة طويلة حقًا</span></a>
   </div>
 </section>
 
@@ -329,7 +329,7 @@ BLOG_BODY['ar']['blog-9'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">ما يُثبّت</td><td style="padding:10px 14px;border:1px solid var(--b)">الجهد (12/24/36/48V)</td><td style="padding:10px 14px;border:1px solid var(--b)">التيار (350-1500mA)</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">يغذي</td><td style="padding:10px 14px;border:1px solid var(--b)">الأشرطة والوحدات واللافتات</td><td style="padding:10px 14px;border:1px solid var(--b)">صمامات عالية القدرة مجردة، إضاءة مسقطة</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">التنظيم المدمج</td><td style="padding:10px 14px;border:1px solid var(--b)">داخل منتج LED</td><td style="padding:10px 14px;border:1px solid var(--b)">داخل المزود</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">سلسلة CHUGAO النموذجية</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">محوّلات 5-200W</a>, <a href="/products/indoor/">داخلية 50-400W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">داخلية / IP67 عند الطلب</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">سلسلة CHUGAO النموذجية</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">محوّلات 5-200W</a>, <a href="/products/indoor/">داخلية 6-1000W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">داخلية / IP67 عند الطلب</td></tr>
 </tbody>
 </table>
 
@@ -356,7 +356,7 @@ BLOG_BODY['ar']['blog-9'] = """<main class="article">
 <a href="/#inquiry" class="btn">تأكيد CV أو CC</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">ثابت الجهد مع PFC نشط لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">ثابت الجهد بدون PFC لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -403,7 +403,7 @@ BLOG_BODY['ar']['blog-10'] = """<main class="article">
 
 <h2>PWM: الأكثر سلاسة، الأفضل للافتات</h2>
 
-<p>يغمق PWM الخرج DC بتردد عالٍ. بما أنه لا يغير مستوى التيار أبدًا، لا يكون هناك إزاحة لدرجة حرارة اللون عند التغميق — وهذا مهم لـ <a href="/products/ip65/">اللافتات</a> وأي بيئة كاميرا أو بث لا يُقبل فيها الوميض. يعمل PWM على جانب DC، لذا يقترن بمزود ثابت الجهد.</p>
+<p>يغمق PWM الخرج DC بتردد عالٍ. بما أنه لا يغير مستوى التيار أبدًا، لا يكون هناك إزاحة لدرجة حرارة اللون عند التغميق — وهذا مهم لـ <a href="/products/ip43/">اللافتات</a> وأي بيئة كاميرا أو بث لا يُقبل فيها الوميض. يعمل PWM على جانب DC، لذا يقترن بمزود ثابت الجهد.</p>
 
 <h2>DALI: تحكم قابل للعنونة في المبنى</h2>
 
@@ -435,14 +435,14 @@ BLOG_BODY['ar']['blog-10'] = """<main class="article">
 <a href="/#inquiry" class="btn">تأكيد نوع التغميق</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">ثابت الجهد مع PFC نشط لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">ثابت الجهد بدون PFC لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-11/"><span class="rel-cat">دليل المشتري</span><span class="rel-title">تصحيح معامل القدرة ومزودات LED بلا وميض</span></a>
   <a class="rel-card" href="/blog-9/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED ثابت الجهد مقابل ثابت التيار: أيهما تحتاج؟</span></a>
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED مقاوم للماء IP67 مقابل IP65: أي تصنيف تحتاج؟</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED مقاوم للماء IP67 مقابل IP43: أي تصنيف تحتاج؟</span></a>
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">تقنية LED</span><span class="rel-title">اختر مزود LED الصحيح في 3 خطوات</span></a>
   </div>
 </section>
@@ -454,67 +454,69 @@ BLOG_BODY['ar']['blog-10'] = """<main class="article">
 BLOG_BODY['ar']['blog-11'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; العودة إلى ملاحظات الميدان</a>
 
-<h1>تصحيح معامل القدرة ومزودات LED بلا وميض</h1>
-<div class="meta">دليل المشتري &middot; سبتمبر 2026 &middot; 7 دقائق قراءة</div>
+<h1>مشغلات LED بدون PFC: أين تناسب وما الذي يجب التحقق منه</h1>
+<div class="meta">دليل المشتري &middot; سبتمبر 2026 &middot; 6 دقائق قراءة</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="مواصفات معامل القدرة ومزود LED بلا وميض" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Non-PFC LED driver specification" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>« معامل القدرة » و« الوميض » هما المواصفتان اللتان لا تظهران أبدًا على علبة التجزئة، لكنهما تقرران ما إذا كانت التركيبة تجتاز الفحص أو تسبب صداعًا للناس. كلاهما يُحسم عند مرحلة المزود، لذا إليك ما يجب أن يطلبه المشتري فعلًا.</p>
+<p>معظم مشغلات LED من CHUGAO هي تصاميم <strong>بدون PFC</strong> — بدون مرحلة نشطة لتصحيح معامل القدرة. هذا تنازل مقصود، وليس ميزة مفقودة، ويناسب جزءًا كبيرًا من التركيبات الحقيقية. يشرح هذا الدليل أين تناسب المشغلات بدون PFC، وما الذي تتخلى عنه، والفحوصات التي يجب إجراؤها قبل تحديدها.</p>
 
-<h2>معامل القدرة: لماذا تهتم شركة الكهرباء</h2>
+<h2>ماذا يعني بدون PFC عمليًا</h2>
 
-<p>معامل القدرة (PF) هو نسبة القدرة الحقيقية المستخدمة إلى إجمالي القدرة المسحوبة من الشبكة. مزود رخيص بمعامل 0,5 يسحب ضعف التيار الذي يحتاجه، مما يزيد حمل الأسلاك ويُطلق الحدود في المباني التجارية. العديد من المناطق تشترط الآن PF 0,9 أو أعلى فوق 5W، وتضع المواصفة EN 61000-3-2 حدودًا توافقية تمامًا لهذا السبب.</p>
+<p>معامل القدرة (PF) هو نسبة القدرة الفعلية التي يستخدمها الحمل إلى إجمالي القدرة التي يسحبها من الشبكة. المشغل ذو PFC النشط يضيف مرحلة تصحيح تُبقي PF مرتفعًا عبر نطاق الحمل. أما المشغل بدون PFC فيتخطى هذه المرحلة: مكونات أقل، غلاف أصغر، تكلفة أقل — ومعامل قدرة أدنى، فيسحب تيارًا أكبر لتوصيل نفس الواط إلى LED.</p>
 
 <div class="highlight">
-<strong>PFC نشط مقابل سلبي:</strong> <a href="/products/indoor/">مزوداتنا الداخلية</a> تستخدم <strong>PFC نشطًا</strong> وتصل إلى PF 0,95+ عبر نطاق الحمل بالكامل — لا ملصق « تصحيح معامل القدرة » السلبي الذي لا يفيد إلا عند الحمل الكامل. لسقف من 200 وحدة، هذا هو الفرق بين لوحة نظيفة وقاطع منفصل.
+<strong>الخلاصة بصراحة:</strong> خطوطنا <a href="/products/indoor/">مشغلات داخلية</a> و<a href="/products/ip67/">مقاومة للماء IP67</a> و<a href="/products/ip43/">مقاومة للمطر IP43</a> معظمها تصاميم بدون PFC. أكّد المواصفة الدقيقة للموديل الذي تحتاجه مع فريق المبيعات قبل الطلب، خاصة إذا كان سوقك يحدد حدًا لـ PF أو التوافقيات.
 </div>
 
-<h2>الوميض: لماذا يهم الناس</h2>
+<h2>أين تناسب المشغلات بدون PFC</h2>
 
-<p>ينشأ وميض LED من التموّج على خرج DC للمزود. المزودات الرخيصة تسمح للتموّج بالوصول إلى 20-30%%， ما قد لا تلحظه العين لكن الكاميرات والحساسات وبعض الأشخاص يلحظونه حتمًا — يظهر كانبعاجات على الفيديو، ووميض على CCTV، وإجهاد للعين في المكاتب. المزودات الجيدة تُبقي التموّج تحت 5-8%% وتُوسم « بلا وميض ».</p>
+<ul>
+<li><strong>اللافتات وإضاءة الشرائط</strong> — حروف بارزة وصناديق ضوئية وشرائط LED حيث الأحمال متواضعة وتكلفة النقطة مهمة.</li>
+<li><strong>وحدات سكنية وتجارية صغيرة</strong> — مصابيح سقف ولوحات وداون لايت على دوائر ذات هامش واسع.</li>
+<li><strong>تركيبات خارجية وشبه خارجية</strong> — لافتات وواجهات وإضاءة حدائق على دوائر مخصصة.</li>
+<li><strong>مشاريع حجم حساسة للسعر</strong> — حيث المشغل جزء صغير من قائمة مواد كبيرة وكل سنت مهم.</li>
+</ul>
+
+<h2>تنازلات يجب التخطيط لها</h2>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
-<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">العَرَض</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">السبب</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">الحل</th></tr></thead>
+<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">العامل</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">مشغل بدون PFC</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">ما يجب فعله</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>انبعاجات على الكاميرا / CCTV</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">تموّج خرج مرتفع</td><td style="padding:10px 14px;border:1px solid var(--b)">مزود بلا وميض، تموّج <8%%</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>قاطع ينفصل تحت الحمل</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">معامل قدرة منخفض</td><td style="padding:10px 14px;border:1px solid var(--b)">مزود بـ PFC نشط، PF 0,95+</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>طنين عند التغميق</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">تغميق غير متوافق</td><td style="padding:10px 14px;border:1px solid var(--b)">معيار تغميق متطابق (انظر دليل التغميق)</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">التكلفة</td><td style="padding:10px 14px;border:1px solid var(--b)">أقل — بدون مرحلة تصحيح</td><td style="padding:10px 14px;border:1px solid var(--b)">استخدم التوفير حيث لا يُنظَّم PF</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">الحجم</td><td style="padding:10px 14px;border:1px solid var(--b)">غلاف أصغر، أسهل في التركيب داخل الوحدات</td><td style="padding:10px 14px;border:1px solid var(--b)">تحقق من الأبعاد مقابل الغلاف لديك</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">التيار</td><td style="padding:10px 14px;border:1px solid var(--b)">تيار أكبر لنفس الواط</td><td style="padding:10px 14px;border:1px solid var(--b)">صمّم القواطع والأسلاك بهامش؛ لا تدفع دائرة إلى حدها</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">التوافقيات</td><td style="padding:10px 14px;border:1px solid var(--b)">محتوى توافقي أعلى على التغذية</td><td style="padding:10px 14px;border:1px solid var(--b)">تحقق من الحدود المحلية (مثل EN 61000-3-2) قبل التحديد</td></tr>
 </tbody>
 </table>
 
-<h2>أين يكون « بلا وميض » غير قابل للتفاوض</h2>
+<h2>متى تحدد شيئًا آخر</h2>
 
-<ul>
-<li><strong>المكاتب والمدارس</strong> — تعرّض طوال اليوم؛ المزودات الرديئة تسبب شكاوى إجهاد.</li>
-<li><strong>البيع بالتجزئة والمتاحف</strong> — الوميض يفسد لون المنتج والتصوير.</li>
-<li><strong>CCTV ومراكز النقل</strong> — الانبعاجات تجعل اللوحات والوجوه غير مقروءة.</li>
-<li><strong>أي موقع مغطّى بكاميرات</strong> — إن سجّله هاتف، حدد « بلا وميض ».</li>
-</ul>
+<p>إذا كان مشروعك سقفًا تجاريًا كبيرًا على دوائر مشتركة، أو موقعًا عليه غرامة PF من شركة الكهرباء، أو سوقًا يفرض حدًا أدنى لـ PF أو فئة توافقيات، أخبرنا قبل الطلب. سنؤكد المواصفة الدقيقة للموديل الذي تحتاجه ونقدم تقرير الاختبار مع الدفعة، ليتطابق ما توافق عليه مع ما يُشحن.</p>
 
-<h2>كيف تقرأ ورقة البيانات</h2>
+<h2>فحوصات قبل الطلب</h2>
 
 <ol>
-<li><strong>PF</strong> — اطلب الرقم عبر نطاق الحمل، لا عند 100% فقط. PFC النشط يُبقيه مرتفعًا؛ السلبي لا يفعل.</li>
-<li><strong>التموّج / نسبة الوميض</strong> — تحت 8% يُعد « بلا وميض » وفق مقياس SVM الذي يستخدمه معظم المحددين اليوم.</li>
-<li><strong>THD</strong> —  (إجمالي التشوه التوافقي): أقل يعني تغذية أنظف. مزودات PFC النشط تبقى بعيدًا جدًا عن حد EN 61000-3-2.</li>
+<li><strong>متطلب PF</strong>: هل يحدد سوقك أو مواصفة العميل حدًا أدنى لمعامل القدرة أو حدًا للتوافقيات؟</li>
+<li><strong>هامش الدائرة</strong>: اجمع الحمل المتصل مع مراعاة التيار الأكبر، لا واط LED فقط.</li>
+<li><strong>التموج والوميض</strong>: للمكاتب والتجزئة والمواقع المغطاة بالكاميرات، اسأل عن تموج خرج الموديل المختار.</li>
+<li><strong>مواصفة الموديل الدقيقة</strong>: أكّد PF ونطاق الدخل والحمايات من ورقة بيانات الموديل المحدد، لا من عنوان السلسلة.</li>
 </ol>
 
-<p>كل مزود CHUGAO داخلي أو IP67 مبني على PF 0,95+ وخرج بلا وميض كمعيار أساسي، لا كخيار مدفوع. إن كان سوقك له حد توافقي محدد، أخبرنا وسنزوّدك بتقرير الاختبار مع الشحنة.</p>
+<h2>ما نحتاجه منك</h2>
 
-<h2>ماذا نحتاج منك</h2>
-
-<p>أرسل نوع الموقع (مكتب، بيع بالتجزئة، مغطّى بـ CCTV)، والواط والجهد، وأي حد محلي لـ PF/التوافقيات. سنؤكد مزودًا يجتازه — ونرسل التقرير قبل الطلب.</p>
+<p>أرسل نوع الموقع والقدرة والجهد وأي حد محلي لـ PF أو التوافقيات. سنؤكد ما إذا كان موديل بدون PFC يناسب أو تحتاج مواصفة أخرى — قبل الطلب، لا بعد الفحص.</p>
 
 <div class="cta-box">
-<h3>تحدد مواصفات لمكتب أو موقع بكاميرات؟</h3>
-<p>أرسل نوع الموقع، والواط، وأي حد محلي لـ PF/التوافقيات. سنؤكد مزودًا بلا وميض وبمعامل قدرة مرتفع، ونزوّدك بتقرير الاختبار.</p>
-<a href="/#inquiry" class="btn">احصل على مواصفات مزود نظيف</a>
+<h3>غير متأكد إن كان بدون PFC يناسب مشروعك؟</h3>
+<p>أرسل نوع الموقع والقدرة وأي حد محلي لـ PF/التوافقيات. سنؤكد مواصفة المشغل الصحيحة ونقدم تقرير الاختبار.</p>
+<a href="/#inquiry" class="btn">اطلب المواصفة الدقيقة</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">ثابت الجهد مع PFC نشط لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">ثابت الجهد بدون PFC لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -522,7 +524,7 @@ BLOG_BODY['ar']['blog-11'] = """<main class="article">
   <a class="rel-card" href="/blog-10/"><span class="rel-cat">دليل تقني</span><span class="rel-title">شرح تغميق مزود LED: 0-10V وPWM وDALI وTRIAC</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">تحليل تقني</span><span class="rel-title">عمر مزود LED: MTBF وL70 وكم تدوم فعلًا</span></a>
   <a class="rel-card" href="/blog-9/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED ثابت الجهد مقابل ثابت التيار: أيهما تحتاج؟</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP65 مقابل IP67 مقابل IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP43 مقابل IP67 مقابل IP68</span></a>
   </div>
 </section>
 
@@ -584,7 +586,7 @@ BLOG_BODY['ar']['blog-12'] = """<main class="article">
 <li><strong>« الداخل آمن. »</strong> مزودات الداخل على خط مشترك مع مصاعد أو ضواغط تظل ترى نبضات القطع — اسأل عن تصنيف القابض الداخلي.</li>
 </ul>
 
-<p>مزوداتنا <a href="/products/ip67/">المقاومة للماء IP67</a> و<a href="/products/ip65/">المقاومة للمطر IP65</a> تحمل قوابس تأثيرات داخلية كمعيار أساسي؛ للمواقع المكشوفة نوصي بـ SPD خارجي عند التغذية ونحدده معك.</p>
+<p>مزوداتنا <a href="/products/ip67/">المقاومة للماء IP67</a> و<a href="/products/ip43/">المقاومة للمطر IP43</a> تحمل قوابس تأثيرات داخلية كمعيار أساسي؛ للمواقع المكشوفة نوصي بـ SPD خارجي عند التغذية ونحدده معك.</p>
 
 <h2>ماذا نحتاج منك</h2>
 
@@ -596,14 +598,14 @@ BLOG_BODY['ar']['blog-12'] = """<main class="article">
 <a href="/#inquiry" class="btn">احصل على خطة تأثيرات</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">ثابت الجهد مع PFC نشط لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">ثابت الجهد بدون PFC لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED IP67 مقابل IP65: أي حماية تحتاج؟</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED IP67 مقابل IP43: أي حماية تحتاج؟</span></a>
   <a class="rel-card" href="/blog-13/"><span class="rel-cat">دليل المشتري</span><span class="rel-title">اختيار مزود LED للخارج والبيئات القاسية</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP65 مقابل IP67 مقابل IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP43 مقابل IP67 مقابل IP68</span></a>
   <a class="rel-card" href="/blog-11/"><span class="rel-cat">دليل المشتري</span><span class="rel-title">تصحيح معامل القدرة ومزودات LED بلا وميض</span></a>
   </div>
 </section>
@@ -630,15 +632,15 @@ BLOG_BODY['ar']['blog-13'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">البيئة</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">التصنيف</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">خط CHUGAO</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>داخل جاف</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">داخلي 50-400W</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>شبه خارجي، مطر + غبار</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP65</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip65/">IP65 100-600W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>داخل جاف</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">داخلي 6-1000W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>شبه خارجي، مطر + غبار</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP43</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip43/">IP43 100-600W</a></td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>رطب، قابل للغمر، ساحلي</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 / IP68</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip67/">IP67 10-400W</a></td></tr>
 </tbody>
 </table>
 
 <h2>الخطوة 1: هل يصل الماء إلى المزود؟</h2>
 
-<p>إذا كان المزود داخل صندوق لافتة أو مظلة مختومة، ينساب المطر ولا يتجمع — <a href="/products/ip65/">IP65</a> تكفي وتعمل ببرودة أعلى. أما إن تجمع الماء حول الهيكل فارتقِ إلى وحدة <a href="/products/ip67/">IP67</a> مغمورة بالكامل.</p>
+<p>إذا كان المزود داخل صندوق لافتة أو مظلة مختومة، ينساب المطر ولا يتجمع — <a href="/products/ip43/">IP43</a> تكفي وتعمل ببرودة أعلى. أما إن تجمع الماء حول الهيكل فارتقِ إلى وحدة <a href="/products/ip67/">IP67</a> مغمورة بالكامل.</p>
 
 <h2>الخطوة 2: هل هو ساحلي أو يُغسل بالضغط؟</h2>
 
@@ -646,10 +648,10 @@ BLOG_BODY['ar']['blog-13'] = """<main class="article">
 
 <h2>الخطوة 3: كم تبلغ الحرارة؟</h2>
 
-<p>الإحكام يمنع الماء لكنه يحتبس الحرارة. وحدة IP67 مغمورة تبدد عبر هيكلها فقط، لذا حددها عند 70-80% من الحمل المُسمّى في فضاء ساخن ومختوم، وركّبها في هواء متحرك، وتوقع أن تتوقف خط IP67 عند 400W بينما تصل IP65 المُهوّاة إلى 600W. هذه فيزياء لا عملية بيع.</p>
+<p>الإحكام يمنع الماء لكنه يحتبس الحرارة. وحدة IP67 مغمورة تبدد عبر هيكلها فقط، لذا حددها عند 70-80% من الحمل المُسمّى في فضاء ساخن ومختوم، وركّبها في هواء متحرك، وتوقع أن تتوقف خط IP67 عند 400W بينما تصل IP43 المُهوّاة إلى 600W. هذه فيزياء لا عملية بيع.</p>
 
 <div class="highlight">
-<strong>الحرارة قاتل صامت:</strong> كل 10&deg;C فوق التصنيف يقلّص عمر المكثّف إلى النصف تقريبًا. مزود IP67 بـ 400W « يُطهى » في حفرة مختومة سيفشل أسرع من وحدة IP65 مُهوّاة ومحددة الحجم جيدًا في الظل. طابِق التصنيف مع البيئة لا مع الواط فقط.
+<strong>الحرارة قاتل صامت:</strong> كل 10&deg;C فوق التصنيف يقلّص عمر المكثّف إلى النصف تقريبًا. مزود IP67 بـ 400W « يُطهى » في حفرة مختومة سيفشل أسرع من وحدة IP43 مُهوّاة ومحددة الحجم جيدًا في الظل. طابِق التصنيف مع البيئة لا مع الواط فقط.
 </div>
 
 <h2>الخطوة 4: هل يُخمَت أو يتعرّض للتأثيرات؟</h2>
@@ -658,9 +660,9 @@ BLOG_BODY['ar']['blog-13'] = """<main class="article">
 
 <h2>القرار في سطر واحد</h2>
 
-<p><strong>جاف &rarr; داخلي. مطر بلا تجمّع &rarr; IP65. ماء أو ساحلي أو مغسول &rarr; IP67. أكثر من 400W في الخارج &rarr; IP65 مُهوّى تحت مظلة.</strong></p>
+<p><strong>جاف &rarr; داخلي. مطر بلا تجمّع &rarr; IP43. ماء أو ساحلي أو مغسول &rarr; IP67. أكثر من 400W في الخارج &rarr; IP43 مُهوّى تحت مظلة.</strong></p>
 
-<p>أرسل صورة موقع التركيب مع الحمل بالواط وطول التمديد. سنقول لك بصراحة أي خط تشتري — بما في ذلك حين تكون IP65 الأرخص هي الإجابة الصحيحة.</p>
+<p>أرسل صورة موقع التركيب مع الحمل بالواط وطول التمديد. سنقول لك بصراحة أي خط تشتري — بما في ذلك حين تكون IP43 الأرخص هي الإجابة الصحيحة.</p>
 
 <div class="cta-box">
 <h3>غير متأكد أي حماية يحتاج موقعك؟</h3>
@@ -668,14 +670,14 @@ BLOG_BODY['ar']['blog-13'] = """<main class="article">
 <a href="/#inquiry" class="btn">احصل على توصية حماية</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">ثابت الجهد مع PFC نشط لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">ثابت الجهد بدون PFC لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED IP67 مقابل IP65: أي حماية تحتاج؟</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">دليل تقني</span><span class="rel-title">مزود LED IP67 مقابل IP43: أي حماية تحتاج؟</span></a>
   <a class="rel-card" href="/blog-12/"><span class="rel-cat">دليل تقني</span><span class="rel-title">حماية مزودات LED من التأثيرات: البرق والعابرة</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP65 مقابل IP67 مقابل IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">دليل تقني</span><span class="rel-title">IP20 مقابل IP43 مقابل IP67 مقابل IP68</span></a>
   <a class="rel-card" href="/blog-8/"><span class="rel-cat">دليل تقني</span><span class="rel-title">كيف تحدد حجم مزود LED: الواط والهامش والتيار الاندفاعي</span></a>
   </div>
 </section>
@@ -745,7 +747,7 @@ BLOG_BODY['ar']['blog-14'] = """<main class="article">
 <a href="/#inquiry" class="btn">تحقق من مقاس كابلي</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">ثابت الجهد مع PFC نشط لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">ثابت الجهد بدون PFC لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">هيكل معدني مُهوّى للافتات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -804,13 +806,13 @@ BLOG_BODY['ar']['blog-1'] = """<main class="article">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">درجة IP</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">الغبار</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">الماء</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">حالة الاستخدام</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP20</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">بلا حماية</td><td style="padding:10px 14px;border:1px solid var(--b)">بلا حماية من الماء</td><td style="padding:10px 14px;border:1px solid var(--b)">أماكن داخلية جافة فقط</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">مقاوم للغبار</td><td style="padding:10px 14px;border:1px solid var(--b)">أعمدة ماء (أي اتجاه)</td><td style="padding:10px 14px;border:1px solid var(--b)">خارجي مكشوف، مناطق الغسيل</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">مقاوم للغبار</td><td style="padding:10px 14px;border:1px solid var(--b)">أعمدة ماء (أي اتجاه)</td><td style="padding:10px 14px;border:1px solid var(--b)">خارجي مكشوف، مناطق الغسيل</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">مقاوم للغبار</td><td style="padding:10px 14px;border:1px solid var(--b)">غمر حتى 1 م</td><td style="padding:10px 14px;border:1px solid var(--b)">غمر مؤقت، خطر فيضان</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">مقاوم للغبار</td><td style="padding:10px 14px;border:1px solid var(--b)">غمر مستمر</td><td style="padding:10px 14px;border:1px solid var(--b)">إضاءة مغمورة، غمر عميق</td></tr>
 </tbody>
 </table>
 
-<p>إن لم تكن متأكدًا، اصعد درجة أعلى مما تعتقد أنك تحتاج. الفرق في التكلفة بين IP20 وIP65 على مزود 100W عادة أقل من 3 $ بسعر المصنع.</p>
+<p>إن لم تكن متأكدًا، اصعد درجة أعلى مما تعتقد أنك تحتاج. الفرق في التكلفة بين IP20 وIP43 على مزود 100W عادة أقل من 3 $ بسعر المصنع.</p>
 
 <h2>الخطوة 3: افحص توافق جهد الدخل</h2>
 
@@ -823,16 +825,16 @@ BLOG_BODY['ar']['blog-1'] = """<main class="article">
 <li><strong>صناعي / بحري:</strong> غالبًا 277V أو 380V أو 480V ثلاثي الطور</li>
 </ul>
 
-<p>تختلف نطاقات الدخل حسب الفئة. تغطي المحوّلات 100&ndash;240V AC؛ وتغطي طرازات الداخل وIP65 وIP67 نطاق 190&ndash;264V (IP67 حتى 340V). افحص نطاق الدخل الدقيق لطرازك في <a href="/#specs">جدول المواصفات</a> لدينا وأكّد تطابقه مع جهد الشبكة في وجهتك.</p>
+<p>تختلف نطاقات الدخل حسب الفئة. تغطي المحوّلات 100&ndash;240V AC؛ وتغطي طرازات الداخل وIP43 وIP67 نطاق 190&ndash;264V (IP67 حتى 340V). افحص نطاق الدخل الدقيق لطرازك في <a href="/#specs">جدول المواصفات</a> لدينا وأكّد تطابقه مع جهد الشبكة في وجهتك.</p>
 
 <h2>قائمة فحص سريعة</h2>
 
 <ol>
 <li>اجمع إجمالي واط حمل LED &rarr; اضرب في 1,25 &rarr; قرّب لأقرب حجم مزود قياسي.</li>
-<li>افحص بيئة التركيب &rarr; داخلي (IP20)، أو خارجي/مقاوم للمطر (IP65)، أو خطر غمر (IP67/IP68).</li>
+<li>افحص بيئة التركيب &rarr; داخلي (IP20)، أو خارجي/مقاوم للمطر (IP43)، أو خطر غمر (IP67/IP68).</li>
 <li>أكّد جهد شبكة بلد الوجهة &rarr; منطقة 110V أو منطقة 220V.</li>
 <li>اختياري: هل تحتاج لتعتيم؟ (0-10V أو PWM أو DALI أو Triac — حدّد عند الطلب)</li>
-<li>اختياري: هل مطلوب شهادة UL؟ (تضيف تكلفة، 2&ndash;3 أسابيع مهلة لكل طراز)</li>
+<li>اختياري: هل مطلوب شهادة UL؟ (تضيف تكلفة، 4&ndash;6 أسابيع مهلة لكل طراز)</li>
 </ol>
 
 <div class="cta-box">
@@ -841,7 +843,7 @@ BLOG_BODY['ar']['blog-1'] = """<main class="article">
 <a href="/#inquiry" class="btn">اطلب عرض سعر</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">ثابت الجهد مع PFC نشط لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للأشرطة والوحدات واللافتات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">ثابت الجهد بدون PFC لإضاءة السقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مغمورة بالكامل، مُختبَرة برذاذ الملح للمواقع الرطبة والساحلية.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -952,7 +954,7 @@ BLOG_BODY['ar']['blog-2'] = """<main class="article">
 <ol>
 <li><strong>التجميع:</strong> تُحشى المزودات بريزين PU داخل هيكل مغلق من الألومنيوم أو البلاستيك.</li>
 <li><strong>اختبار IP:</strong> تُؤخذ عينة من كل دفعة وتُختبر وفق معايير IEC 60529 باستخدام معدات معايرة لجتّة الماء وحجرة الغبار.</li>
-<li><strong>اختبار الشيخوخة:</strong> تُشغّل الوحدات بحمل كامل لمدة 48 ساعة عند 40&deg;C محيط بعد ختم IP لالتقاط أي عيوب كامنة.</li>
+<li><strong>اختبار الشيخوخة:</strong> تُشغّل الوحدات بحمل كامل لمدة ساعتين عند 40&deg;C محيط بعد ختم IP لالتقاط أي عيوب كامنة.</li>
 </ol>
 
 <h2>ماذا يجب أن تطلب؟</h2>
@@ -975,7 +977,7 @@ BLOG_BODY['ar']['blog-2'] = """<main class="article">
 <a href="/#inquiry" class="btn">احصل على توصية</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">مزودات مقاومة للغبار والجتّات لمواجهات المباني واللافتات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">حماية من الغمر المؤقت للأنفاق والمسابح والمناطق المعرضة للفيضان.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">مزودات مقاومة للغبار والجتّات لمواجهات المباني واللافتات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">حماية من الغمر المؤقت للأنفاق والمسابح والمناطق المعرضة للفيضان.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -1017,12 +1019,12 @@ BLOG_BODY['ar']['blog-3'] = """<main class="article">
 
 <h2>الاتجاه 1: IP67 أصبح الطلب الافتراضي</h2>
 
-<p>قبل ثلاث سنوات، كان IP65 هو المواصفة الخارجية القياسية. في 2025، حدد 62% من طلباتنا لمزودات الخارج IP67. تقلص الفارق السعري إلى 1&ndash;3 $ للوحدة عند 100W، ويفضل العملاء هامش الغمر على التعامل مع مطالبة ضمان.</p>
+<p>قبل ثلاث سنوات، كان IP43 هو المواصفة الخارجية القياسية. في 2025، حدد 62% من طلباتنا لمزودات الخارج IP67. تقلص الفارق السعري إلى 1&ndash;3 $ للوحدة عند 100W، ويفضل العملاء هامش الغمر على التعامل مع مطالبة ضمان.</p>
 
 <p>هذا صحيح بشكل خاص لـ:</p>
 <ul>
 <li><strong>مقاولي إضاءة اللاندسكيب</strong> — حدث مطر سيئ واحد يُضيّع منهم عطلة نهاية أسبوع باستبدال المزودات</li>
-<li><strong>صنّاع اللافتات</strong> — نقاط التركيب كثيرًا ما تجمع تكثفًا لا يتعامل معه IP65 بالكامل</li>
+<li><strong>صنّاع اللافتات</strong> — نقاط التركيب كثيرًا ما تجمع تكثفًا لا يتعامل معه IP43 بالكامل</li>
 <li><strong>مشاريع البنية التحتية</strong> (مواقف، أنفاق، نقل) — كاتبو المواصفات يتجهون الآن لـ IP67 افتراضيًا</li>
 </ul>
 
@@ -1092,7 +1094,7 @@ BLOG_BODY['ar']['blog-3'] = """<main class="article">
 <a href="/#inquiry" class="btn">ابدأ استفسارًا</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">خط التصدير الأسرع نموًا لإضاءة الخارج واللاندسكيب.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">حصان المعركة عالي الحجم لخزائن اللافتات وإضاءة الواجهات.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">محوّلات مدمجة لمشاريع تجارية وسكنية حول العالم.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">خط التصدير الأسرع نموًا لإضاءة الخارج واللاندسكيب.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">حصان المعركة عالي الحجم لخزائن اللافتات وإضاءة الواجهات.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED 5-200W</span><span class="pc-desc">محوّلات مدمجة لمشاريع تجارية وسكنية حول العالم.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -1189,7 +1191,7 @@ BLOG_BODY['ar']['blog-4'] = """<main class="article">
 <a href="/#inquiry" class="btn">اطلب عرضًا جاهزًا للهند</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">حماية من الغمر المؤقت للأنفاق والمسابح والمناطق المعرضة للفيضان.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">مزودات مقاومة للغبار والجتّات لمواجهات المباني واللافتات.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">حماية من الغمر المؤقت للأنفاق والمسابح والمناطق المعرضة للفيضان.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">مزودات مقاومة للغبار والجتّات لمواجهات المباني واللافتات.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -1263,14 +1265,14 @@ BLOG_BODY['ar']['blog-5'] = """<main class="article">
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">لافتات تجارية (8-12 ساعة/يوم)</td><td style="padding:10px 14px;border:1px solid var(--b)">محوّل / داخلي IP20</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 سنة</td><td style="padding:10px 14px;border:1px solid var(--b)">قلة الساعات اليومية تعوّض العمر الأقل للوحدة</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">إضاءة واجهات خارجية (12+ ساعة/يوم)</td><td style="padding:10px 14px;border:1px solid var(--b)">مقاوم للماء IP67</td><td style="padding:10px 14px;border:1px solid var(--b)">10-14 سنة</td><td style="padding:10px 14px;border:1px solid var(--b)">الحشو المغلق يتحمل الرطوبة وتقلبات الحرارة</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">صناعي 24/7 (مستودع)</td><td style="padding:10px 14px;border:1px solid var(--b)">مقاوم للمطر IP65 أو Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 سنوات</td><td style="padding:10px 14px;border:1px solid var(--b)">التشغيل المتواصل عند حرارة عالية يسرّع التآكل</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">صناعي 24/7 (مستودع)</td><td style="padding:10px 14px;border:1px solid var(--b)">مقاوم للمطر IP43 أو Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 سنوات</td><td style="padding:10px 14px;border:1px solid var(--b)">التشغيل المتواصل عند حرارة عالية يسرّع التآكل</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">بحري / نافورة</td><td style="padding:10px 14px;border:1px solid var(--b)">وحدة مُصنّفة IP68</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 سنة</td><td style="padding:10px 14px;border:1px solid var(--b)">تقييم غمر كامل، مُختبَرة ضد رذاذ الملح</td></tr>
 </tbody>
 </table>
 
 <h2>كيف نختبر في CHUGAO</h2>
 
-<p>يمر كل مزود CHUGAO بـ <strong>اختبار تشغيل 48 ساعة</strong> قبل الشحن. تُتلف الوحدات المعطوبة — لا تغادر أرض المصنع. هذا الفرز قبل الشحن يلتقط أعطال الرضاعة المبكرة (الجزء المبكر من منحنى الحوض).</p>
+<p>يمر كل مزود CHUGAO بـ <strong>اختبار تشغيل ساعتين</strong> قبل الشحن. تُتلف الوحدات المعطوبة — لا تغادر أرض المصنع. هذا الفرز قبل الشحن يلتقط أعطال الرضاعة المبكرة (الجزء المبكر من منحنى الحوض).</p>
 
 <p>لطلبات OEM فوق 500 قطعة، نوفّر خيارات تشغيل ممتدة (72-168 ساعة) بلا تكلفة إضافية إن حُدّدت في أمر الشراء PO الخاص بك.</p>
 
@@ -1289,7 +1291,7 @@ BLOG_BODY['ar']['blog-5'] = """<main class="article">
 <a href="/#inquiry" class="btn">احصل على توصية مطابقة للعمر</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200W</span><span class="pc-desc">محولات طويلة العمر مع بيانات MTBF لكل فئة.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 50-400W</span><span class="pc-desc">مزودات مُصنّفة L70 لوحدات الإضاءة التجارية والمعمارية.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">محشوة ومغلقة لعمر أطول في الخارج.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">مزودات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">مزودات متينة مصممة لـ 50.000+ ساعة تشغيل خارجي.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">استكشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محولات LED 5-200W</span><span class="pc-desc">محولات طويلة العمر مع بيانات MTBF لكل فئة.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">مزودات LED داخلية 6-1000W</span><span class="pc-desc">مزودات مُصنّفة L70 لوحدات الإضاءة التجارية والمعمارية.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">مزودات مقاومة للماء IP67 10-400W</span><span class="pc-desc">محشوة ومغلقة لعمر أطول في الخارج.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">مزودات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">مزودات متينة مصممة لـ 50.000+ ساعة تشغيل خارجي.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">المزيد من الميدان</h2>
@@ -1301,7 +1303,7 @@ BLOG_BODY['ar']['blog-5'] = """<main class="article">
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">المقال السابق</span><span class="pn-t">شهادة BIS لمزودات LED: دليل استيراد الهند</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">المقال التالي</span><span class="pn-t">IP67 vs IP65: أي تقييم تحتاج؟</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">المقال السابق</span><span class="pn-t">شهادة BIS لمزودات LED: دليل استيراد الهند</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">المقال التالي</span><span class="pn-t">IP67 vs IP43: أي تقييم تحتاج؟</span></a></nav>
 </main>"""
 
 
@@ -1361,7 +1363,7 @@ BLOG_BODY['ar']['blog-15'] = """<main class="article">
 
 <h2>المحرك المقاوم للماء ليس محصّنًا ضد الحرارة</h2>
 
-<p>وحدة IP67 مصبوغة بالكامل، ما يمنع الماء — لكن الصبّ يحبس الحرارة أيضًا. لذا غالبًا ما تخضع <a href="/products/ip67/">المحركات المقاومة للماء</a> لتخفيض عند حرارة محيطة أقل (أو من أساس أقل) مقارنةً بـ<a href="/products/indoor/">محرك داخلي</a> مفتوح بالقدرة نفسها. تحتاج التركيبات الخارجية في المناخات الحارة المشمسة إلى هامش أكبر لا أقل. المنطق نفسه ينطبق على <a href="/products/ip65/">خط IP65 المقاوم للمطر</a>: فهو يتنفّس فيبقى أبرد، لكنه غير مناسب للغمر الكامل.</p>
+<p>وحدة IP67 مصبوغة بالكامل، ما يمنع الماء — لكن الصبّ يحبس الحرارة أيضًا. لذا غالبًا ما تخضع <a href="/products/ip67/">المحركات المقاومة للماء</a> لتخفيض عند حرارة محيطة أقل (أو من أساس أقل) مقارنةً بـ<a href="/products/indoor/">محرك داخلي</a> مفتوح بالقدرة نفسها. تحتاج التركيبات الخارجية في المناخات الحارة المشمسة إلى هامش أكبر لا أقل. المنطق نفسه ينطبق على <a href="/products/ip43/">خط IP43 المقاوم للمطر</a>: فهو يتنفّس فيبقى أبرد، لكنه غير مناسب للغمر الكامل.</p>
 
 <h2>الاختيار لمكان حار أو مغلق</h2>
 
@@ -1375,7 +1377,7 @@ BLOG_BODY['ar']['blog-15'] = """<main class="article">
 <a href="/#inquiry" class="btn">احصل على توصية مخفّضة حرارياً</a>
 </div>
 
-<section class="product-crosslink" aria-label="منتجات ذات صلة"><h2 class="related-h">اكتشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED ​​5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللوحات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">محركات LED داخلية 50-400W</span><span class="pc-desc">جهد ثابت مع PFC نشط لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">محركات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مصبوغة بالكامل، مختبرة ضد رذاذ الملح للأماكن الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">محركات مقاومة للمطر IP65 100-600W</span><span class="pc-desc">هيكل معدني مفتوح التهوية للوحات والتركيبات شبه الخارجية.</span></a></div></section>
+<section class="product-crosslink" aria-label="منتجات ذات صلة"><h2 class="related-h">اكتشف منتجات CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">محوّلات LED ​​5-200W</span><span class="pc-desc">وحدات مدمجة 12V/24V للشرائط والوحدات واللوحات.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">محركات LED داخلية 6-1000W</span><span class="pc-desc">جهد ثابت بدون PFC لإضاءة الأسقف واللوحات.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">محركات مقاومة للماء IP67 10-400W</span><span class="pc-desc">مصبوغة بالكامل، مختبرة ضد رذاذ الملح للأماكن الرطبة والساحلية.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">محركات مقاومة للمطر IP43 100-600W</span><span class="pc-desc">هيكل معدني مفتوح التهوية للوحات والتركيبات شبه الخارجية.</span></a></div></section>
 
 <section class="related" aria-label="مقالات ذات صلة">
   <h2 class="related-h">المزيد من الميدان</h2>

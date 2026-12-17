@@ -3,15 +3,15 @@ BLOG_BODY['pt'] = {}
 BLOG_BODY['pt']['blog-6'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; Voltar para Field Notes</a>
 
-<h1>IP67 vs IP65 Fonte de Alimentação LED: Qual Classificação Você Precisa?</h1>
+<h1>IP67 vs IP43 Fonte de Alimentação LED: Qual Classificação Você Precisa?</h1>
 <div class="meta">Guia Técnico &middot; Junho de 2026 &middot; 9 min de leitura</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="Fonte LED impermeável IP67 ao lado de uma fonte anti-chuva IP65" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="Fonte LED impermeável IP67 ao lado de uma fonte anti-chuva IP43" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>"Impermeável" não é uma especificação única — é um resultado de teste. Uma fonte IP65 e uma fonte IP67 parecem quase idênticas numa ficha técnica, mas sobrevivem a trabalhos muito diferentes, e escolher a errada é a causa mais comum de falhas precoces em instalações externas que vemos em campo.</p>
+<p>"Impermeável" não é uma especificação única — é um resultado de teste. Uma fonte IP43 e uma fonte IP67 parecem quase idênticas numa ficha técnica, mas sobrevivem a trabalhos muito diferentes, e escolher a errada é a causa mais comum de falhas precoces em instalações externas que vemos em campo.</p>
 
 <p>Este guia detalha contra o que cada classificação realmente protege, onde cada uma deixa de funcionar e como decidir — sem pagar por proteção que você não precisa.</p>
 
@@ -22,19 +22,19 @@ BLOG_BODY['pt']['blog-6'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Código</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Teste que deve passar</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">O que sobrevive</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Jato de água de 6,3 mm de qualquer direção, por 3 minutos</td><td style="padding:10px 14px;border:1px solid var(--b)">Chuva, respingos, lavagem com mangueira à distância, poeira</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Jato de água de 6,3 mm de qualquer direção, por 3 minutos</td><td style="padding:10px 14px;border:1px solid var(--b)">Chuva, respingos, lavagem com mangueira à distância, poeira</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Imersão em 1 m de água por 30 minutos</td><td style="padding:10px 14px;border:1px solid var(--b)">Inundação temporária, água parada, lavagem, névoa de sal</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Imersão contínua, profundidade acordada com o fabricante</td><td style="padding:10px 14px;border:1px solid var(--b)">Fontes, piscinas, poços no solo</td></tr>
 </tbody>
 </table>
 
 <div class="highlight">
-<strong>Importante:</strong> IP67 não substitui IP65. Uma fonte pode passar na imersão (IP67) e ainda ser classificada apenas como "5" contra jatos, se o fabricante a tiver testado assim. É por isso que a linha impermeável da CHUGAO é marcada <strong>IP67 / IP68</strong> e também testada contra jatos — pergunte ao seu fornecedor quais testes foram realmente feitos, não apenas qual número está impresso.
+<strong>Importante:</strong> IP67 não substitui IP43. Uma fonte pode passar na imersão (IP67) e ainda ser classificada apenas como "5" contra jatos, se o fabricante a tiver testado assim. É por isso que a linha impermeável da CHUGAO é marcada <strong>IP67 / IP68</strong> e também testada contra jatos — pergunte ao seu fornecedor quais testes foram realmente feitos, não apenas qual número está impresso.
 </div>
 
-<h2>Onde o IP65 é a escolha certa</h2>
+<h2>Onde o IP43 é a escolha certa</h2>
 
-<p>O IP65 é a escolha de melhor custo-benefício sempre que a fonte fica exposta às intempéries, mas nunca fica submersa:</p>
+<p>O IP43 é a escolha de melhor custo-benefício sempre que a fonte fica exposta às intempéries, mas nunca fica submersa:</p>
 
 <ul>
 <li><strong>Letreiros e caixas de luz</strong> — a fonte fica dentro de uma caixa de sinalização selada.</li>
@@ -43,7 +43,7 @@ BLOG_BODY['pt']['blog-6'] = """<main class="article">
 <li><strong>Alta potência, 100-600W</strong> — a carcaça metálica ventilada dissipa o calor muito melhor do que uma unidade selada e encapsulada, e é exatamente por isso que esta linha chega a 600W.</li>
 </ul>
 
-<p>Se a sua instalação se enquadra em alguma das anteriores, nossas <a href="/products/ip65/">fontes anti-chuva IP65</a> custam menos e operam mais frias do que um equivalente encapsulado. Pagar por IP67 aqui não traz nenhum benefício além de uma fonte mais quente.</p>
+<p>Se a sua instalação se enquadra em alguma das anteriores, nossas <a href="/products/ip43/">fontes anti-chuva IP43</a> custam menos e operam mais frias do que um equivalente encapsulado. Pagar por IP67 aqui não traz nenhum benefício além de uma fonte mais quente.</p>
 
 <h2>Onde você precisa subir para IP67</h2>
 
@@ -59,12 +59,12 @@ BLOG_BODY['pt']['blog-6'] = """<main class="article">
 
 <h2>O compromisso que ninguém coloca na ficha técnica</h2>
 
-<p>A vedação mantém a água do lado de fora, mas também retém o calor. Uma unidade IP67 totalmente encapsulada dissipa calor apenas pela carcaça, então opera mais quente do que um invólucro IP65 ventilado sob a mesma carga. Consequências práticas:</p>
+<p>A vedação mantém a água do lado de fora, mas também retém o calor. Uma unidade IP67 totalmente encapsulada dissipa calor apenas pela carcaça, então opera mais quente do que um invólucro IP43 ventilado sob a mesma carga. Consequências práticas:</p>
 
 <ol>
 <li><strong>Deixe mais folga.</strong> Dimensione uma fonte IP67 para 70-80% da carga nominal, em vez de 80-90%, quando a unidade fica num espaço quente e selado.</li>
 <li><strong>Monte-a no ar, não enterrada.</strong> Uma fonte encapsulada jogada num poço selado sem circulação de ar vai superaquecer independentemente do seu código IP.</li>
-<li><strong>Espere um teto menor.</strong> É por isso que a linha IP67 da CHUGAO para em 400W, enquanto a linha IP65 ventilada chega a 600W — física, não marketing.</li>
+<li><strong>Espere um teto menor.</strong> É por isso que a linha IP67 da CHUGAO para em 400W, enquanto a linha IP43 ventilada chega a 600W — física, não marketing.</li>
 </ol>
 
 <h2>Pelo que você realmente paga</h2>
@@ -74,21 +74,21 @@ BLOG_BODY['pt']['blog-6'] = """<main class="article">
 <h2>Quatro perguntas que resolvem a questão</h2>
 
 <ol>
-<li><strong>A água pode se acumular onde a fonte fica?</strong> Sim &rarr; IP67. Não &rarr; IP65 é suficiente.</li>
+<li><strong>A água pode se acumular onde a fonte fica?</strong> Sim &rarr; IP67. Não &rarr; IP43 é suficiente.</li>
 <li><strong>É em ambiente costeiro, ou será lavada com mangueira?</strong> Sim &rarr; IP67 com teste de névoa de sal.</li>
-<li><strong>Você precisa de mais de 400W?</strong> Sim &rarr; a linha IP65 ventilada, montada sob cobertura.</li>
-<li><strong>A fonte está dentro de um equipamento selado ou caixa de sinalização?</strong> Sim &rarr; IP65 é suficiente, e operará mais fria.</li>
+<li><strong>Você precisa de mais de 400W?</strong> Sim &rarr; a linha IP43 ventilada, montada sob cobertura.</li>
+<li><strong>A fonte está dentro de um equipamento selado ou caixa de sinalização?</strong> Sim &rarr; IP43 é suficiente, e operará mais fria.</li>
 </ol>
 
-<p>Ainda em dúvida? Envie-nos uma foto do local de instalação e da carga. Diremos com honestidade qual linha comprar — inclusive quando o IP65 mais barato é a resposta certa. Cada unidade que enviamos, em qualquer linha, é certificada CE e RoHS, passa por um burn-in de 48 horas em carga total antes do envio e tem garantia de 3 anos, com pedido mínimo de 50 un. e opções OEM/ODM.</p>
+<p>Ainda em dúvida? Envie-nos uma foto do local de instalação e da carga. Diremos com honestidade qual linha comprar — inclusive quando o IP43 mais barato é a resposta certa. Cada unidade que enviamos, em qualquer linha, é certificada CE e RoHS, passa por um burn-in de 2 horas em carga total antes do envio e tem garantia de 3 anos, com pedido mínimo de 50 un. e opções OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>Ainda não tem certeza de qual classificação seu local precisa?</h3>
-<p>Envie uma foto do local de instalação e sua carga em watts. Diremos qual linha comprar — inclusive quando o IP65 mais barato é a resposta certa.</p>
+<p>Envie uma foto do local de instalação e sua carga em watts. Diremos qual linha comprar — inclusive quando o IP43 mais barato é a resposta certa.</p>
 <a href="/#inquiry" class="btn">Obter uma recomendação de classificação</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED Adapters 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Indoor LED Drivers 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painel.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 Waterproof Drivers 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa de sal para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 Rainproof Drivers 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED Adapters 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Indoor LED Drivers 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painel.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 Waterproof Drivers 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa de sal para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 Rainproof Drivers 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -97,7 +97,7 @@ BLOG_BODY['pt']['blog-6'] = """<main class="article">
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-5/" rel="prev"><span class="pn-lab">Artigo anterior</span><span class="pn-t">IP67 vs IP65 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="pn-next" href="/blog-7/" rel="next"><span class="pn-lab">Próximo artigo</span><span class="pn-t">12V vs 24V Fonte de Alimentação LED: Como Escolher</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-5/" rel="prev"><span class="pn-lab">Artigo anterior</span><span class="pn-t">IP67 vs IP43 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="pn-next" href="/blog-7/" rel="next"><span class="pn-lab">Próximo artigo</span><span class="pn-t">12V vs 24V Fonte de Alimentação LED: Como Escolher</span></a></nav>
 </main>"""
 
 BLOG_BODY['pt']['blog-7'] = """<main class="article">
@@ -173,7 +173,7 @@ BLOG_BODY['pt']['blog-7'] = """<main class="article">
 <p><strong>Extensões abaixo de 5 m, sistemas de bateria ou substituição equivalente &rarr; 12V.</strong><br>
 <strong>Extensões acima de 5 m, tetos comerciais ou cargas acima de 100W &rarr; 24V.</strong></p>
 
-<p>Toda fonte CHUGAO é certificada CE e RoHS, passa por um burn-in de 48 horas em carga total e é enviada com garantia de 3 anos. O pedido mínimo é de 50 un., e fabricamos versões 12V/24V/36V/48V conforme sua especificação em regime OEM/ODM.</p>
+<p>Toda fonte CHUGAO é certificada CE e RoHS, passa por um burn-in de 2 horas em carga total e é enviada com garantia de 3 anos. O pedido mínimo é de 50 un., e fabricamos versões 12V/24V/36V/48V conforme sua especificação em regime OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>Precisa da tensão certa para o comprimento do seu circuito?</h3>
@@ -181,16 +181,16 @@ BLOG_BODY['pt']['blog-7'] = """<main class="article">
 <a href="/#inquiry" class="btn">Obter uma recomendação de tensão</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED Adapters 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Indoor LED Drivers 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painel.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 Waterproof Drivers 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa de sal para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 Rainproof Drivers 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED Adapters 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Indoor LED Drivers 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painel.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 Waterproof Drivers 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa de sal para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 Rainproof Drivers 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">Tecnologia LED</span><span class="rel-title">Escolha a Fonte de Alimentação LED Certa em 3 Passos</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">IP67 vs IP65 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">Como Dimensionar uma Fonte de Alimentação LED: Potência, Margem e Corrente de Pico</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">Tecnologia LED</span><span class="rel-title">Escolha a Fonte de Alimentação LED Certa em 3 Passos</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">IP67 vs IP43 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">Como Dimensionar uma Fonte de Alimentação LED: Potência, Margem e Corrente de Pico</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">Artigo anterior</span><span class="pn-t">IP67 vs IP65 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">Próximo artigo</span><span class="pn-t">Como Dimensionar uma Fonte de Alimentação LED: Potência, Margem e Corrente de Pico</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">Artigo anterior</span><span class="pn-t">IP67 vs IP43 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">Próximo artigo</span><span class="pn-t">Como Dimensionar uma Fonte de Alimentação LED: Potência, Margem e Corrente de Pico</span></a></nav>
 </main>"""
 
 BLOG_BODY['pt']['blog-8'] = """<main class="article">
@@ -254,7 +254,7 @@ BLOG_BODY['pt']['blog-8'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Teto interno aberto</td><td style="padding:10px 14px;border:1px solid var(--b)">25-35&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">A margem padrão de 20% é suficiente</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Vão de teto selado</td><td style="padding:10px 14px;border:1px solid var(--b)">45-55&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Acrescente margem de 30-40%, ou leve a fonte para o ar livre</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Externo sob sol direto</td><td style="padding:10px 14px;border:1px solid var(--b)">50-65&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Proteja a unidade da sombra, ou suba um tamanho e use um modelo <a href="/products/ip67/">IP67</a> encapsulado</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">Dentro de uma caixa de sinalização selada</td><td style="padding:10px 14px;border:1px solid var(--b)">45-60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Ventile a caixa, ou use um invólucro <a href="/products/ip65/">IP65</a> ventilado</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Dentro de uma caixa de sinalização selada</td><td style="padding:10px 14px;border:1px solid var(--b)">45-60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Ventile a caixa, ou use um invólucro <a href="/products/ip43/">IP43</a> ventilado</td></tr>
 </tbody>
 </table>
 
@@ -282,12 +282,12 @@ BLOG_BODY['pt']['blog-8'] = """<main class="article">
 <a href="/#inquiry" class="btn">Obter uma verificação de dimensionamento</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED Adapters 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Indoor LED Drivers 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painel.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 Waterproof Drivers 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa de sal para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 Rainproof Drivers 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED Adapters 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Indoor LED Drivers 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painel.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 Waterproof Drivers 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa de sal para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 Rainproof Drivers 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">Tecnologia LED</span><span class="rel-title">Escolha a Fonte de Alimentação LED Certa em 3 Passos</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Guia do Comprador</span><span class="rel-title">12V vs 24V Fonte de Alimentação LED: Como Escolher</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">IP67 vs IP65 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Análise Técnica Profunda</span><span class="rel-title">Vida Útil da Fonte LED: MTBF, L70 e Quanto Realmente Dura</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">Tecnologia LED</span><span class="rel-title">Escolha a Fonte de Alimentação LED Certa em 3 Passos</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Guia do Comprador</span><span class="rel-title">12V vs 24V Fonte de Alimentação LED: Como Escolher</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia Técnico</span><span class="rel-title">IP67 vs IP43 Fonte de Alimentação LED: Qual Classificação Você Precisa?</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Análise Técnica Profunda</span><span class="rel-title">Vida Útil da Fonte LED: MTBF, L70 e Quanto Realmente Dura</span></a>
   </div>
 </section>
 
@@ -330,7 +330,7 @@ BLOG_BODY['pt']['blog-9'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Saída mantida</td><td style="padding:10px 14px;border:1px solid var(--b)">Tensão (12/24/36/48V)</td><td style="padding:10px 14px;border:1px solid var(--b)">Corrente (350-1500mA)</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">O que alimenta</td><td style="padding:10px 14px;border:1px solid var(--b)">Tiras, módulos, sinalização</td><td style="padding:10px 14px;border:1px solid var(--b)">LEDs de alta potência sem encapsulamento, downlights</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Regulação a bordo</td><td style="padding:10px 14px;border:1px solid var(--b)">No produto LED</td><td style="padding:10px 14px;border:1px solid var(--b)">Na fonte</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">Linha CHUGAO típica</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">Adaptadores 5-200W</a>, <a href="/products/indoor/">interior 50-400W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">Interior / IP67 sob encomenda</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Linha CHUGAO típica</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">Adaptadores 5-200W</a>, <a href="/products/indoor/">interior 6-1000W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">Interior / IP67 sob encomenda</td></tr>
 </tbody>
 </table>
 
@@ -357,7 +357,7 @@ BLOG_BODY['pt']['blog-9'] = """<main class="article">
 <a href="/#inquiry" class="btn">Confirmar CV ou CC</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -404,7 +404,7 @@ BLOG_BODY['pt']['blog-10'] = """<main class="article">
 
 <h2>PWM: o mais suave, melhor para sinalização</h2>
 
-<p>PWM dimme a saída DC em alta frequência. Como nunca muda o nível de corrente, não há desvio de temperatura de cor ao dimmer —importante para a <a href="/products/ip65/">sinalização</a> e qualquer ambiente de câmera ou transmissão onde o cintilar é inaceitável. O PWM fica no lado DC, por isso combina com um driver de tensão constante.</p>
+<p>PWM dimme a saída DC em alta frequência. Como nunca muda o nível de corrente, não há desvio de temperatura de cor ao dimmer —importante para a <a href="/products/ip43/">sinalização</a> e qualquer ambiente de câmera ou transmissão onde o cintilar é inaceitável. O PWM fica no lado DC, por isso combina com um driver de tensão constante.</p>
 
 <h2>DALI: controle endereçável do edifício</h2>
 
@@ -436,14 +436,14 @@ BLOG_BODY['pt']['blog-10'] = """<main class="article">
 <a href="/#inquiry" class="btn">Confirmar tipo de dimmer</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-11/"><span class="rel-cat">Guia do comprador</span><span class="rel-title">Correção de fator de potência e drivers LED sem cintilação</span></a>
   <a class="rel-card" href="/blog-9/"><span class="rel-cat">Guia técnico</span><span class="rel-title">Fonte LED de tensão constante vs corrente constante: qual você precisa?</span></a>
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia técnica</span><span class="rel-title">Fonte LED IP67 vs IP65: qual proteção você precisa?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia técnica</span><span class="rel-title">Fonte LED IP67 vs IP43: qual proteção você precisa?</span></a>
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">Tecnologia LED</span><span class="rel-title">Escolha a fonte LED certa em 3 passos</span></a>
   </div>
 </section>
@@ -455,67 +455,69 @@ BLOG_BODY['pt']['blog-10'] = """<main class="article">
 BLOG_BODY['pt']['blog-11'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; Voltar às notas de campo</a>
 
-<h1>Correção de fator de potência e drivers LED sem cintilação</h1>
-<div class="meta">Guia do comprador &middot; setembro de 2026 &middot; 7 min de leitura</div>
+<h1>Drivers LED sem PFC: onde se encaixam e o que verificar</h1>
+<div class="meta">Guia do comprador &middot; setembro de 2026 &middot; 6 min de leitura</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Especificação de fator de potência e driver LED sem cintilação" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Non-PFC LED driver specification" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>O «fator de potência» e a «cintilação» são as duas especificações que nunca aparecem na caixa de varejo, mas decidem se uma instalação passa na inspeção ou dá dores de cabeça às pessoas. Ambas se resolvem na etapa do driver, então aqui está o que um comprador deve realmente pedir.</p>
+<p>A maioria dos drivers LED da CHUGAO são projetos <strong>sem PFC</strong> — sem estágio ativo de correção do fator de potência. É uma escolha deliberada, não um recurso em falta, e serve para grande parte das instalações reais. Este guia explica onde os drivers sem PFC se encaixam, o que se cede e as verificações a fazer antes de especificá-los.</p>
 
-<h2>Fator de potência: por que a concessionária se importa</h2>
+<h2>O que sem PFC significa na prática</h2>
 
-<p>O fator de potência (PF) é a razão entre a potência real que você usa e a potência total puxada da rede. Um driver barato com PF 0,5 puxa o dobro da corrente que precisa, sobrecarregando a fiação e disparando os limites em prédios comerciais. Muitas regiões já exigem PF 0,9 ou melhor acima de 5W, e a norma EN 61000-3-2 fixa limites harmônicos exatamente por isso.</p>
+<p>O fator de potência (PF) é a relação entre a potência real que uma carga usa e a potência total que ela retira da rede. Um driver com PFC ativo adiciona um estágio de correção que mantém o PF alto em toda a faixa de carga. Um driver sem PFC dispensa esse estágio: menos componentes, caixa menor, custo menor — e um fator de potência mais baixo, consumindo mais corrente para entregar os mesmos watts aos LEDs.</p>
 
 <div class="highlight">
-<strong>PFC ativo versus passivo:</strong> nossos <a href="/products/indoor/">drivers de interior</a> usam <strong>PFC ativo</strong> e atingem PF 0,95+ em toda a faixa de carga — não o adesivo passivo de «correção de fator de potência» que só ajuda em carga total. Para um teto de 200 unidades, essa é a diferença entre um quadro limpo e um disjuntor disparado.
+<strong>Em resumo, com honestidade:</strong> as nossas linhas de <a href="/products/indoor/">drivers de interior</a>, <a href="/products/ip67/">impermeáveis IP67</a> e <a href="/products/ip43/">anti-chuva IP43</a> são na maioria projetos sem PFC. Confirme a especificação exata do modelo de que precisa com a equipe de vendas antes de encomendar, sobretudo se o seu mercado define um limite de PF ou de harmônicos.
 </div>
 
-<h2>Cintilação: por que as pessoas se importam</h2>
+<h2>Onde os drivers sem PFC se encaixam</h2>
 
-<p>A cintilação LED vem da ondulação na saída DC do driver. Drivers baratos deixam a ondulação chegar a 20-30%%, o que o olho pode não notar, mas câmeras, sensores e algumas pessoas percebem — aparece como bandas em vídeo, cintilação em CCTV e fadiga visual em escritórios. Drivers de qualidade mantêm a ondulação abaixo de 5-8%% e são rotulados como «sem cintilação».</p>
+<ul>
+<li><strong>Sinalização e iluminação com fitas</strong> — letras caixa, caixas de luz e fitas LED onde as cargas são modestas e o custo por ponto importa.</li>
+<li><strong>Luminárias residenciais e comerciais pequenas</strong> — plafons, painéis e downlights em circuitos com margem de sobra.</li>
+<li><strong>Instalações exteriores e semiexteriores</strong> — letreiros, fachadas e iluminação paisagística alimentados por circuitos dedicados.</li>
+<li><strong>Projetos de volume sensíveis ao preço</strong> — onde o driver é uma parte pequena de uma lista de materiais grande e cada centavo conta.</li>
+</ul>
+
+<h2>Compromissos a planejar</h2>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
-<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Sintoma</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Causa</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Solução</th></tr></thead>
+<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Fator</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Driver sem PFC</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">O que fazer</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Bandas na câmera / CCTV</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Alta ondulação de saída</td><td style="padding:10px 14px;border:1px solid var(--b)">Driver sem cintilação, ondulação <8%%</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Disjuntor dispara sob carga</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Baixo fator de potência</td><td style="padding:10px 14px;border:1px solid var(--b)">Driver com PFC ativo, PF 0,95+</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Zumbido ao dimerizar</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Dimerização incompatível</td><td style="padding:10px 14px;border:1px solid var(--b)">Padrão de dimerização compatível (ver guia de dimerização)</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Custo</td><td style="padding:10px 14px;border:1px solid var(--b)">Menor — sem estágio de correção</td><td style="padding:10px 14px;border:1px solid var(--b)">Use a economia onde o PF não é regulamentado</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Tamanho</td><td style="padding:10px 14px;border:1px solid var(--b)">Caixa menor, mais fácil de montar em luminárias</td><td style="padding:10px 14px;border:1px solid var(--b)">Verifique as dimensões em relação à sua caixa</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Corrente</td><td style="padding:10px 14px;border:1px solid var(--b)">Maior corrente para os mesmos watts</td><td style="padding:10px 14px;border:1px solid var(--b)">Dimensione disjuntores e fiação com margem; não leve um circuito ao limite</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Harmônicos</td><td style="padding:10px 14px;border:1px solid var(--b)">Maior conteúdo harmônico na alimentação</td><td style="padding:10px 14px;border:1px solid var(--b)">Verifique os limites locais (por exemplo EN 61000-3-2) antes de especificar</td></tr>
 </tbody>
 </table>
 
-<h2>Onde «sem cintilação» é inegociável</h2>
+<h2>Quando especificar outra coisa</h2>
 
-<ul>
-<li><strong>Escritórios e escolas</strong> — exposição o dia todo; drivers ruins causam reclamações de fadiga.</li>
-<li><strong>Varejo e museus</strong> — a cintilação arruína a cor do produto e a fotografia.</li>
-<li><strong>CCTV e terminais de transporte</strong> — as bandas tornam placas e rostos ilegíveis.</li>
-<li><strong>Qualquer local coberto por câmeras</strong> — se um telefone grava, especifique «sem cintilação».</li>
-</ul>
+<p>Se o seu projeto é um grande teto comercial em circuitos compartilhados, um local com penalidade da concessionária por PF, ou um mercado que exige PF mínimo ou classe de harmônicos, diga-nos antes de encomendar. Confirmaremos a especificação exata do modelo de que precisa e forneceremos o relatório de ensaio com o lote, para que o que você aprova seja o que é enviado.</p>
 
-<h2>Como ler uma folha de dados</h2>
+<h2>Verificações antes de encomendar</h2>
 
 <ol>
-<li><strong>PF</strong> — peça o valor em toda a faixa de carga, não apenas a 100%. O PFC ativo o mantém alto; o passivo não.</li>
-<li><strong>Ondulação / porcentagem de cintilação</strong> — abaixo de 8% é «sem cintilação» pela métrica SVM que a maioria dos especificadores usa hoje.</li>
-<li><strong>THD</strong> —  (distorção harmônica total): quanto menor, mais limpa é a alimentação. Drivers com PFC ativo ficam bem abaixo do limite EN 61000-3-2.</li>
+<li><strong>Requisito de PF</strong>: o seu mercado ou a especificação do cliente define um fator de potência mínimo ou limite de harmônicos?</li>
+<li><strong>Margem do circuito</strong>: some a carga conectada considerando a maior corrente, não apenas os watts LED.</li>
+<li><strong>Ripple e cintilação</strong>: para escritórios, varejo e locais com câmeras, pergunte sobre o ripple de saída do modelo escolhido.</li>
+<li><strong>Especificação exata do modelo</strong>: confirme PF, faixa de entrada e proteções na ficha do modelo concreto, não no título da série.</li>
 </ol>
-
-<p>Cada driver CHUGAO de interior e IP67 é construído para PF 0,95+ e saída sem cintilação de série, não como opção paga. Se seu mercado tem um limite harmônico específico, diga-nos e entregamos o laudo de ensaio com o lote.</p>
 
 <h2>O que precisamos de você</h2>
 
-<p>Envie o tipo de local (escritório, varejo, coberto por CCTV), a carga em watts e a tensão, e qualquer limite local de PF/harmônicos. Confirmaremos um driver que passa — e enviaremos o laudo antes de pedir.</p>
+<p>Envie o tipo de local, a potência e a tensão, e qualquer limite local de PF ou harmônicos. Confirmaremos se um modelo sem PFC se encaixa ou se precisa de outra especificação — antes de encomendar, não depois da inspeção.</p>
 
 <div class="cta-box">
-<h3>Especificando para um escritório ou local com câmeras?</h3>
-<p>Envie o tipo de local, a carga em watts e qualquer limite local de PF/harmônicos. Confirmaremos um driver sem cintilação e de alto PF, e entregaremos o laudo de ensaio.</p>
-<a href="/#inquiry" class="btn">Obter especificação de driver limpo</a>
+<h3>Não sabe se sem PFC serve para o seu projeto?</h3>
+<p>Envie o tipo de local, a potência e qualquer limite local de PF/harmônicos. Confirmaremos a especificação correta do driver e forneceremos o relatório de ensaio.</p>
+<a href="/#inquiry" class="btn">Pedir a especificação exata</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -585,7 +587,7 @@ BLOG_BODY['pt']['blog-12'] = """<main class="article">
 <li><strong>"Interior é seguro."</strong> Drivers de interior num alimentador compartilhado com elevadores ou compressores também veem picos de comutação — pergunte pela classificação de clamp interno.</li>
 </ul>
 
-<p>Nossos <a href="/products/ip67/">drivers impermeáveis IP67</a> e <a href="/products/ip65/">drivers resistentes à chuva IP65</a> trazem clamps de surto internos de série; para locais expostos recomendamos um SPD externo na alimentação e o dimensionamos com você.</p>
+<p>Nossos <a href="/products/ip67/">drivers impermeáveis IP67</a> e <a href="/products/ip43/">drivers resistentes à chuva IP43</a> trazem clamps de surto internos de série; para locais expostos recomendamos um SPD externo na alimentação e o dimensionamos com você.</p>
 
 <h2>O que precisamos de você</h2>
 
@@ -597,12 +599,12 @@ BLOG_BODY['pt']['blog-12'] = """<main class="article">
 <a href="/#inquiry" class="btn">Obter um plano de surtos</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia técnico</span><span class="rel-title">Driver LED IP67 vs IP65: qual proteção você precisa?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia técnico</span><span class="rel-title">Driver LED IP67 vs IP43: qual proteção você precisa?</span></a>
   <a class="rel-card" href="/blog-13/"><span class="rel-cat">Guia do comprador</span><span class="rel-title">Escolhendo uma fonte LED para exteriores e locais extremos</span></a>
   <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guia técnico</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
   <a class="rel-card" href="/blog-11/"><span class="rel-cat">Guia do comprador</span><span class="rel-title">Correção de fator de potência e drivers LED sem cintilação</span></a>
@@ -631,15 +633,15 @@ BLOG_BODY['pt']['blog-13'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Ambiente</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Proteção</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Linha CHUGAO</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Interno seco</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">Interior 50-400W</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Semiexterno, chuva + poeira</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP65</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip65/">IP65 100-600W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Interno seco</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">Interior 6-1000W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Semiexterno, chuva + poeira</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP43</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip43/">IP43 100-600W</a></td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Úmido, alagável, costeiro</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 / IP68</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip67/">IP67 10-400W</a></td></tr>
 </tbody>
 </table>
 
 <h2>Passo 1: a água pode chegar ao driver?</h2>
 
-<p>Se o driver fica dentro de uma caixa de letreiro ou marquise selada, a chuva escorre e nada se acumula — <a href="/products/ip65/">IP65</a> basta e roda mais frio. Se a água puder se acumular ao redor da caixa, suba para uma unidade <a href="/products/ip67/">IP67</a> totalmente encapsulada.</p>
+<p>Se o driver fica dentro de uma caixa de letreiro ou marquise selada, a chuva escorre e nada se acumula — <a href="/products/ip43/">IP43</a> basta e roda mais frio. Se a água puder se acumular ao redor da caixa, suba para uma unidade <a href="/products/ip67/">IP67</a> totalmente encapsulada.</p>
 
 <h2>Passo 2: é costeiro ou lavado sob pressão?</h2>
 
@@ -647,10 +649,10 @@ BLOG_BODY['pt']['blog-13'] = """<main class="article">
 
 <h2>Passo 3: quanto calor faz?</h2>
 
-<p>A vedação mantém a água fora, mas retém o calor. Uma unidade IP67 encapsulada dissipa só pela caixa, então dimensione-a a 70-80% da carga nominal num espaço quente e selado, monte-a em ar em movimento, e espere que a linha IP67 pare em 400W enquanto a IP65 ventilada chega a 600W. Isso é física, não um upsell.</p>
+<p>A vedação mantém a água fora, mas retém o calor. Uma unidade IP67 encapsulada dissipa só pela caixa, então dimensione-a a 70-80% da carga nominal num espaço quente e selado, monte-a em ar em movimento, e espere que a linha IP67 pare em 400W enquanto a IP43 ventilada chega a 600W. Isso é física, não um upsell.</p>
 
 <div class="highlight">
-<strong>O calor é o assassino silencioso:</strong> cada 10&deg;C acima da classe reduz pela metade a vida do capacitor. Um driver IP67 de 400W cozido numa vala selada falha antes que uma unidade IP65 ventilada e bem dimensionada na sombra. Iguale a classe ao ambiente, não só aos watts.
+<strong>O calor é o assassino silencioso:</strong> cada 10&deg;C acima da classe reduz pela metade a vida do capacitor. Um driver IP67 de 400W cozido numa vala selada falha antes que uma unidade IP43 ventilada e bem dimensionada na sombra. Iguale a classe ao ambiente, não só aos watts.
 </div>
 
 <h2>Passo 4: é dimerizado ou exposto a surtos?</h2>
@@ -659,9 +661,9 @@ BLOG_BODY['pt']['blog-13'] = """<main class="article">
 
 <h2>Decisão em uma linha</h2>
 
-<p><strong>Seco &rarr; interno. Chuva sem encharcamento &rarr; IP65. Água, costa ou lavado &rarr; IP67. Mais de 400W ao ar livre &rarr; IP65 ventilado sob cobertura.</strong></p>
+<p><strong>Seco &rarr; interno. Chuva sem encharcamento &rarr; IP43. Água, costa ou lavado &rarr; IP67. Mais de 400W ao ar livre &rarr; IP43 ventilado sob cobertura.</strong></p>
 
-<p>Envie uma foto do local de instalação junto com a carga em watts e o comprimento do tramo. Diremos honestamente qual linha comprar — inclusive quando a IP65 mais barata é a resposta certa.</p>
+<p>Envie uma foto do local de instalação junto com a carga em watts e o comprimento do tramo. Diremos honestamente qual linha comprar — inclusive quando a IP43 mais barata é a resposta certa.</p>
 
 <div class="cta-box">
 <h3>Não sabe que proteção seu local precisa?</h3>
@@ -669,12 +671,12 @@ BLOG_BODY['pt']['blog-13'] = """<main class="article">
 <a href="/#inquiry" class="btn">Obter recomendação de proteção</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia técnico</span><span class="rel-title">Driver LED IP67 vs IP65: qual proteção você precisa?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guia técnico</span><span class="rel-title">Driver LED IP67 vs IP43: qual proteção você precisa?</span></a>
   <a class="rel-card" href="/blog-12/"><span class="rel-cat">Guia técnico</span><span class="rel-title">Proteção contra surtos para drivers LED: raios e transitórios</span></a>
   <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guia técnico</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
   <a class="rel-card" href="/blog-8/"><span class="rel-cat">Guia técnico</span><span class="rel-title">Como dimensionar uma fonte LED: watts, margem e inrush</span></a>
@@ -746,7 +748,7 @@ BLOG_BODY['pt']['blog-14'] = """<main class="article">
 <a href="/#inquiry" class="btn">Conferir minha bitola de cabo</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Caixa de metal ventilada para sinalização e instalações semi-externas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -805,13 +807,13 @@ BLOG_BODY['pt']['blog-1'] = """<main class="article">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Grau IP</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Poeira</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Água</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Caso de uso</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP20</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Sem proteção</td><td style="padding:10px 14px;border:1px solid var(--b)">Sem proteção contra água</td><td style="padding:10px 14px;border:1px solid var(--b)">Apenas interiores secos</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">À prova de poeira</td><td style="padding:10px 14px;border:1px solid var(--b)">Jatos de água (qualquer direção)</td><td style="padding:10px 14px;border:1px solid var(--b)">Exterior exposto, áreas de lavagem</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">À prova de poeira</td><td style="padding:10px 14px;border:1px solid var(--b)">Jatos de água (qualquer direção)</td><td style="padding:10px 14px;border:1px solid var(--b)">Exterior exposto, áreas de lavagem</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">À prova de poeira</td><td style="padding:10px 14px;border:1px solid var(--b)">Imersão até 1 m</td><td style="padding:10px 14px;border:1px solid var(--b)">Imersão temporária, risco de inundação</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">À prova de poeira</td><td style="padding:10px 14px;border:1px solid var(--b)">Imersão contínua</td><td style="padding:10px 14px;border:1px solid var(--b)">Luminárias submersas, imersão profunda</td></tr>
 </tbody>
 </table>
 
-<p>Se não tem certeza, suba um grau acima do que acha que precisa. A diferença de custo entre IP20 e IP65 num driver de 100W é tipicamente inferior a 3 $ com preço de fábrica.</p>
+<p>Se não tem certeza, suba um grau acima do que acha que precisa. A diferença de custo entre IP20 e IP43 num driver de 100W é tipicamente inferior a 3 $ com preço de fábrica.</p>
 
 <h2>Passo 3: Verifique a compatibilidade de tensão de entrada</h2>
 
@@ -824,16 +826,16 @@ BLOG_BODY['pt']['blog-1'] = """<main class="article">
 <li><strong>Industrial / marítimo:</strong> frequentemente 277V, 380V ou 480V trifásico</li>
 </ul>
 
-<p>As gamas de entrada variam por linha. Os adaptadores cobrem 100&ndash;240V AC; os modelos de interior, IP65 e IP67 cobrem 190&ndash;264V (IP67 até 340V). Consulte a gama de entrada exata do seu modelo na nossa <a href="/#specs">tabela de especificações</a> e confirme que coincide com a tensão da rede de destino.</p>
+<p>As gamas de entrada variam por linha. Os adaptadores cobrem 100&ndash;240V AC; os modelos de interior, IP43 e IP67 cobrem 190&ndash;264V (IP67 até 340V). Consulte a gama de entrada exata do seu modelo na nossa <a href="/#specs">tabela de especificações</a> e confirme que coincide com a tensão da rede de destino.</p>
 
 <h2>Lista de verificação rápida</h2>
 
 <ol>
 <li>Some os watts totais de carga LED &rarr; multiplique por 1,25 &rarr; arredonde para o tamanho de driver padrão mais próximo.</li>
-<li>Verifique o ambiente de instalação &rarr; interior (IP20), exterior/anti-chuva (IP65) ou risco de imersão (IP67/IP68).</li>
+<li>Verifique o ambiente de instalação &rarr; interior (IP20), exterior/anti-chuva (IP43) ou risco de imersão (IP67/IP68).</li>
 <li>Confirme a tensão da rede do país de destino &rarr; região de 110V ou região de 220V.</li>
 <li>Opcional: Precisa de dimerização? (0-10V, PWM, DALI ou Triac — especifique ao encomendar)</li>
-<li>Opcional: Requer certificação UL? (acrescenta custo, 2&ndash;3 semanas de prazo por modelo)</li>
+<li>Opcional: Requer certificação UL? (acrescenta custo, 4&ndash;6 semanas de prazo por modelo)</li>
 </ol>
 
 <div class="cta-box">
@@ -842,7 +844,7 @@ BLOG_BODY['pt']['blog-1'] = """<main class="article">
 <a href="/#inquiry" class="btn">Pedir orçamento</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas de 12V/24V para tiras, módulos e sinalização.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Fontes LED de interior 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para luminárias de teto e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Totalmente encapsuladas, testadas contra névoa salina para locais úmidos e costeiros.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -953,7 +955,7 @@ BLOG_BODY['pt']['blog-2'] = """<main class="article">
 <ol>
 <li><strong>Montagem:</strong> Os drivers são encapsulados com resina PU dentro de uma caixa selada de alumínio ou plástico.</li>
 <li><strong>Teste IP:</strong> Cada lote é amostrado e testado segundo as normas IEC 60529 com equipamento calibrado de jato de água e câmara de poeira.</li>
-<li><strong>Teste de envelhecimento:</strong> As unidades são operadas em carga completa durante 48 horas a 40&deg;C de ambiente após o selamento IP para detetar defeitos latentes.</li>
+<li><strong>Teste de envelhecimento:</strong> As unidades são operadas em carga completa durante 2 horas a 40&deg;C de ambiente após o selamento IP para detetar defeitos latentes.</li>
 </ol>
 
 <h2>Qual deve encomendar?</h2>
@@ -976,7 +978,7 @@ BLOG_BODY['pt']['blog-2'] = """<main class="article">
 <a href="/#inquiry" class="btn">Obter recomendação</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Fontes estanques ao pó e resistentes a jatos para fachadas e sinalização.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Proteção contra imersão temporária para túneis, piscinas e áreas sujeitas a inundações.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Fontes estanques ao pó e resistentes a jatos para fachadas e sinalização.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Proteção contra imersão temporária para túneis, piscinas e áreas sujeitas a inundações.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -1018,12 +1020,12 @@ BLOG_BODY['pt']['blog-3'] = """<main class="article">
 
 <h2>Tendência 1: IP67 já é o pedido padrão</h2>
 
-<p>Há três anos, IP65 era a especificação exterior padrão. Em 2025, 62% das nossas encomendas de drivers exteriores especificaram IP67. O fosso de preço estreitou para 1&ndash;3 $ por unidade a 100W, e os clientes preferem a margem de imersão a lidar com uma reclamação de garantia.</p>
+<p>Há três anos, IP43 era a especificação exterior padrão. Em 2025, 62% das nossas encomendas de drivers exteriores especificaram IP67. O fosso de preço estreitou para 1&ndash;3 $ por unidade a 100W, e os clientes preferem a margem de imersão a lidar com uma reclamação de garantia.</p>
 
 <p>Isto é especialmente verdade para:</p>
 <ul>
 <li><strong>Empreiteiros de iluminação de paisagens</strong> — um mau evento de chuva e perdem um fim de semana a substituir drivers</li>
-<li><strong>Fabricantes de sinalização</strong> — os pontos de montagem muitas vezes acumulam condensação que IP65 não resolve totalmente</li>
+<li><strong>Fabricantes de sinalização</strong> — os pontos de montagem muitas vezes acumulam condensação que IP43 não resolve totalmente</li>
 <li><strong>Projetos de infraestrutura</strong> (parques, túneis, transporte) — os redatores de especificações já usam IP67 por padrão</li>
 </ul>
 
@@ -1093,7 +1095,7 @@ BLOG_BODY['pt']['blog-3'] = """<main class="article">
 <a href="/#inquiry" class="btn">Iniciar consulta</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Nossa linha de exportação de crescimento mais rápido para iluminação exterior e de paisagens.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Cavalo de batalha de grande volume para armários de sinalização e iluminação de fachadas.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Adaptadores compactos para projetos comerciais e residenciais em todo o mundo.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Nossa linha de exportação de crescimento mais rápido para iluminação exterior e de paisagens.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Cavalo de batalha de grande volume para armários de sinalização e iluminação de fachadas.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Adaptadores compactos para projetos comerciais e residenciais em todo o mundo.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -1190,7 +1192,7 @@ BLOG_BODY['pt']['blog-4'] = """<main class="article">
 <a href="/#inquiry" class="btn">Pedir cotação pronta para a Índia</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Proteção contra imersão temporária para túneis, piscinas e áreas sujeitas a inundações.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Fontes resistentes à chuva IP65 100-600W</span><span class="pc-desc">Fontes estanques ao pó e resistentes a jatos para fachadas e sinalização.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Fontes impermeáveis IP67 10-400W</span><span class="pc-desc">Proteção contra imersão temporária para túneis, piscinas e áreas sujeitas a inundações.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Fontes resistentes à chuva IP43 100-600W</span><span class="pc-desc">Fontes estanques ao pó e resistentes a jatos para fachadas e sinalização.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -1264,14 +1266,14 @@ BLOG_BODY['pt']['blog-5'] = """<main class="article">
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Sinalização comercial (8-12 h/dia)</td><td style="padding:10px 14px;border:1px solid var(--b)">Adaptador / Interior IP20</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 anos</td><td style="padding:10px 14px;border:1px solid var(--b)">As poucas horas diárias compensam a menor vida por unidade</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Iluminação de fachada exterior (12+ h/dia)</td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 impermeável</td><td style="padding:10px 14px;border:1px solid var(--b)">10-14 anos</td><td style="padding:10px 14px;border:1px solid var(--b)">O potting selado suporta humidade e variações de temperatura</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">Industrial 24/7 (armazém)</td><td style="padding:10px 14px;border:1px solid var(--b)">IP65 resistente à chuva ou Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 anos</td><td style="padding:10px 14px;border:1px solid var(--b)">A operação contínua a alta temperatura acelera o desgaste</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Industrial 24/7 (armazém)</td><td style="padding:10px 14px;border:1px solid var(--b)">IP43 resistente à chuva ou Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 anos</td><td style="padding:10px 14px;border:1px solid var(--b)">A operação contínua a alta temperatura acelera o desgaste</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Marinho / fonte</td><td style="padding:10px 14px;border:1px solid var(--b)">Unidade com classificação IP68</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 anos</td><td style="padding:10px 14px;border:1px solid var(--b)">Classificação de imersão total, testada contra salitre</td></tr>
 </tbody>
 </table>
 
 <h2>Como testamos na CHUGAO</h2>
 
-<p>Cada driver CHUGAO passa por um <strong>teste de envelhecimento de 48 horas</strong> antes do envio. As unidades defeituosas são descartadas — não saem do chão de fábrica. Este rastreio pré-envio deteta falhas de mortalidade infantil (a porção de falha precoce da curva da banheira).</p>
+<p>Cada driver CHUGAO passa por um <strong>teste de envelhecimento de 2 horas</strong> antes do envio. As unidades defeituosas são descartadas — não saem do chão de fábrica. Este rastreio pré-envio deteta falhas de mortalidade infantil (a porção de falha precoce da curva da banheira).</p>
 
 <p>Para encomendas OEM acima de 500 uds, oferecemos opções de envelhecimento prolongado (72-168 horas) sem custo extra se especificado na sua PO.</p>
 
@@ -1290,7 +1292,7 @@ BLOG_BODY['pt']['blog-5'] = """<main class="article">
 <a href="/#inquiry" class="btn">Pedir recomendação por vida útil</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Adaptadores de longa vida com dados MTBF para cada classe.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Drivers LED internos 50-400W</span><span class="pc-desc">Drivers com classificação L70 para luminárias comerciais e arquiteturais.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Drivers impermeáveis IP67 10-400W</span><span class="pc-desc">Com potting e selagem para maior vida no exterior.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Drivers resistentes à chuva IP65 100-600W</span><span class="pc-desc">Drivers robustos concebidos para operação exterior de 50.000+ horas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Explorar produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Adaptadores de longa vida com dados MTBF para cada classe.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Drivers LED internos 6-1000W</span><span class="pc-desc">Drivers com classificação L70 para luminárias comerciais e arquiteturais.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Drivers impermeáveis IP67 10-400W</span><span class="pc-desc">Com potting e selagem para maior vida no exterior.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Drivers resistentes à chuva IP43 100-600W</span><span class="pc-desc">Drivers robustos concebidos para operação exterior de 50.000+ horas.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mais do campo</h2>
@@ -1302,7 +1304,7 @@ BLOG_BODY['pt']['blog-5'] = """<main class="article">
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">Artigo anterior</span><span class="pn-t">Certificação BIS para drivers LED: guia de importação à Índia</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">Próximo artigo</span><span class="pn-t">IP67 vs IP65: que classificação precisa?</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">Artigo anterior</span><span class="pn-t">Certificação BIS para drivers LED: guia de importação à Índia</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">Próximo artigo</span><span class="pn-t">IP67 vs IP43: que classificação precisa?</span></a></nav>
 </main>"""
 
 
@@ -1362,7 +1364,7 @@ BLOG_BODY['pt']['blog-15'] = """<main class="article">
 
 <h2>Driver à prova d’água não é imune ao calor</h2>
 
-<p>Uma unidade IP67 é totalmente pottada, o que sela a água — mas o pott também prende o calor. Por isso os <a href="/products/ip67/">drivers à prova d’água</a> costumam ter derating a um ambiente menor (ou desde uma base menor) do que um <a href="/products/indoor/">driver indoor</a> aberto de mesma potência. Instalações externas em climas quentes e ensolarados precisam de mais folga, não menos. A mesma lógica vale para a <a href="/products/ip65/">linha à prova de chuva IP65</a>: ela respira, então fica mais fria, mas não serve para imersão total.</p>
+<p>Uma unidade IP67 é totalmente pottada, o que sela a água — mas o pott também prende o calor. Por isso os <a href="/products/ip67/">drivers à prova d’água</a> costumam ter derating a um ambiente menor (ou desde uma base menor) do que um <a href="/products/indoor/">driver indoor</a> aberto de mesma potência. Instalações externas em climas quentes e ensolarados precisam de mais folga, não menos. A mesma lógica vale para a <a href="/products/ip43/">linha à prova de chuva IP43</a>: ela respira, então fica mais fria, mas não serve para imersão total.</p>
 
 <h2>Especificar para um local quente ou fechado</h2>
 
@@ -1376,7 +1378,7 @@ BLOG_BODY['pt']['blog-15'] = """<main class="article">
 <a href="/#inquiry" class="btn">Pedir recomendação com derating</a>
 </div>
 
-<section class="product-crosslink" aria-label="Produtos relacionados"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para fitas, módulos e letreiros.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Drivers LED indoor 50-400W</span><span class="pc-desc">Tensão constante com PFC ativo para plafons e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Drivers à prova d’água IP67 10-400W</span><span class="pc-desc">Totalmente pottados, testados à névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Drivers à prova de chuva IP65 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para letreiros e instalações semiexternas.</span></a></div></section>
+<section class="product-crosslink" aria-label="Produtos relacionados"><h2 class="related-h">Conheça os produtos CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Adaptadores LED 5-200W</span><span class="pc-desc">Unidades compactas 12V/24V para fitas, módulos e letreiros.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Drivers LED indoor 6-1000W</span><span class="pc-desc">Tensão constante sem PFC para plafons e painéis.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Drivers à prova d’água IP67 10-400W</span><span class="pc-desc">Totalmente pottados, testados à névoa salina para locais úmidos e costeiros.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Drivers à prova de chuva IP43 100-600W</span><span class="pc-desc">Carcaça metálica ventilada para letreiros e instalações semiexternas.</span></a></div></section>
 
 <section class="related" aria-label="Artigos relacionados">
   <h2 class="related-h">Mais do campo</h2>

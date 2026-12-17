@@ -2,15 +2,15 @@ BLOG_BODY['ru'] = {}
 BLOG_BODY['ru']['blog-6'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; Назад к полевым заметкам</a>
 
-<h1>IP67 против IP65 LED-драйвер: какой класс защиты вам нужен?</h1>
+<h1>IP67 против IP43 LED-драйвер: какой класс защиты вам нужен?</h1>
 <div class="meta">Техническое руководство &middot; Июнь 2026 &middot; 9 мин чтения</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="Водонепроницаемый LED-драйвер IP67 рядом с брызгозащищённым драйвером IP65" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="Водонепроницаемый LED-драйвер IP67 рядом с брызгозащищённым драйвером IP43" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>«Водонепроницаемый» — это не одна характеристика, а результат испытаний. Драйверы IP65 и IP67 выглядят почти одинаково в техническом паспорте, но выдерживают совершенно разные условия, и выбор неподходящего варианта — самая частая причина ранних отказов на улице, которую мы видим на практике.</p>
+<p>«Водонепроницаемый» — это не одна характеристика, а результат испытаний. Драйверы IP43 и IP67 выглядят почти одинаково в техническом паспорте, но выдерживают совершенно разные условия, и выбор неподходящего варианта — самая частая причина ранних отказов на улице, которую мы видим на практике.</p>
 
 <p>В этом руководстве разбирается, от чего на самом деле защищает каждый класс, где работа каждого из них прекращается и как принять решение — не переплачивая за защиту, которая вам не нужна.</p>
 
@@ -21,19 +21,19 @@ BLOG_BODY['ru']['blog-6'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Код</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Испытание, которое нужно пройти</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Что выдерживает</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Струя воды 6,3 мм с любого направления, 3 минуты</td><td style="padding:10px 14px;border:1px solid var(--b)">Дождь, брызги, мойка с расстояния, пыль</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Струя воды 6,3 мм с любого направления, 3 минуты</td><td style="padding:10px 14px;border:1px solid var(--b)">Дождь, брызги, мойка с расстояния, пыль</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Погружение в воду на глубину 1 м на 30 минут</td><td style="padding:10px 14px;border:1px solid var(--b)">Временное затопление, стоячая вода, мойка, соляной туман</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Постоянное погружение, глубина согласуется с производителем</td><td style="padding:10px 14px;border:1px solid var(--b)">Фонтаны, бассейны, подземные колодцы</td></tr>
 </tbody>
 </table>
 
 <div class="highlight">
-<strong>Важно:</strong> IP67 не заменяет IP65. Драйвер может пройти испытание на погружение (IP67) и при этом иметь только класс «5» против струй, если производитель тестировал его именно так. Поэтому водонепроницаемая линейка CHUGAO маркирована <strong>IP67 / IP68</strong> и дополнительно проходит испытание струёй — спросите у поставщика, какие тесты были реально проведены, а не только какое число напечатано.
+<strong>Важно:</strong> IP67 не заменяет IP43. Драйвер может пройти испытание на погружение (IP67) и при этом иметь только класс «5» против струй, если производитель тестировал его именно так. Поэтому водонепроницаемая линейка CHUGAO маркирована <strong>IP67 / IP68</strong> и дополнительно проходит испытание струёй — спросите у поставщика, какие тесты были реально проведены, а не только какое число напечатано.
 </div>
 
-<h2>Где IP65 — правильный выбор</h2>
+<h2>Где IP43 — правильный выбор</h2>
 
-<p>IP65 — это оптимальный по цене вариант, когда драйвер подвергается воздействию погоды, но никогда не оказывается в воде:</p>
+<p>IP43 — это оптимальный по цене вариант, когда драйвер подвергается воздействию погоды, но никогда не оказывается в воде:</p>
 
 <ul>
 <li><strong>Вывески и объёмные буквы</strong> — драйвер находится внутри герметичного короба вывески.</li>
@@ -42,7 +42,7 @@ BLOG_BODY['ru']['blog-6'] = """<main class="article">
 <li><strong>Высокая мощность, 100-600 Вт</strong> — вентилируемый металлический корпус отводит тепло гораздо эффективнее герметичного залитого блока, и именно поэтому эта линейка достигает 600 Вт.</li>
 </ul>
 
-<p>Если ваша установка относится к любому из перечисленного, наши <a href="/products/ip65/">брызгозащищённые драйверы IP65</a> стоят дешевле и работают холоднее, чем залитый аналог. Переплата за IP67 здесь не даёт ничего, кроме более горячего драйвера.</p>
+<p>Если ваша установка относится к любому из перечисленного, наши <a href="/products/ip43/">брызгозащищённые драйверы IP43</a> стоят дешевле и работают холоднее, чем залитый аналог. Переплата за IP67 здесь не даёт ничего, кроме более горячего драйвера.</p>
 
 <h2>Где нужно перейти на IP67</h2>
 
@@ -58,12 +58,12 @@ BLOG_BODY['ru']['blog-6'] = """<main class="article">
 
 <h2>Компромисс, которого нет в техпаспорте</h2>
 
-<p>Герметизация не пропускает воду, но удерживает и тепло. Полностью залитый блок IP67 рассеивает тепло только через корпус, поэтому он греется сильнее, чем вентилируемый корпус IP65 при той же нагрузке. Практические последствия:</p>
+<p>Герметизация не пропускает воду, но удерживает и тепло. Полностью залитый блок IP67 рассеивает тепло только через корпус, поэтому он греется сильнее, чем вентилируемый корпус IP43 при той же нагрузке. Практические последствия:</p>
 
 <ol>
 <li><strong>Оставьте больше запаса.</strong> Подбирайте драйвер IP67 на 70-80% от номинальной нагрузки, а не 80-90%, когда блок находится в горячем герметичном пространстве.</li>
 <li><strong>Устанавливайте на открытом воздухе, а не закапывайте.</strong> Залитый драйвер, брошенный в герметичный колодец без воздухообмена, перегреется независимо от класса IP.</li>
-<li><strong>Рассчитывайте на меньший верхний предел.</strong> Именно поэтому линейка IP67 от CHUGAO ограничена 400 Вт, а вентилируемая линейка IP65 достигает 600 Вт — это физика, а не маркетинг.</li>
+<li><strong>Рассчитывайте на меньший верхний предел.</strong> Именно поэтому линейка IP67 от CHUGAO ограничена 400 Вт, а вентилируемая линейка IP43 достигает 600 Вт — это физика, а не маркетинг.</li>
 </ol>
 
 <h2>За что вы на самом деле платите</h2>
@@ -73,26 +73,26 @@ BLOG_BODY['ru']['blog-6'] = """<main class="article">
 <h2>Четыре вопроса, которые решают всё</h2>
 
 <ol>
-<li><strong>Может ли вода скапливаться там, где стоит драйвер?</strong> Да &rarr; IP67. Нет &rarr; подойдёт IP65.</li>
+<li><strong>Может ли вода скапливаться там, где стоит драйвер?</strong> Да &rarr; IP67. Нет &rarr; подойдёт IP43.</li>
 <li><strong>Это прибрежный объект или его будут регулярно мыть?</strong> Да &rarr; IP67 с испытанием соляным туманом.</li>
-<li><strong>Нужно больше 400 Вт?</strong> Да &rarr; вентилируемая линейка IP65 под навесом.</li>
-<li><strong>Драйвер находится внутри герметичного светильника или короба вывески?</strong> Да &rarr; IP65 достаточно, и он будет работать холоднее.</li>
+<li><strong>Нужно больше 400 Вт?</strong> Да &rarr; вентилируемая линейка IP43 под навесом.</li>
+<li><strong>Драйвер находится внутри герметичного светильника или короба вывески?</strong> Да &rarr; IP43 достаточно, и он будет работать холоднее.</li>
 </ol>
 
-<p>Всё ещё сомневаетесь? Пришлите нам фото места установки и нагрузку. Мы честно скажем, какую линейку купить, — в том числе когда более дешёвый IP65 — правильный ответ. Каждый отгружаемый нами блок, в любой линейке, сертифицирован по CE и RoHS, проходит 48-часовой прогон под полной нагрузкой перед упаковкой и имеет гарантию 3 года, минимальный заказ 50 шт., доступны опции OEM/ODM.</p>
+<p>Всё ещё сомневаетесь? Пришлите нам фото места установки и нагрузку. Мы честно скажем, какую линейку купить, — в том числе когда более дешёвый IP43 — правильный ответ. Каждый отгружаемый нами блок, в любой линейке, сертифицирован по CE и RoHS, проходит 48-часовой прогон под полной нагрузкой перед упаковкой и имеет гарантию 3 года, минимальный заказ 50 шт., доступны опции OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>Всё ещё не уверены, какой класс защиты нужен вашему объекту?</h3>
-<p>Пришлите фото места установки и нагрузку в ваттах. Мы скажем, какую линейку купить, — в том числе когда более дешёвый IP65 — правильный ответ.</p>
+<p>Пришлите фото места установки и нагрузку в ваттах. Мы скажем, какую линейку купить, — в том числе когда более дешёвый IP43 — правильный ответ.</p>
 <a href="/#inquiry" class="btn">Получить рекомендацию по классу защиты</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200 Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400 Вт</span><span class="pc-desc">Постоянное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400 Вт</span><span class="pc-desc">Полностью залиты, испытаны соляным туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Брызгозащищённые драйверы IP65 100-600 Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200 Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400 Вт</span><span class="pc-desc">Постоянное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400 Вт</span><span class="pc-desc">Полностью залиты, испытаны соляным туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Брызгозащищённые драйверы IP43 100-600 Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из полевых заметок</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP65 против IP67 против IP68</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-технологии</span><span class="rel-title">Выберите правильный блок питания LED за 3 шага</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Технический разбор</span><span class="rel-title">Срок службы LED-драйвера: MTBF, L70 и как долго они на самом деле работают</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Руководство покупателя</span><span class="rel-title">Блок питания LED 12В или 24В: как выбрать</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP43 против IP67 против IP68</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-технологии</span><span class="rel-title">Выберите правильный блок питания LED за 3 шага</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Технический разбор</span><span class="rel-title">Срок службы LED-драйвера: MTBF, L70 и как долго они на самом деле работают</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Руководство покупателя</span><span class="rel-title">Блок питания LED 12В или 24В: как выбрать</span></a>
   </div>
 </section>
 
@@ -180,16 +180,16 @@ BLOG_BODY['ru']['blog-7'] = """<main class="article">
 <a href="/#inquiry" class="btn">Получить рекомендацию по напряжению</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200 Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400 Вт</span><span class="pc-desc">Постоянное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400 Вт</span><span class="pc-desc">Полностью залиты, испытаны соляным туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Брызгозащищённые драйверы IP65 100-600 Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200 Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400 Вт</span><span class="pc-desc">Постоянное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400 Вт</span><span class="pc-desc">Полностью залиты, испытаны соляным туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Брызгозащищённые драйверы IP43 100-600 Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из полевых заметок</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-технологии</span><span class="rel-title">Выберите правильный блок питания LED за 3 шага</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP67 против IP65 LED-драйвер: какой класс защиты вам нужен?</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Как подобрать блок питания LED: мощность, запас и пусковой ток</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP65 против IP67 против IP68</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-технологии</span><span class="rel-title">Выберите правильный блок питания LED за 3 шага</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP67 против IP43 LED-драйвер: какой класс защиты вам нужен?</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Как подобрать блок питания LED: мощность, запас и пусковой ток</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP43 против IP67 против IP68</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">Предыдущая статья</span><span class="pn-t">IP67 против IP65 LED-драйвер: какой класс защиты вам нужен?</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">Следующая статья</span><span class="pn-t">Как подобрать блок питания LED: мощность, запас и пусковой ток</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">Предыдущая статья</span><span class="pn-t">IP67 против IP43 LED-драйвер: какой класс защиты вам нужен?</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">Следующая статья</span><span class="pn-t">Как подобрать блок питания LED: мощность, запас и пусковой ток</span></a></nav>
 </main>"""
 
 BLOG_BODY['ru']['blog-8'] = """<main class="article">
@@ -253,7 +253,7 @@ BLOG_BODY['ru']['blog-8'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Открытый внутренний потолок</td><td style="padding:10px 14px;border:1px solid var(--b)">25-35&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Стандартного 20% запаса достаточно</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Герметичное межпотолочное пространство</td><td style="padding:10px 14px;border:1px solid var(--b)">45-55&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Добавьте 30-40% запаса или вынесите драйвер на открытый воздух</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">На улице под прямыми лучами</td><td style="padding:10px 14px;border:1px solid var(--b)">50-65&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Затените блок или возьмите размер больше и используйте залитую модель <a href="/products/ip67/">IP67</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">Внутри герметичного короба вывески</td><td style="padding:10px 14px;border:1px solid var(--b)">45-60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Вентилируйте короб или используйте вентилируемый корпус <a href="/products/ip65/">IP65</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Внутри герметичного короба вывески</td><td style="padding:10px 14px;border:1px solid var(--b)">45-60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Вентилируйте короб или используйте вентилируемый корпус <a href="/products/ip43/">IP43</a></td></tr>
 </tbody>
 </table>
 
@@ -281,12 +281,12 @@ BLOG_BODY['ru']['blog-8'] = """<main class="article">
 <a href="/#inquiry" class="btn">Получить проверку подбора</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200 Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400 Вт</span><span class="pc-desc">Постоянное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400 Вт</span><span class="pc-desc">Полностью залиты, испытаны соляным туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Брызгозащищённые драйверы IP65 100-600 Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200 Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400 Вт</span><span class="pc-desc">Постоянное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400 Вт</span><span class="pc-desc">Полностью залиты, испытаны соляным туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Брызгозащищённые драйверы IP43 100-600 Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из полевых заметок</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-технологии</span><span class="rel-title">Выберите правильный блок питания LED за 3 шага</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Руководство покупателя</span><span class="rel-title">Блок питания LED 12В или 24В: как выбрать</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP67 против IP65 LED-драйвер: какой класс защиты вам нужен?</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Технический разбор</span><span class="rel-title">Срок службы LED-драйвера: MTBF, L70 и как долго они на самом деле работают</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-технологии</span><span class="rel-title">Выберите правильный блок питания LED за 3 шага</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Руководство покупателя</span><span class="rel-title">Блок питания LED 12В или 24В: как выбрать</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP67 против IP43 LED-драйвер: какой класс защиты вам нужен?</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Технический разбор</span><span class="rel-title">Срок службы LED-драйвера: MTBF, L70 и как долго они на самом деле работают</span></a>
   </div>
 </section>
 
@@ -356,7 +356,7 @@ BLOG_BODY['ru']['blog-9'] = """<main class="article">
 <a href="/#inquiry" class="btn">Подтвердить CV или CC</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -403,7 +403,7 @@ BLOG_BODY['ru']['blog-10'] = """<main class="article">
 
 <h2>PWM: самое плавное, лучше всего для вывесок</h2>
 
-<p>PWM затемняет DC-выход на высокой частоте. Поскольку уровень тока не меняется, при затемнении нет сдвига цветовой температуры — это важно для <a href="/products/ip65/">вывесок</a> и любой среды с камерами или трансляцией, где мерцание недопустимо. PWM работает по DC, поэтому сочетается с драйвером стабилизированного напряжения.</p>
+<p>PWM затемняет DC-выход на высокой частоте. Поскольку уровень тока не меняется, при затемнении нет сдвига цветовой температуры — это важно для <a href="/products/ip43/">вывесок</a> и любой среды с камерами или трансляцией, где мерцание недопустимо. PWM работает по DC, поэтому сочетается с драйвером стабилизированного напряжения.</p>
 
 <h2>DALI: адресуемое управление зданием</h2>
 
@@ -435,14 +435,14 @@ BLOG_BODY['ru']['blog-10'] = """<main class="article">
 <a href="/#inquiry" class="btn">Подтвердить тип затемнения</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-11/"><span class="rel-cat">Руководство покупателя</span><span class="rel-title">Коррекция коэффициента мощности и LED-драйверы без мерцания</span></a>
   <a class="rel-card" href="/blog-9/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Стабилизатор напряжения или тока для LED: что вам нужно?</span></a>
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Светодиодный драйвер IP67 против IP65: какой рейтинг нужен?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Светодиодный драйвер IP67 против IP43: какой рейтинг нужен?</span></a>
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-технологии</span><span class="rel-title">Выберите правильный LED-блок за 3 шага</span></a>
   </div>
 </section>
@@ -454,67 +454,69 @@ BLOG_BODY['ru']['blog-10'] = """<main class="article">
 BLOG_BODY['ru']['blog-11'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; Назад к полевым заметкам</a>
 
-<h1>Коррекция коэффициента мощности и LED-драйверы без мерцания</h1>
-<div class="meta">Руководство покупателя &middot; сентябрь 2026 &middot; 7 мин чтения</div>
+<h1>LED-драйверы без PFC: где они уместны и что проверить</h1>
+<div class="meta">Гид покупателя &middot; сентябрь 2026 &middot; 6 мин чтения</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Спецификация коэффициента мощности и LED-драйвера без мерцания" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Non-PFC LED driver specification" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>«Коэффициент мощности» и «мерцание» — две характеристики, которых никогда не увидишь на розничной коробке, но именно они решают, пройдёт ли установка проверку или доведёт людей до головной боли. Обе закладываются на этапе драйвера, поэтому вот что покупателю стоит на самом деле спрашивать.</p>
+<p>Большинство LED-драйверов CHUGAO — конструкции <strong>без PFC</strong>, без активного каскада коррекции коэффициента мощности. Это осознанный компромисс, а не недостающая функция, и он подходит для большой части реальных установок. В этом гиде — где драйверы без PFC уместны, чем приходится жертвовать и какие проверки провести перед выбором.</p>
 
-<h2>Коэффициент мощности: почему им важно энергокомпании</h2>
+<h2>Что значит «без PFC» на практике</h2>
 
-<p>Коэффициент мощности (PF) — это отношение реальной потребляемой мощности к полной мощности, взятой из сети. Дешёвый драйвер с PF 0,5 забирает вдвое больше тока, чем нужно, перегружая проводку и срабатывая ограничители в коммерческих зданиях. Во многих регионах уже требуют PF 0,9 и выше при мощности свыше 5Вт, а стандарт EN 61000-3-2 устанавливает пределы гармоник именно по этой причине.</p>
+<p>Коэффициент мощности (PF) — отношение реальной мощности, которую потребляет нагрузка, к полной мощности, забираемой из сети. Драйвер с активным PFC добавляет корректирующий каскад, который держит PF высоким во всём диапазоне нагрузки. Драйвер без PFC этот каскад пропускает: меньше компонентов, меньше корпус, ниже цена — и ниже коэффициент мощности, поэтому для тех же ватт на светодиодах он потребляет больший ток.</p>
 
 <div class="highlight">
-<strong>Активный против пассивного PFC:</strong> наши <a href="/products/indoor/">интерьерные драйверы</a> используют <strong>активный PFC</strong> и держат PF 0,95+ во всём диапазоне нагрузки — в отличие от пассивной наклейки «коррекция коэффициента мощности», которая помогает только при полной нагрузке. Для потолка из 200 светильников это разница между чистым щитом и выбитым автоматом.
+<strong>Честно и коротко:</strong> наши линейки <a href="/products/indoor/">драйверов для помещений</a>, <a href="/products/ip67/">водонепроницаемых IP67</a> и <a href="/products/ip43/">дождезащищённых IP43</a> в основном без PFC. Перед заказом уточните у отдела продаж точную спецификацию нужной модели, особенно если ваш рынок устанавливает предел PF или гармоник.
 </div>
 
-<h2>Мерцание: почему им важно людям</h2>
+<h2>Где драйверы без PFC уместны</h2>
 
-<p>Мерцание LED возникает из-за пульсации на DC-выходе драйвера. Дешёвые драйверы позволяют пульсации достигать 20-30%%, которую глаз может и не заметить, но камеры, датчики и некоторые люди — замечают: она проявляется как полосы на видео, стробоскоп на CCTV и утомление глаз в офисах. Качественные драйверы удерживают пульсацию ниже 5-8%% и маркируются как «без мерцания».</p>
+<ul>
+<li><strong>Вывески и ленточное освещение</strong> — объёмные буквы, световые короба и LED-ленты, где нагрузки невелики и важна цена за точку.</li>
+<li><strong>Жилые и небольшие коммерческие светильники</strong> — потолочные светильники, панели и даунлайты на линиях с запасом.</li>
+<li><strong>Наружные и полунаружные установки</strong> — вывески, фасады и ландшафтное освещение на выделенных линиях.</li>
+<li><strong>Ценочувствительные объёмные проекты</strong> — где драйвер — малая часть большой спецификации и важен каждый цент.</li>
+</ul>
+
+<h2>Компромиссы, которые нужно учесть</h2>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
-<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Симптом</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Причина</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Решение</th></tr></thead>
+<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Фактор</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Драйвер без PFC</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Что делать</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Полосы на камере / CCTV</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Высокая пульсация выхода</td><td style="padding:10px 14px;border:1px solid var(--b)">Драйвер без мерцания, пульсация <8%%</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Автомат срабатывает под нагрузкой</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Низкий коэффициент мощности</td><td style="padding:10px 14px;border:1px solid var(--b)">Драйвер с активным PFC, PF 0,95+</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Гул при диммировании</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Несовместимое диммирование</td><td style="padding:10px 14px;border:1px solid var(--b)">Совпадающий стандарт диммирования (см. гид по диммированию)</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Цена</td><td style="padding:10px 14px;border:1px solid var(--b)">Ниже — нет корректирующего каскада</td><td style="padding:10px 14px;border:1px solid var(--b)">Используйте экономию там, где PF не регулируется</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Размер</td><td style="padding:10px 14px;border:1px solid var(--b)">Корпус меньше, легче встраивается в светильники</td><td style="padding:10px 14px;border:1px solid var(--b)">Сверьте габариты с вашим корпусом</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Ток</td><td style="padding:10px 14px;border:1px solid var(--b)">Больший ток при тех же ваттах</td><td style="padding:10px 14px;border:1px solid var(--b)">Закладывайте запас по автоматам и проводке; не нагружайте линию до предела</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Гармоники</td><td style="padding:10px 14px;border:1px solid var(--b)">Выше содержание гармоник в сети</td><td style="padding:10px 14px;border:1px solid var(--b)">Перед выбором проверьте местные пределы (например EN 61000-3-2)</td></tr>
 </tbody>
 </table>
 
-<h2>Где «без мерцания» не обсуждается</h2>
+<h2>Когда нужна другая спецификация</h2>
 
-<ul>
-<li><strong>Офисы и школы</strong> — воздействие весь день; плохие драйверы вызывают жалобы на усталость.</li>
-<li><strong>Розница и музеи</strong> — мерцание портит цвет товара и фотографию.</li>
-<li><strong>CCTV и транспортные узлы</strong> — полосы делают номера и лица нечитаемыми.</li>
-<li><strong>Любой объект под камерами</strong> — если это снимает телефон, укажите «без мерцания».</li>
-</ul>
+<p>Если проект — большой коммерческий потолок на общих линиях, объект со штрафом энергокомпании за PF или рынок с обязательным минимумом PF или классом гармоник, скажите нам до заказа. Мы подтвердим точную спецификацию нужной модели и приложим протокол испытаний к партии — что вы одобрите, то и отгрузим.</p>
 
-<h2>Как читать паспорт (datasheet)</h2>
+<h2>Проверки перед заказом</h2>
 
 <ol>
-<li><strong>PF</strong> — спрашивайте значение во всём диапазоне нагрузки, а не только при 100%. Активный PFC держит его высоким; пассивный — нет.</li>
-<li><strong>Пульсация / процент мерцания</strong> — ниже 8% считается «без мерцания» по метрике SVM, которую сейчас использует большинство проектировщиков.</li>
-<li><strong>THD</strong> —  (полные гармонические искажения): чем ниже, тем чище питание. Драйверы с активным PFC уверенно ниже предела EN 61000-3-2.</li>
+<li><strong>Требование к PF</strong>: устанавливает ли ваш рынок или спецификация клиента минимум коэффициента мощности или предел гармоник?</li>
+<li><strong>Запас линии</strong>: считайте суммарную нагрузку с учётом большего тока, а не только ватт светодиодов.</li>
+<li><strong>Пульсации</strong>: для офисов, торговли и объектов с камерами уточните пульсации на выходе выбранной модели.</li>
+<li><strong>Точная спецификация модели</strong>: подтверждайте PF, диапазон входа и защиты по даташиту конкретной модели, а не по заголовку серии.</li>
 </ol>
-
-<p>Каждый интерьерный и IP67-драйвер CHUGAO строится на PF 0,95+ и выходе без мерцания в базе, а не как платная опция. Если на вашем рынке есть конкретный предел по гармоникам, скажите — и мы приложим протокол испытаний к партии.</p>
 
 <h2>Что нам нужно от вас</h2>
 
-<p>Пришлите тип объекта (офис, розница, под CCTV), мощность в ваттах и напряжение, а также любой местный предел по PF/гармоникам. Мы подтвердим подходящий драйвер — и пришлём протокол до заказа.</p>
+<p>Пришлите тип объекта, мощность и напряжение, а также местный предел PF или гармоник. Мы подтвердим, подходит ли модель без PFC или нужна другая спецификация, — до заказа, а не после приёмки.</p>
 
 <div class="cta-box">
-<h3>Проектируете для офиса или объекта с камерами?</h3>
-<p>Пришлите тип объекта, мощность и любой местный предел по PF/гармоникам. Мы подтвердим драйвер без мерцания и с высоким PF и приложим протокол испытаний.</p>
-<a href="/#inquiry" class="btn">Получить спецификацию чистого драйвера</a>
+<h3>Не уверены, подойдёт ли драйвер без PFC?</h3>
+<p>Пришлите тип объекта, мощность и местный предел PF/гармоник. Подтвердим правильную спецификацию драйвера и предоставим протокол испытаний.</p>
+<a href="/#inquiry" class="btn">Запросить точную спецификацию</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -522,7 +524,7 @@ BLOG_BODY['ru']['blog-11'] = """<main class="article">
   <a class="rel-card" href="/blog-10/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Диммирование LED-драйвера: 0-10В, PWM, DALI и TRIAC</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">Технический разбор</span><span class="rel-title">Срок службы LED-драйвера: MTBF, L70 и как долго они реально работают</span></a>
   <a class="rel-card" href="/blog-9/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Стабилизатор напряжения или тока для LED: что вам нужно?</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP65 против IP67 против IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP43 против IP67 против IP68</span></a>
   </div>
 </section>
 
@@ -584,7 +586,7 @@ BLOG_BODY['ru']['blog-12'] = """<main class="article">
 <li><strong>«В помещении безопасно».</strong> Интерьерные драйверы на общем фидере с лифтами или компрессорами тоже видят коммутационные всплески — спрашивайте встроенный рейтинг ограничителя.</li>
 </ul>
 
-<p>Наши <a href="/products/ip67/">водонепроницаемые драйверы IP67</a> и <a href="/products/ip65/">драйверы IP65</a> несут встроенные ограничители перенапряжения в базе; для открытых объектов мы рекомендуем внешний УЗИП на вводе и подберём его вместе с вами.</p>
+<p>Наши <a href="/products/ip67/">водонепроницаемые драйверы IP67</a> и <a href="/products/ip43/">драйверы IP43</a> несут встроенные ограничители перенапряжения в базе; для открытых объектов мы рекомендуем внешний УЗИП на вводе и подберём его вместе с вами.</p>
 
 <h2>Что нам нужно от вас</h2>
 
@@ -596,14 +598,14 @@ BLOG_BODY['ru']['blog-12'] = """<main class="article">
 <a href="/#inquiry" class="btn">Получить план защиты</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Светодиодный драйвер IP67 против IP65: какой рейтинг нужен?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Светодиодный драйвер IP67 против IP43: какой рейтинг нужен?</span></a>
   <a class="rel-card" href="/blog-13/"><span class="rel-cat">Руководство покупателя</span><span class="rel-title">Выбор LED-блока для улицы и суровых объектов</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP65 против IP67 против IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP43 против IP67 против IP68</span></a>
   <a class="rel-card" href="/blog-11/"><span class="rel-cat">Руководство покупателя</span><span class="rel-title">Коррекция коэффициента мощности и LED-драйверы без мерцания</span></a>
   </div>
 </section>
@@ -631,14 +633,14 @@ BLOG_BODY['ru']['blog-13'] = """<main class="article">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Среда</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Защита</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Линейка CHUGAO</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Сухой интерьер</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">Интерьер 50-400Вт</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Полууличная, дождь + пыль</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP65</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip65/">IP65 100-600Вт</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Полууличная, дождь + пыль</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP43</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip43/">IP43 100-600Вт</a></td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Влажная, затопляемая, прибрежная</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 / IP68</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip67/">IP67 10-400Вт</a></td></tr>
 </tbody>
 </table>
 
 <h2>Шаг 1: может ли вода дойти до драйвера?</h2>
 
-<p>Если драйвер стоит внутри герметичного короба вывески или козырька, дождь стекает и нигде не скапливается — <a href="/products/ip65/">IP65</a> достаточно и работает холоднее. Если вода может собираться у корпуса, переходите на полностью залитый <a href="/products/ip67/">IP67</a>.</p>
+<p>Если драйвер стоит внутри герметичного короба вывески или козырька, дождь стекает и нигде не скапливается — <a href="/products/ip43/">IP43</a> достаточно и работает холоднее. Если вода может собираться у корпуса, переходите на полностью залитый <a href="/products/ip67/">IP67</a>.</p>
 
 <h2>Шаг 2: это берег или мойка под давлением?</h2>
 
@@ -646,10 +648,10 @@ BLOG_BODY['ru']['blog-13'] = """<main class="article">
 
 <h2>Шаг 3: как там жарко?</h2>
 
-<p>Герметизация не пускает воду, но удерживает тепло. Залитый IP67 рассеивает тепло только через корпус, поэтому в горячем закрытом пространстве закладывайте 70-80% от номинала, ставьте в движущийся воздух и ждите, что линейка IP67 остановится на 400Вт, тогда как вентилируемая IP65 достигает 600Вт. Это физика, а не навязывание.</p>
+<p>Герметизация не пускает воду, но удерживает тепло. Залитый IP67 рассеивает тепло только через корпус, поэтому в горячем закрытом пространстве закладывайте 70-80% от номинала, ставьте в движущийся воздух и ждите, что линейка IP67 остановится на 400Вт, тогда как вентилируемая IP43 достигает 600Вт. Это физика, а не навязывание.</p>
 
 <div class="highlight">
-<strong>Тепло — безмолвный убийца:</strong> каждые 10&deg;C сверх рейтинга примерно вдвое сокращают срок жизни конденсатора. IP67-драйвер на 400Вт, «варящийся» в герметичной яме, откажет быстрее правильно подобранного вентилируемого IP65 в тени. Подбирайте рейтинг по среде, а не только по ваттам.
+<strong>Тепло — безмолвный убийца:</strong> каждые 10&deg;C сверх рейтинга примерно вдвое сокращают срок жизни конденсатора. IP67-драйвер на 400Вт, «варящийся» в герметичной яме, откажет быстрее правильно подобранного вентилируемого IP43 в тени. Подбирайте рейтинг по среде, а не только по ваттам.
 </div>
 
 <h2>Шаг 4: он диммируется или подвержен перенапряжениям?</h2>
@@ -658,9 +660,9 @@ BLOG_BODY['ru']['blog-13'] = """<main class="article">
 
 <h2>Решение в одну строку</h2>
 
-<p><strong>Сухо &rarr; интерьер. Дождь без луж &rarr; IP65. Вода, берег или мойка &rarr; IP67. Больше 400Вт на улице &rarr; вентилируемый IP65 под навесом.</strong></p>
+<p><strong>Сухо &rarr; интерьер. Дождь без луж &rarr; IP43. Вода, берег или мойка &rarr; IP67. Больше 400Вт на улице &rarr; вентилируемый IP43 под навесом.</strong></p>
 
-<p>Пришлите фото места установки вместе с нагрузкой в ваттах и длиной трассы. Мы честно скажем, какую линейку покупать — включая случаи, когда более дешёвая IP65 — правильный ответ.</p>
+<p>Пришлите фото места установки вместе с нагрузкой в ваттах и длиной трассы. Мы честно скажем, какую линейку покупать — включая случаи, когда более дешёвая IP43 — правильный ответ.</p>
 
 <div class="cta-box">
 <h3>Не уверены, какая защита нужна вашему объекту?</h3>
@@ -668,14 +670,14 @@ BLOG_BODY['ru']['blog-13'] = """<main class="article">
 <a href="/#inquiry" class="btn">Получить рекомендацию по защите</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Светодиодный драйвер IP67 против IP65: какой рейтинг нужен?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Светодиодный драйвер IP67 против IP43: какой рейтинг нужен?</span></a>
   <a class="rel-card" href="/blog-12/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Защита от перенапряжений для LED-драйверов: молнии и импульсы</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP65 против IP67 против IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">IP20 против IP43 против IP67 против IP68</span></a>
   <a class="rel-card" href="/blog-8/"><span class="rel-cat">Техническое руководство</span><span class="rel-title">Как подобрать размер LED-блока: ватты, запас и бросок тока</span></a>
   </div>
 </section>
@@ -745,7 +747,7 @@ BLOG_BODY['ru']['blog-14'] = """<main class="article">
 <a href="/#inquiry" class="btn">Проверить сечение моего кабеля</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полууличных установок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -804,13 +806,13 @@ BLOG_BODY['ru']['blog-1'] = """<main class="article">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Степень IP</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Пыль</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Вода</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Применение</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP20</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Без защиты</td><td style="padding:10px 14px;border:1px solid var(--b)">Без защиты от воды</td><td style="padding:10px 14px;border:1px solid var(--b)">Только сухие помещения</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Пылезащищённый</td><td style="padding:10px 14px;border:1px solid var(--b)">Струи воды (любое направление)</td><td style="padding:10px 14px;border:1px solid var(--b)">Открытый воздух, зоны мойки</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Пылезащищённый</td><td style="padding:10px 14px;border:1px solid var(--b)">Струи воды (любое направление)</td><td style="padding:10px 14px;border:1px solid var(--b)">Открытый воздух, зоны мойки</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Пылезащищённый</td><td style="padding:10px 14px;border:1px solid var(--b)">Погружение до 1 м</td><td style="padding:10px 14px;border:1px solid var(--b)">Временное погружение, риск затопления</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Пылезащищённый</td><td style="padding:10px 14px;border:1px solid var(--b)">Постоянное погружение</td><td style="padding:10px 14px;border:1px solid var(--b)">Подводные светильники, глубокое погружение</td></tr>
 </tbody>
 </table>
 
-<p>Если сомневаетесь, берите на ступень выше, чем кажется нужным. Разница в цене между IP20 и IP65 на блоке 100Вт обычно меньше 3 $ по заводской цене.</p>
+<p>Если сомневаетесь, берите на ступень выше, чем кажется нужным. Разница в цене между IP20 и IP43 на блоке 100Вт обычно меньше 3 $ по заводской цене.</p>
 
 <h2>Шаг 3: Проверьте совместимость по входному напряжению</h2>
 
@@ -823,16 +825,16 @@ BLOG_BODY['ru']['blog-1'] = """<main class="article">
 <li><strong>Промышленность / море:</strong> часто 277V, 380V или 480V трёхфазное</li>
 </ul>
 
-<p>Входные диапазоны различаются по линейке. Адаптеры покрывают 100&ndash;240V AC; модели для помещений, IP65 и IP67 — 190&ndash;264V (IP67 до 340V). Проверьте точный входной диапазон вашей модели в нашей <a href="/#specs">таблице характеристик</a> и сопоставьте с напряжением сети назначения.</p>
+<p>Входные диапазоны различаются по линейке. Адаптеры покрывают 100&ndash;240V AC; модели для помещений, IP43 и IP67 — 190&ndash;264V (IP67 до 340V). Проверьте точный входной диапазон вашей модели в нашей <a href="/#specs">таблице характеристик</a> и сопоставьте с напряжением сети назначения.</p>
 
 <h2>Быстрый контрольный список</h2>
 
 <ol>
 <li>Сложите ватты общей LED-нагрузки &rarr; умножьте на 1,25 &rarr; округлите вверх до ближайшего стандартного размера.</li>
-<li>Проверьте среду установки &rarr; помещение (IP20), улица/дождезащита (IP65) или риск погружения (IP67/IP68).</li>
+<li>Проверьте среду установки &rarr; помещение (IP20), улица/дождезащита (IP43) или риск погружения (IP67/IP68).</li>
 <li>Подтвердите напряжение сети страны назначения &rarr; регион 110V или регион 220V.</li>
 <li>Опционально: нужно ли диммирование? (0-10V, PWM, DALI или Triac — укажите при заказе)</li>
-<li>Опционально: требуется ли сертификация UL? (добавляет стоимость, 2&ndash;3 недели срока на модель)</li>
+<li>Опционально: требуется ли сертификация UL? (добавляет стоимость, 4&ndash;6 недель срока на модель)</li>
 </ol>
 
 <div class="cta-box">
@@ -841,7 +843,7 @@ BLOG_BODY['ru']['blog-1'] = """<main class="article">
 <a href="/#inquiry" class="btn">Запросить расчёт</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Интерьерные LED-драйверы 50-400Вт</span><span class="pc-desc">Стабилизированное напряжение с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Полностью залитые, испытаны солевым туманом для влажных и прибрежных объектов.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -952,7 +954,7 @@ BLOG_BODY['ru']['blog-2'] = """<main class="article">
 <ol>
 <li><strong>Сборка:</strong> Драйверы заливаются PU-смолой в герметичном алюминиевом или пластиковом корпусе.</li>
 <li><strong>IP-тест:</strong> каждая партия проходит выборочную проверку по стандартам IEC 60529 с калиброванным оборудованием струй и пылевой камеры.</li>
-<li><strong>Тест на старение:</strong> после IP-герметизации блоки работают на полной нагрузке 48 часов при 40&deg;C окружающей среды, чтобы выявить скрытые дефекты.</li>
+<li><strong>Тест на старение:</strong> после IP-герметизации блоки работают на полной нагрузке 2 часа при 40&deg;C окружающей среды, чтобы выявить скрытые дефекты.</li>
 </ol>
 
 <h2>Что заказать?</h2>
@@ -975,7 +977,7 @@ BLOG_BODY['ru']['blog-2'] = """<main class="article">
 <a href="/#inquiry" class="btn">Получить рекомендацию</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Пылезащищённые и стойкие к струям блоки для фасадов и вывесок.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Защита от временного погружения для туннелей, бассейнов и зон затопления.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Пылезащищённые и стойкие к струям блоки для фасадов и вывесок.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Защита от временного погружения для туннелей, бассейнов и зон затопления.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -1017,12 +1019,12 @@ BLOG_BODY['ru']['blog-3'] = """<main class="article">
 
 <h2>Тренд 1: IP67 стал запросом по умолчанию</h2>
 
-<p>Три года назад IP65 был стандартной уличной спецификацией. В 2025-м 62% наших заказов уличных драйверов указывали IP67. Разрыв в цене сузился до 1&ndash;3 $ за единицу на 100Вт, и клиенты предпочитают запас по погружению, чем иметь дело с гарантийной претензией.</p>
+<p>Три года назад IP43 был стандартной уличной спецификацией. В 2025-м 62% наших заказов уличных драйверов указывали IP67. Разрыв в цене сузился до 1&ndash;3 $ за единицу на 100Вт, и клиенты предпочитают запас по погружению, чем иметь дело с гарантийной претензией.</p>
 
 <p>Это особенно верно для:</p>
 <ul>
 <li><strong>Подрядчиков ландшафтной подсветки</strong> — один плохой дождь, и они теряют выходные на замену драйверов</li>
-<li><strong>Производителей вывесок</strong> — точки крепления часто собирают конденсат, с которым IP65 не справляется полностью</li>
+<li><strong>Производителей вывесок</strong> — точки крепления часто собирают конденсат, с которым IP43 не справляется полностью</li>
 <li><strong>Инфраструктурных проектов</strong> (паркинги, тоннели, транспорт) — составители спецификаций теперь по умолчанию берут IP67</li>
 </ul>
 
@@ -1092,7 +1094,7 @@ BLOG_BODY['ru']['blog-3'] = """<main class="article">
 <a href="/#inquiry" class="btn">Начать запрос</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Наш самый быстрорастущий экспортный сегмент для уличной и ландшафтной подсветки.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Высокообъёмная рабочая лошадка для коробов вывесок и фасадной подсветки.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные адаптеры для розничных и жилых проектов по всему миру.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Наш самый быстрорастущий экспортный сегмент для уличной и ландшафтной подсветки.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Высокообъёмная рабочая лошадка для коробов вывесок и фасадной подсветки.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Компактные адаптеры для розничных и жилых проектов по всему миру.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -1189,7 +1191,7 @@ BLOG_BODY['ru']['blog-4'] = """<main class="article">
 <a href="/#inquiry" class="btn">Запросить предложение для Индии</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Защита от временного погружения для туннелей, бассейнов и зон затопления.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Пылезащищённые и стойкие к струям блоки для фасадов и вывесок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Защита от временного погружения для туннелей, бассейнов и зон затопления.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Пылезащищённые и стойкие к струям блоки для фасадов и вывесок.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -1263,7 +1265,7 @@ BLOG_BODY['ru']['blog-5'] = """<main class="article">
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Розничная вывеска (8-12 ч/день)</td><td style="padding:10px 14px;border:1px solid var(--b)">Адаптер / Внутренний IP20</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 лет</td><td style="padding:10px 14px;border:1px solid var(--b)">Малые часы в день компенсируют меньший срок на единицу</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Уличная подсветка фасадов (12+ ч/день)</td><td style="padding:10px 14px;border:1px solid var(--b)">Водонепроницаемый IP67</td><td style="padding:10px 14px;border:1px solid var(--b)">10-14 лет</td><td style="padding:10px 14px;border:1px solid var(--b)">Герметичная заливка держит влагу и перепады температур</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">Промышленное 24/7 (склад)</td><td style="padding:10px 14px;border:1px solid var(--b)">IP65 дождезащищённый или Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 лет</td><td style="padding:10px 14px;border:1px solid var(--b)">Непрерывная работа при высокой температуре ускоряет износ</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Промышленное 24/7 (склад)</td><td style="padding:10px 14px;border:1px solid var(--b)">IP43 дождезащищённый или Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 лет</td><td style="padding:10px 14px;border:1px solid var(--b)">Непрерывная работа при высокой температуре ускоряет износ</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Морское / фонтан</td><td style="padding:10px 14px;border:1px solid var(--b)">Устройство с рейтингом IP68</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 лет</td><td style="padding:10px 14px;border:1px solid var(--b)">Полное погружение, испытано на солевой туман</td></tr>
 </tbody>
 </table>
@@ -1289,7 +1291,7 @@ BLOG_BODY['ru']['blog-5'] = """<main class="article">
 <a href="/#inquiry" class="btn">Получить рекомендацию по сроку службы</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Долговечные адаптеры с данными MTBF для каждого класса.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400Вт</span><span class="pc-desc">Драйверы с рейтингом L70 для коммерческих и архитектурных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Залитые компаундом и герметичные для длительного срока на улице.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Драйверы IP65 100-600Вт</span><span class="pc-desc">Прочные драйверы для уличной работы 50.000+ часов.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">Ознакомьтесь с продукцией CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-адаптеры 5-200Вт</span><span class="pc-desc">Долговечные адаптеры с данными MTBF для каждого класса.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Внутренние LED-драйверы 50-400Вт</span><span class="pc-desc">Драйверы с рейтингом L70 для коммерческих и архитектурных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400Вт</span><span class="pc-desc">Залитые компаундом и герметичные для длительного срока на улице.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Драйверы IP43 100-600Вт</span><span class="pc-desc">Прочные драйверы для уличной работы 50.000+ часов.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Ещё из поля</h2>
@@ -1301,7 +1303,7 @@ BLOG_BODY['ru']['blog-5'] = """<main class="article">
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">Предыдущая статья</span><span class="pn-t">Сертификация BIS для LED-драйверов: руководство по импорту в Индию</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">Следующая статья</span><span class="pn-t">IP67 vs IP65: какой рейтинг нужен?</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">Предыдущая статья</span><span class="pn-t">Сертификация BIS для LED-драйверов: руководство по импорту в Индию</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">Следующая статья</span><span class="pn-t">IP67 vs IP43: какой рейтинг нужен?</span></a></nav>
 </main>"""
 
 
@@ -1361,7 +1363,7 @@ BLOG_BODY['ru']['blog-15'] = """<main class="article">
 
 <h2>Водонепроницаемый драйвер не защищён от жары</h2>
 
-<p>Блок IP67 полностью залит, что герметизирует от воды, — но заливка ещё и удерживает тепло. Поэтому у <a href="/products/ip67/">водонепроницаемых драйверов</a> дерийтинг часто начинается при меньшей температуре (или от меньшей базы), чем у открытого <a href="/products/indoor/">драйвера для помещений</a> той же мощности. Наружным установкам в жарком солнечном климате нужно больше запаса, а не меньше. Та же логика для вентилируемой <a href="/products/ip65/">линейки IP65</a>: она «дышит», поэтому холоднее, но не для полного погружения.</p>
+<p>Блок IP67 полностью залит, что герметизирует от воды, — но заливка ещё и удерживает тепло. Поэтому у <a href="/products/ip67/">водонепроницаемых драйверов</a> дерийтинг часто начинается при меньшей температуре (или от меньшей базы), чем у открытого <a href="/products/indoor/">драйвера для помещений</a> той же мощности. Наружным установкам в жарком солнечном климате нужно больше запаса, а не меньше. Та же логика для вентилируемой <a href="/products/ip43/">линейки IP43</a>: она «дышит», поэтому холоднее, но не для полного погружения.</p>
 
 <h2>Подбор для жаркого или закрытого места</h2>
 
@@ -1375,7 +1377,7 @@ BLOG_BODY['ru']['blog-15'] = """<main class="article">
 <a href="/#inquiry" class="btn">Получить расчёт с дерийтингом</a>
 </div>
 
-<section class="product-crosslink" aria-label="Сопутствующие товары"><h2 class="related-h">Продукция CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Адаптеры LED 5-200W</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Драйверы для помещений 50-400W</span><span class="pc-desc">Стабилизация напряжения с активным PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400W</span><span class="pc-desc">Полностью залитые, испытаны в соляном тумане для влажных и прибрежных мест.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Дождестойкие драйверы IP65 100-600W</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полуоткрытых установок.</span></a></div></section>
+<section class="product-crosslink" aria-label="Сопутствующие товары"><h2 class="related-h">Продукция CHUGAO</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">Адаптеры LED 5-200W</span><span class="pc-desc">Компактные блоки 12В/24В для лент, модулей и вывесок.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Драйверы для помещений 6-1000W</span><span class="pc-desc">Стабилизация напряжения с без PFC для потолочных и панельных светильников.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Водонепроницаемые драйверы IP67 10-400W</span><span class="pc-desc">Полностью залитые, испытаны в соляном тумане для влажных и прибрежных мест.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Дождестойкие драйверы IP43 100-600W</span><span class="pc-desc">Вентилируемый металлический корпус для вывесок и полуоткрытых установок.</span></a></div></section>
 
 <section class="related" aria-label="Похожие статьи">
   <h2 class="related-h">Ещё с производства</h2>

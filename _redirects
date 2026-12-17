@@ -5,3 +5,19 @@
 # Build-source master templates are not public pages - send crawlers/visitors
 # to the real localized homepage instead of serving duplicate content.
 /src/*    /    301
+
+# IP65 rainproof line renamed to IP43 (2026-12-17)
+/products/ip65/    /products/ip43/    301
+/products/ip65     /products/ip43/    301
+/zh/products/ip65/    /zh/products/ip43/    301
+/es/products/ip65/    /es/products/ip43/    301
+/pt/products/ip65/    /pt/products/ip43/    301
+/ru/products/ip65/    /ru/products/ip43/    301
+/fr/products/ip65/    /fr/products/ip43/    301
+/de/products/ip65/    /de/products/ip43/    301
+/ar/products/ip65/    /ar/products/ip43/    301
+/ja/products/ip65/    /ja/products/ip43/    301
+/ko/products/ip65/    /ko/products/ip43/    301
+/it/products/ip65/    /it/products/ip43/    301
+/specs/chugao-ip65-rainproof-led-drivers-100-600w.pdf    /specs/chugao-ip43-rainproof-led-drivers-100-600w.pdf    301
+/specs/chugao-indoor-led-drivers-50-400w.pdf    /specs/chugao-indoor-led-drivers-6-1000w.pdf    301

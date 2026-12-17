@@ -54,13 +54,13 @@ BLOG_BODY['zh']['blog-1'] = """<main class="article">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">IP 等级</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">防尘</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">防水</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">适用场景</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP20</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">无防护</td><td style="padding:10px 14px;border:1px solid var(--b)">无防水</td><td style="padding:10px 14px;border:1px solid var(--b)">仅室内干燥场所</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">完全防尘</td><td style="padding:10px 14px;border:1px solid var(--b)">水流喷射（任意方向）</td><td style="padding:10px 14px;border:1px solid var(--b)">户外暴露、冲洗区域</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">完全防尘</td><td style="padding:10px 14px;border:1px solid var(--b)">水流喷射（任意方向）</td><td style="padding:10px 14px;border:1px solid var(--b)">户外暴露、冲洗区域</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">完全防尘</td><td style="padding:10px 14px;border:1px solid var(--b)">浸入 1 米水深</td><td style="padding:10px 14px;border:1px solid var(--b)">短时浸水、有积水风险</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">完全防尘</td><td style="padding:10px 14px;border:1px solid var(--b)">持续浸水</td><td style="padding:10px 14px;border:1px solid var(--b)">水下灯具、深水浸没</td></tr>
 </tbody>
 </table>
 
-<p>如果不确定，就往上选一档。100W 驱动电源上 IP20 与 IP65 的差价，按工厂直供价通常不到 3 美元。</p>
+<p>如果不确定，就往上选一档。100W 驱动电源上 IP20 与 IP43 的差价，按工厂直供价通常不到 3 美元。</p>
 
 <h2>第三步：核对输入电压兼容性</h2>
 
@@ -73,16 +73,16 @@ BLOG_BODY['zh']['blog-1'] = """<main class="article">
 <li><strong>工业／船舶：</strong>常见 277V、380V 或 480V 三相</li>
 </ul>
 
-<p>输入范围因产品线而异。适配器覆盖 100–240V AC；室内、IP65 与 IP67 型号覆盖 190–264V（IP67 最高 340V）。请在我们的 <a href="/#specs">规格表</a> 中核对你的型号的确切输入范围，确认它与目的地电网电压匹配。</p>
+<p>输入范围因产品线而异。适配器覆盖 100–240V AC；室内、IP43 与 IP67 型号覆盖 190–264V（IP67 最高 340V）。请在我们的 <a href="/#specs">规格表</a> 中核对你的型号的确切输入范围，确认它与目的地电网电压匹配。</p>
 
 <h2>快速核对清单</h2>
 
 <ol>
 <li>汇总 LED 总负载瓦数 &rarr; 乘以 1.25 &rarr; 向上取到最接近的标准驱动电源规格。</li>
-<li>确认安装环境 &rarr; 室内（IP20）、户外/防雨（IP65），或有浸水风险（IP67/IP68）。</li>
+<li>确认安装环境 &rarr; 室内（IP20）、户外/防雨（IP43），或有浸水风险（IP67/IP68）。</li>
 <li>确认目的国电网电压 &rarr; 110V 地区还是 220V 地区。</li>
 <li>可选：需要调光吗？（0-10V、PWM、DALI 或 Triac——下单时注明）</li>
-<li>可选：需要 UL 认证吗？（增加成本，每个型号 2–3 周交期）</li>
+<li>可选：需要 UL 认证吗？（增加成本，每个型号 4–6 周交期）</li>
 </ol>
 
 <div class="cta-box">
@@ -92,19 +92,19 @@ BLOG_BODY['zh']['blog-1'] = """<main class="article">
 </div>
 
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">宽压输入的插墙式与桌面式适配器，适用于标识与灯带照明。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">适用于面板灯、筒灯与商业灯具的高效驱动。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">可浸水等级的电源，适用于户外与景观项目。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">宽压输入的插墙式与桌面式适配器，适用于标识与灯带照明。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">适用于面板灯、筒灯与商业灯具的高效驱动。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">可浸水等级的电源，适用于户外与景观项目。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP65、IP67、IP68 怎么选</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP43、IP67、IP68 怎么选</span></a>
   <a class="rel-card" href="/blog-3/"><span class="rel-cat">行业趋势</span><span class="rel-title">2026 LED 市场：我们看到的</span></a>
   <a class="rel-card" href="/blog-4/"><span class="rel-cat">法规认证</span><span class="rel-title">LED 驱动电源 BIS 认证：印度进口指南</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">技术深读</span><span class="rel-title">LED 驱动寿命：MTBF、L70 与真实使用寿命</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog/"><span class="pn-lab">全部文章</span><span class="pn-t">现场笔记</span></a><a class="pn-next" href="/blog-2/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">IP20、IP65、IP67、IP68 怎么选</span></a></nav>
+<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog/"><span class="pn-lab">全部文章</span><span class="pn-t">现场笔记</span></a><a class="pn-next" href="/blog-2/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">IP20、IP43、IP67、IP68 怎么选</span></a></nav>
 </main>"""
 
 
@@ -203,7 +203,7 @@ BLOG_BODY['zh']['blog-2'] = """<main class="article">
 <ol>
 <li><strong>组装：</strong>驱动电源在密封的铝制或塑料外壳内以 PU 树脂灌封。</li>
 <li><strong>IP 测试：</strong>每批次都按 IEC 60529 标准抽样，使用校准过的水流喷射与粉尘试验箱设备测试。</li>
-<li><strong>老化测试：</strong>IP 密封后，产品在 40&deg;C 环境下满载运行 48 小时，以筛出潜在缺陷。</li>
+<li><strong>老化测试：</strong>IP 密封后，产品在 40&deg;C 环境下满载运行 2 小时，以筛出潜在缺陷。</li>
 </ol>
 
 <h2>你该订哪一款？</h2>
@@ -226,7 +226,7 @@ BLOG_BODY['zh']['blog-2'] = """<main class="article">
 <a href="/#inquiry" class="btn">获取推荐</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">防尘且抗喷射的电源，适用于建筑外立面与标识。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">为隧道、泳池与易涝区域提供短时浸水防护。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">防尘且抗喷射的电源，适用于建筑外立面与标识。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">为隧道、泳池与易涝区域提供短时浸水防护。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
@@ -268,12 +268,12 @@ BLOG_BODY['zh']['blog-3'] = """<main class="article">
 
 <h2>趋势 1：IP67 已成为默认要求</h2>
 
-<p>三年前，IP65 是户外标配。2025 年，<strong>我们 62% 的户外驱动电源订单指定了 IP67</strong>。100W 时两者差价已缩小到每只 1–3 美元，客户宁愿要浸水余量，也不想处理保修索赔。</p>
+<p>三年前，IP43 是户外标配。2025 年，<strong>我们 62% 的户外驱动电源订单指定了 IP67</strong>。100W 时两者差价已缩小到每只 1–3 美元，客户宁愿要浸水余量，也不想处理保修索赔。</p>
 
 <p>这在以下领域尤其明显：</p>
 <ul>
 <li><strong>景观照明承包商</strong>——一场大雨就得搭上一个周末去换驱动电源</li>
-<li><strong>标识制造商</strong>——安装点常积冷凝水，IP65 无法完全应付</li>
+<li><strong>标识制造商</strong>——安装点常积冷凝水，IP43 无法完全应付</li>
 <li><strong>基础设施项目</strong>（停车、隧道、交通）——规格制定者现在默认写 IP67</li>
 </ul>
 
@@ -355,19 +355,19 @@ BLOG_BODY['zh']['blog-3'] = """<main class="article">
 <a href="/#inquiry" class="btn">开始询盘</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">我们增长最快的出口产品线，用于户外与景观照明。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">用于标识箱体与外立面照明的大批量主力。</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">面向全球零售与住宅项目的紧凑型适配器。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">我们增长最快的出口产品线，用于户外与景观照明。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">用于标识箱体与外立面照明的大批量主力。</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">面向全球零售与住宅项目的紧凑型适配器。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技术</span><span class="rel-title">三步选对 LED 电源</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP65、IP67、IP68 怎么选</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP43、IP67、IP68 怎么选</span></a>
   <a class="rel-card" href="/blog-4/"><span class="rel-cat">法规认证</span><span class="rel-title">LED 驱动电源 BIS 认证：印度进口指南</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">技术深读</span><span class="rel-title">LED 驱动寿命：MTBF、L70 与真实使用寿命</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-2/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">IP20、IP65、IP67、IP68 怎么选</span></a><a class="pn-next" href="/blog-4/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">LED 驱动电源 BIS 认证：印度进口指南</span></a></nav>
+<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-2/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">IP20、IP43、IP67、IP68 怎么选</span></a><a class="pn-next" href="/blog-4/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">LED 驱动电源 BIS 认证：印度进口指南</span></a></nav>
 </main>"""
 
 
@@ -455,13 +455,13 @@ BLOG_BODY['zh']['blog-4'] = """<main class="article">
 </div>
 
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">已获 BIS 注册的型号，随时可发印度货。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">具备 BIS 覆盖且符合印度标签要求的电源。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">已获 BIS 注册的型号，随时可发印度货。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">具备 BIS 覆盖且符合印度标签要求的电源。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技术</span><span class="rel-title">三步选对 LED 电源</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP65、IP67、IP68 怎么选</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP43、IP67、IP68 怎么选</span></a>
   <a class="rel-card" href="/blog-3/"><span class="rel-cat">行业趋势</span><span class="rel-title">2026 LED 市场：我们看到的</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">技术深读</span><span class="rel-title">LED 驱动寿命：MTBF、L70 与真实使用寿命</span></a>
   </div>
@@ -532,14 +532,14 @@ BLOG_BODY['zh']['blog-5'] = """<main class="article">
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">零售标识（每天 8-12 小时）</td><td style="padding:10px 14px;border:1px solid var(--b)">适配器／室内 IP20</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 年</td><td style="padding:10px 14px;border:1px solid var(--b)">每日工时低，弥补了单机寿命较短</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">户外外立面照明（每天 12 小时以上）</td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 防水</td><td style="padding:10px 14px;border:1px solid var(--b)">10-14 年</td><td style="padding:10px 14px;border:1px solid var(--b)">密封灌封可应对湿度与温差</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">工业 24/7（仓储）</td><td style="padding:10px 14px;border:1px solid var(--b)">IP65 防雨或工业级 CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 年</td><td style="padding:10px 14px;border:1px solid var(--b)">连续高温运行加速磨损</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">工业 24/7（仓储）</td><td style="padding:10px 14px;border:1px solid var(--b)">IP43 防雨或工业级 CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 年</td><td style="padding:10px 14px;border:1px solid var(--b)">连续高温运行加速磨损</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">船舶／喷泉</td><td style="padding:10px 14px;border:1px solid var(--b)">IP68 等级型号</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 年</td><td style="padding:10px 14px;border:1px solid var(--b)">全浸水等级，经盐雾测试</td></tr>
 </tbody>
 </table>
 
 <h2>CHUGAO 如何测试</h2>
 
-<p>每一台 CHUGAO 驱动电源在出厂前都要经过 <strong>48 小时老化测试</strong>。不合格的机器一律报废——不允许离开车间。这道出货前筛查能筛出早期失效（浴盆曲线的前段失效）。</p>
+<p>每一台 CHUGAO 驱动电源在出厂前都要经过 <strong>2 小时老化测试</strong>。不合格的机器一律报废——不允许离开车间。这道出货前筛查能筛出早期失效（浴盆曲线的前段失效）。</p>
 
 <p>对于 500 只以上的 OEM 订单，如果在采购订单中注明，我们提供延长老化测试选项（72-168 小时），不额外收费。</p>
 
@@ -560,19 +560,19 @@ BLOG_BODY['zh']['blog-5'] = """<main class="article">
 </div>
 
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">每个功率段都提供 MTBF 数据的长寿命适配器。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">适用于商业与建筑灯具的 L70 等级驱动。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">灌封密封，延长户外服役寿命。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">为 50,000+ 小时户外运行设计的坚固驱动。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">每个功率段都提供 MTBF 数据的长寿命适配器。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">适用于商业与建筑灯具的 L70 等级驱动。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">灌封密封，延长户外服役寿命。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">为 50,000+ 小时户外运行设计的坚固驱动。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技术</span><span class="rel-title">三步选对 LED 电源</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP65、IP67、IP68 怎么选</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP43、IP67、IP68 怎么选</span></a>
   <a class="rel-card" href="/blog-3/"><span class="rel-cat">行业趋势</span><span class="rel-title">2026 LED 市场：我们看到的</span></a>
   <a class="rel-card" href="/blog-4/"><span class="rel-cat">法规认证</span><span class="rel-title">LED 驱动电源 BIS 认证：印度进口指南</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">LED 驱动电源 BIS 认证：印度进口指南</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">IP67 与 IP65 LED 驱动电源：你需要哪种等级？</span></a></nav>
+<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">LED 驱动电源 BIS 认证：印度进口指南</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">IP67 与 IP43 LED 驱动电源：你需要哪种等级？</span></a></nav>
 </main>"""
 
 
@@ -611,7 +611,7 @@ BLOG_BODY['zh']['blog-9'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">保持的输出</td><td style="padding:10px 14px;border:1px solid var(--b)">电压（12/24/36/48V）</td><td style="padding:10px 14px;border:1px solid var(--b)">电流（350-1500mA）</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">驱动什么</td><td style="padding:10px 14px;border:1px solid var(--b)">灯带、模组、标识</td><td style="padding:10px 14px;border:1px solid var(--b)">裸装大功率 LED、筒灯</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">板载稳压</td><td style="padding:10px 14px;border:1px solid var(--b)">在 LED 产品内</td><td style="padding:10px 14px;border:1px solid var(--b)">在驱动电源内</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">CHUGAO 典型产品线</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">适配器 5-200W</a>、<a href="/products/indoor/">室内 50-400W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">室内／IP67（按需）</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">CHUGAO 典型产品线</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">适配器 5-200W</a>、<a href="/products/indoor/">室内 6-1000W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">室内／IP67（按需）</td></tr>
 </tbody>
 </table>
 
@@ -638,7 +638,7 @@ BLOG_BODY['zh']['blog-9'] = """<main class="article">
 <a href="/#inquiry" class="btn">确认 CV 还是 CC</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">带主动 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">带非 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
@@ -682,7 +682,7 @@ BLOG_BODY['zh']['blog-10'] = """<main class="article">
 
 <h2>PWM：最平滑，最适合标识</h2>
 
-<p>PWM 调光以高频斩切直流输出。由于它从不改变电流大小，调光时不会有色温偏移——这对 <a href="/products/ip65/">标识</a> 以及任何不能接受频闪的摄像或广播环境都很重要。PWM 位于直流侧，因此与恒压驱动搭配。</p>
+<p>PWM 调光以高频斩切直流输出。由于它从不改变电流大小，调光时不会有色温偏移——这对 <a href="/products/ip43/">标识</a> 以及任何不能接受频闪的摄像或广播环境都很重要。PWM 位于直流侧，因此与恒压驱动搭配。</p>
 
 <h2>DALI：可寻址的楼宇控制</h2>
 
@@ -714,88 +714,90 @@ BLOG_BODY['zh']['blog-10'] = """<main class="article">
 <a href="/#inquiry" class="btn">确认调光类型</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">带主动 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">带非 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-11/"><span class="rel-cat">选购指南</span><span class="rel-title">功率因数校正与无频闪 LED 驱动</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技术指南</span><span class="rel-title">恒压还是恒流 LED 驱动：你需要哪种？</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">技术指南</span><span class="rel-title">IP67 还是 IP65：你需要哪种防水 LED 驱动？</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技术</span><span class="rel-title">三步选对 LED 电源</span></a>
+  <a class="rel-card" href="/blog-11/"><span class="rel-cat">选购指南</span><span class="rel-title">非 PFC LED 驱动电源：适用场景与选型检查</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技术指南</span><span class="rel-title">恒压还是恒流 LED 驱动：你需要哪种？</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">技术指南</span><span class="rel-title">IP67 还是 IP43：你需要哪种防水 LED 驱动？</span></a><a class="rel-card" href="/blog-1/"><span class="rel-cat">LED 技术</span><span class="rel-title">三步选对 LED 电源</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-9/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">恒压还是恒流 LED 驱动：你需要哪种？</span></a><a class="pn-next" href="/blog-11/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">功率因数校正与无频闪 LED 驱动</span></a></nav>
+<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-9/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">恒压还是恒流 LED 驱动：你需要哪种？</span></a><a class="pn-next" href="/blog-11/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">非 PFC LED 驱动电源：适用场景与选型检查</span></a></nav>
 </main>"""
 
 
 BLOG_BODY['zh']['blog-11'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; 返回现场笔记</a>
 
-<h1>功率因数校正与无频闪 LED 驱动</h1>
-<div class="meta">选购指南 &middot; 2026 年 9 月 &middot; 阅读约 7 分钟</div>
+<h1>非 PFC LED 驱动电源：适用场景与选型检查</h1>
+<div class="meta">选购指南 &middot; 2026 年 9 月 &middot; 阅读约 6 分钟</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="功率因数与无频闪 LED 驱动规格" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Non-PFC LED driver specification" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>“功率因数”和“频闪”是两项从不出现在零售包装上、却决定一个工程是通过验收还是让人头疼的规格。两者都在驱动阶段定型，所以下面是买家真正应该要求的。</p>
+<p>CHUGAO 大多数 LED 驱动电源是<strong>非 PFC</strong>设计——没有主动功率因数校正级。这是刻意的取舍，不是缺失的功能，适合大量真实安装场景。本文说明非 PFC 驱动适合哪里、要放弃什么、下单前要做哪些检查。</p>
 
-<h2>功率因数：为什么电网在意</h2>
+<h2>非 PFC 实际意味着什么</h2>
 
-<p>功率因数（PF）是你使用的有功功率与从电网取用的总功率之比。PF 0.5 的廉价驱动会拉取它所需两倍的电流，使线路过载并在商业建筑中触发限值。许多地区现在要求 5W 以上 PF 达到 0.9 或更高，EN 61000-3-2 正是为此设定了谐波限值。</p>
+<p>功率因数（PF）是负载实际使用的有功功率与从电网汲取的总功率之比。非 PFC 驱动多一级校正电路，在整个负载范围内保持高 PF。非 PFC 驱动省掉这一级：元件更少、外壳更小、成本更低——但功率因数较低，输送同样的 LED 功率时汲取的电流更大。</p>
 
 <div class="highlight">
-<strong>有源 PFC 对无源：</strong> 我们的 <a href="/products/indoor/">室内驱动</a> 采用<strong>有源 PFC</strong>，在整个负载范围内达到 PF 0.95+——而不是只在满载下才起作用的那种无源“功率因数校正”贴纸。对一个 200 只的吊顶来说，这就是配电盘干净与断路器跳闸的区别。
+<strong>如实说明：</strong>我们的<a href="/products/indoor/">室内驱动</a>、<a href="/products/ip67/">IP67 防水</a>和<a href="/products/ip43/">IP43 防雨</a>产品线大多是非 PFC 设计。下单前请向销售团队确认所需型号的确切规格，尤其当你的市场对 PF 或谐波有上限要求时。
 </div>
 
-<h2>频闪：为什么人在意</h2>
+<h2>非 PFC 驱动适合哪里</h2>
 
-<p>LED 频闪来自驱动直流输出上的纹波。廉价驱动让纹波跑到 20-30%，肉眼也许看不出来，但摄像头、传感器以及一些人绝对能感受到——它表现为视频上的条纹、CCTV 上的频闪，以及办公室里的眼睛疲劳。优质驱动把纹波控制在 5-8% 以下，并标注为“无频闪”。</p>
+<ul>
+<li><strong>标识与灯带照明</strong>——发光字、灯箱和 LED 灯带，负载不大、每点成本敏感。</li>
+<li><strong>住宅与小型商业灯具</strong>——吸顶灯、面板灯和筒灯，所在回路余量充足。</li>
+<li><strong>户外与半户外安装</strong>——标识、建筑立面和景观照明，由专用回路供电。</li>
+<li><strong>价格敏感的批量项目</strong>——驱动只是大物料清单中的一小部分，每一分钱都重要。</li>
+</ul>
+
+<h2>需要提前规划的取舍</h2>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
-<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">症状</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">原因</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">解决方案</th></tr></thead>
+<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">因素</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">非 PFC 驱动</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">应对</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">摄像／CCTV 上出现条纹</td><td style="padding:10px 14px;border:1px solid var(--b)">输出纹波过高</td><td style="padding:10px 14px;border:1px solid var(--b)">无频闪驱动，纹波 &lt;8%</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">负载下断路器跳闸</td><td style="padding:10px 14px;border:1px solid var(--b)">功率因数低</td><td style="padding:10px 14px;border:1px solid var(--b)">有源 PFC 驱动，PF 0.95+</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">调光时嗡嗡响</td><td style="padding:10px 14px;border:1px solid var(--b)">调光不兼容</td><td style="padding:10px 14px;border:1px solid var(--b)">匹配的调光标准（见调光指南）</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">成本</td><td style="padding:10px 14px;border:1px solid var(--b)">更低——没有校正级</td><td style="padding:10px 14px;border:1px solid var(--b)">在 PF 不受监管的地方用好这份节省</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">体积</td><td style="padding:10px 14px;border:1px solid var(--b)">外壳更小，更容易装进灯具</td><td style="padding:10px 14px;border:1px solid var(--b)">核对尺寸与你的灯体是否匹配</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">电流</td><td style="padding:10px 14px;border:1px solid var(--b)">同样功率下电流更大</td><td style="padding:10px 14px;border:1px solid var(--b)">断路器和线缆留足余量，不要把回路用到极限</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">谐波</td><td style="padding:10px 14px;border:1px solid var(--b)">电源侧谐波含量更高</td><td style="padding:10px 14px;border:1px solid var(--b)">选型前核对当地上限（例如 EN 61000-3-2）</td></tr>
 </tbody>
 </table>
 
-<h2>无频闪不可妥协的场合</h2>
+<h2>什么时候该选别的规格</h2>
 
-<ul>
-<li><strong>办公室与学校</strong>——全天暴露；劣质驱动会导致疲劳投诉。</li>
-<li><strong>零售与博物馆</strong>——频闪会毁掉产品色彩与摄影。</li>
-<li><strong>CCTV 与交通枢纽</strong>——条纹会让车牌和人脸无法辨认。</li>
-<li><strong>任何有摄像头覆盖的场所</strong>——如果有手机在拍，就指定无频闪。</li>
-</ul>
+<p>如果项目是共用回路的大型商业吊顶、电力公司对 PF 收罚金的场所，或强制最低 PF/谐波等级的市场，下单前请告诉我们。我们会确认所需型号的确切规格，并随批次提供测试报告，你批准什么就发什么。</p>
 
-<h2>如何读参数表</h2>
+<h2>下单前检查</h2>
 
 <ol>
-<li><strong>PF：</strong>要求给出整个负载范围内的数值，而不只是 100% 时。有源 PFC 能在全范围保持高值；无源做不到。</li>
-<li><strong>纹波／频闪百分比：</strong>按多数规格制定者现在采用的 SVM 指标，8% 以下即为“无频闪”。</li>
-<li><strong>THD</strong>（总谐波失真）：越低对供电越干净。有源 PFC 驱动远低于 EN 61000-3-2 限值。</li>
+<li><strong>PF 要求</strong>：你的市场或客户规格是否规定最低功率因数或谐波上限？</li>
+<li><strong>回路余量</strong>：按更大的电流汲取计算总负载，而不只是 LED 瓦数。</li>
+<li><strong>纹波与频闪</strong>：办公室、零售和摄像头覆盖场所，询问所选型号的输出纹波。</li>
+<li><strong>确切型号规格</strong>：以具体型号的数据表为准确认 PF、输入范围和保护功能，而不是系列标题。</li>
 </ol>
-
-<p>每一台 CHUGAO 室内与 IP67 驱动都按 PF 0.95+ 和无频闪输出作为标准制造，而不是付费选装。如果你的市场有特定的谐波限值，告诉我们，我们会随批次提供测试报告。</p>
 
 <h2>我们需要你提供什么</h2>
 
-<p>请提供现场类型（办公室、零售、有 CCTV 覆盖）、瓦数和电压，以及任何当地的 PF／谐波限值。我们会确认一款能通过的驱动——并在你下单前发送报告。</p>
+<p>发来场所类型、瓦数和电压，以及当地 PF 或谐波上限。我们会确认非 PFC 型号是否适合，或是否需要其他规格——在下单前，而不是验收后。</p>
 
 <div class="cta-box">
-<h3>为办公室或摄像场所做规格？</h3>
-<p>发来现场类型、瓦数和任何当地 PF／谐波限值。我们会确认一款无频闪、高 PF 的驱动并提供测试报告。</p>
-<a href="/#inquiry" class="btn">获取干净的驱动规格</a>
+<h3>不确定非 PFC 是否适合你的项目？</h3>
+<p>发来场所类型、瓦数和当地 PF/谐波上限。我们确认正确的驱动规格并提供测试报告。</p>
+<a href="/#inquiry" class="btn">索取确切规格</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">带主动 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">带非 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-10/"><span class="rel-cat">技术指南</span><span class="rel-title">LED 驱动调光详解：0-10V、PWM、DALI 与 TRIAC</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">技术深读</span><span class="rel-title">LED 驱动寿命：MTBF、L70 与真实使用寿命</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技术指南</span><span class="rel-title">恒压还是恒流 LED 驱动：你需要哪种？</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP65、IP67、IP68 对比</span></a>
+  <a class="rel-card" href="/blog-10/"><span class="rel-cat">技术指南</span><span class="rel-title">LED 驱动调光详解：0-10V、PWM、DALI 与 TRIAC</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">技术深读</span><span class="rel-title">LED 驱动寿命：MTBF、L70 与真实使用寿命</span></a><a class="rel-card" href="/blog-9/"><span class="rel-cat">技术指南</span><span class="rel-title">恒压还是恒流 LED 驱动：你需要哪种？</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP43、IP67、IP68 对比</span></a>
   </div>
 </section>
 
@@ -857,7 +859,7 @@ BLOG_BODY['zh']['blog-12'] = """<main class="article">
 <li><strong>“室内就安全。”</strong> 与电梯或压缩机共用馈线的室内驱动，照样会遇到开关尖峰——请索要内置钳位等级。</li>
 </ul>
 
-<p>我们的 <a href="/products/ip67/">IP67 防水驱动</a> 和 <a href="/products/ip65/">IP65 防雨驱动</a> 标配内部浪涌钳位；对于暴露现场，我们建议在供电处加装外部 SPD，并会与你一起选型。</p>
+<p>我们的 <a href="/products/ip67/">IP67 防水驱动</a> 和 <a href="/products/ip43/">IP43 防雨驱动</a> 标配内部浪涌钳位；对于暴露现场，我们建议在供电处加装外部 SPD，并会与你一起选型。</p>
 
 <h2>我们需要你提供什么</h2>
 
@@ -869,16 +871,16 @@ BLOG_BODY['zh']['blog-12'] = """<main class="article">
 <a href="/#inquiry" class="btn">获取浪涌方案</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">带主动 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">带非 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技术指南</span><span class="rel-title">IP67 还是 IP65：你需要哪种防水 LED 驱动？</span></a><a class="rel-card" href="/blog-13/"><span class="rel-cat">选购指南</span><span class="rel-title">为户外与恶劣场所选择 LED 电源</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP65、IP67、IP68 对比</span></a><a class="rel-card" href="/blog-11/"><span class="rel-cat">选购指南</span><span class="rel-title">功率因数校正与无频闪 LED 驱动</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技术指南</span><span class="rel-title">IP67 还是 IP43：你需要哪种防水 LED 驱动？</span></a><a class="rel-card" href="/blog-13/"><span class="rel-cat">选购指南</span><span class="rel-title">为户外与恶劣场所选择 LED 电源</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP43、IP67、IP68 对比</span></a><a class="rel-card" href="/blog-11/"><span class="rel-cat">选购指南</span><span class="rel-title">非 PFC LED 驱动电源：适用场景与选型检查</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-11/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">功率因数校正与无频闪 LED 驱动</span></a><a class="pn-next" href="/blog-13/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">为户外与恶劣场所选择 LED 电源</span></a></nav>
+<nav class="post-nav" aria-label="文章导航"><a class="pn-prev" href="/blog-11/" rel="prev"><span class="pn-lab">上一篇</span><span class="pn-t">非 PFC LED 驱动电源：适用场景与选型检查</span></a><a class="pn-next" href="/blog-13/" rel="next"><span class="pn-lab">下一篇</span><span class="pn-t">为户外与恶劣场所选择 LED 电源</span></a></nav>
 </main>"""
 
 
@@ -900,15 +902,15 @@ BLOG_BODY['zh']['blog-13'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">环境</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">防护等级</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">CHUGAO 产品线</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">室内干燥</td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">室内 50-400W</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">半户外，雨淋 + 粉尘</td><td style="padding:10px 14px;border:1px solid var(--b)">IP65</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip65/">IP65 100-600W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">室内干燥</td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">室内 6-1000W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">半户外，雨淋 + 粉尘</td><td style="padding:10px 14px;border:1px solid var(--b)">IP43</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip43/">IP43 100-600W</a></td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">潮湿、积水、沿海</td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 / IP68</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip67/">IP67 10-400W</a></td></tr>
 </tbody>
 </table>
 
 <h2>第 1 步：水会接触到驱动吗？</h2>
 
-<p>如果驱动装在密封的灯箱或雨棚内，雨水会流走、不会积聚——<a href="/products/ip65/">IP65</a> 就足够，而且散热更好。如果水会在外壳周围积聚，请升级到全灌封的 <a href="/products/ip67/">IP67</a> 型号。</p>
+<p>如果驱动装在密封的灯箱或雨棚内，雨水会流走、不会积聚——<a href="/products/ip43/">IP43</a> 就足够，而且散热更好。如果水会在外壳周围积聚，请升级到全灌封的 <a href="/products/ip67/">IP67</a> 型号。</p>
 
 <h2>第 2 步：是否靠海或需要冲洗？</h2>
 
@@ -916,10 +918,10 @@ BLOG_BODY['zh']['blog-13'] = """<main class="article">
 
 <h2>第 3 步：会有多热？</h2>
 
-<p>密封能挡水，却也把热闷在里面。灌封的 IP67 单元只能通过外壳散热，所以在高温、密封的空间里应按额定负载的 70-80% 来选型，装在通风处，并且要接受 IP67 产品线止步于 400W、而带通风的 IP65 产品线可达 600W 这一点。这是物理规律，不是推销。</p>
+<p>密封能挡水，却也把热闷在里面。灌封的 IP67 单元只能通过外壳散热，所以在高温、密封的空间里应按额定负载的 70-80% 来选型，装在通风处，并且要接受 IP67 产品线止步于 400W、而带通风的 IP43 产品线可达 600W 这一点。这是物理规律，不是推销。</p>
 
 <div class="highlight">
-<strong>高温是无声的杀手：</strong> 每超出额定温度 10&deg;C，电容寿命大约减半。一台在密封坑里被烤着的 400W IP67 驱动，会比一台选型正确、装在阴凉通风处的 IP65 单元坏得更快。要让等级匹配环境温度，而不只是匹配瓦数。
+<strong>高温是无声的杀手：</strong> 每超出额定温度 10&deg;C，电容寿命大约减半。一台在密封坑里被烤着的 400W IP67 驱动，会比一台选型正确、装在阴凉通风处的 IP43 单元坏得更快。要让等级匹配环境温度，而不只是匹配瓦数。
 </div>
 
 <h2>第 4 步：是否调光或暴露于浪涌？</h2>
@@ -928,9 +930,9 @@ BLOG_BODY['zh']['blog-13'] = """<main class="article">
 
 <h2>一行决策</h2>
 
-<p><strong>干燥 &rarr; 室内。有雨但无积水 &rarr; IP65。积水、沿海或需冲洗 &rarr; IP67。户外超过 400W &rarr; 有遮挡的带通风 IP65。</strong></p>
+<p><strong>干燥 &rarr; 室内。有雨但无积水 &rarr; IP43。积水、沿海或需冲洗 &rarr; IP67。户外超过 400W &rarr; 有遮挡的带通风 IP43。</strong></p>
 
-<p>发来安装位置的照片，再加上负载瓦数和线路长度。我们会如实告诉你该买哪条产品线——包括在更便宜的 IP65 才是正确答案的时候。</p>
+<p>发来安装位置的照片，再加上负载瓦数和线路长度。我们会如实告诉你该买哪条产品线——包括在更便宜的 IP43 才是正确答案的时候。</p>
 
 <div class="cta-box">
 <h3>不确定你的现场需要哪个等级？</h3>
@@ -938,12 +940,12 @@ BLOG_BODY['zh']['blog-13'] = """<main class="article">
 <a href="/#inquiry" class="btn">获取等级建议</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">带主动 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">带非 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技术指南</span><span class="rel-title">IP67 还是 IP65：你需要哪种防水 LED 驱动？</span></a><a class="rel-card" href="/blog-12/"><span class="rel-cat">技术指南</span><span class="rel-title">LED 驱动的浪涌防护：雷电与瞬变</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP65、IP67、IP68 对比</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">技术指南</span><span class="rel-title">LED 电源功率怎么选：瓦数与余量</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">技术指南</span><span class="rel-title">IP67 还是 IP43：你需要哪种防水 LED 驱动？</span></a><a class="rel-card" href="/blog-12/"><span class="rel-cat">技术指南</span><span class="rel-title">LED 驱动的浪涌防护：雷电与瞬变</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">技术指南</span><span class="rel-title">IP20、IP43、IP67、IP68 对比</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">技术指南</span><span class="rel-title">LED 电源功率怎么选：瓦数与余量</span></a>
   </div>
 </section>
 
@@ -1013,7 +1015,7 @@ BLOG_BODY['zh']['blog-14'] = """<main class="article">
 <a href="/#inquiry" class="btn">核算我的线径</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 50-400W</span><span class="pc-desc">带主动 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">适用于灯带、模组与标识的紧凑型 12V/24V 单元。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动电源 6-1000W</span><span class="pc-desc">带非 PFC 的恒压驱动，适用于吊灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动电源 10-400W</span><span class="pc-desc">全灌封、盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动电源 100-600W</span><span class="pc-desc">带通风口金属外壳，适用于标识与半户外安装。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>
@@ -1082,7 +1084,7 @@ BLOG_BODY['zh']['blog-15'] = """<main class="article">
 
 <h2>防水驱动并不“防火热的账”</h2>
 
-<p>IP67 机型全灌封，能挡水——但灌封同样会困住热。所以同样功率下，<a href="/products/ip67/">防水驱动</a>的降额起点常常比开架式<a href="/products/indoor/">室内驱动</a>更低（或从更小的基数降额）。炎热日照气候下的室外安装需要更多余量而非更少。<a href="/products/ip65/">IP65 防雨系列</a>同理：它会“呼吸”所以更凉，但不适合整体浸没。</p>
+<p>IP67 机型全灌封，能挡水——但灌封同样会困住热。所以同样功率下，<a href="/products/ip67/">防水驱动</a>的降额起点常常比开架式<a href="/products/indoor/">室内驱动</a>更低（或从更小的基数降额）。炎热日照气候下的室外安装需要更多余量而非更少。<a href="/products/ip43/">IP43 防雨系列</a>同理：它会“呼吸”所以更凉，但不适合整体浸没。</p>
 
 <h2>为高温或密闭场所选型</h2>
 
@@ -1096,7 +1098,7 @@ BLOG_BODY['zh']['blog-15'] = """<main class="article">
 <a href="/#inquiry" class="btn">获取降额选型建议</a>
 </div>
 
-<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">12V/24V 紧凑机型，用于灯带、模组与招牌。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动 50-400W</span><span class="pc-desc">恒压输出、内置主动 PFC，用于吸顶灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动 10-400W</span><span class="pc-desc">全灌封、通过盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 防雨驱动 100-600W</span><span class="pc-desc">带通风的金属外壳，用于招牌与半室外安装。</span></a></div></section>
+<section class="product-crosslink" aria-label="相关产品"><h2 class="related-h">了解 CHUGAO 产品</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED 适配器 5-200W</span><span class="pc-desc">12V/24V 紧凑机型，用于灯带、模组与招牌。</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">室内 LED 驱动 6-1000W</span><span class="pc-desc">恒压输出、内置非 PFC，用于吸顶灯与面板灯。</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 防水驱动 10-400W</span><span class="pc-desc">全灌封、通过盐雾测试，适用于潮湿与沿海场所。</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 防雨驱动 100-600W</span><span class="pc-desc">带通风的金属外壳，用于招牌与半室外安装。</span></a></div></section>
 
 <section class="related" aria-label="相关文章">
   <h2 class="related-h">更多现场笔记</h2>

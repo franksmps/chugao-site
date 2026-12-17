@@ -121,7 +121,7 @@ CRUMB_HOME = {'en':'Home','zh':'首页','es':'Inicio','fr':'Accueil','de':'Start
 # Content is English-only until T keys are translated, but fanning out keeps the
 # language switcher links valid (no 404) across the whole site.
 LOCALIZED = {'index', 'about', 'certs', 'faq', 'privacy',
-             'products/adapters', 'products/indoor', 'products/ip65', 'products/ip67',
+             'products/adapters', 'products/indoor', 'products/ip43', 'products/ip67',
              # Individual SKU spec pages (first 16 hero models) -- fan out so the
              # language switcher stays valid and long-tail model queries index.
              'products/cgm-12w', 'products/cgm-24w', 'products/cgm-36w', 'products/cgm-60w',
@@ -1271,7 +1271,7 @@ def build_page(rel_html, T, META):
                          "url": _base + _p + '/'}
                         for _i, (_n, _p) in enumerate(zip(
                             _lines, ['/products/adapters', '/products/indoor',
-                                     '/products/ip67', '/products/ip65']))
+                                     '/products/ip67', '/products/ip43']))
                     ],
                 }, 'jsonld-itemlist')
 

@@ -94,19 +94,19 @@ BLOG_META = {
     },
     'blog-2': {
         'es': {
-            'title': "IP20 frente a IP65, IP67 e IP68 | Notas de Campo CHUGAO",
+            'title': "IP20 frente a IP43, IP67 e IP68 | Notas de Campo CHUGAO",
             'desc': "Grado IP explicado para fuentes LED: qué significan los números, dónde se usa cada grado y cómo elegir el adecuado para su proyecto.",
         },
         'zh': {
-            'title': "IP20、IP65、IP67、IP68 怎么选",
-            'desc': "IP 等级的两个数字各代表什么？IP20、IP65、IP67、IP68 分别能防什么、在哪些环境下会失效，以及室内、户外、地埋、潮湿等场景该如何对号入座。",
+            'title': "IP20、IP43、IP67、IP68 怎么选",
+            'desc': "IP 等级的两个数字各代表什么？IP20、IP43、IP67、IP68 分别能防什么、在哪些环境下会失效，以及室内、户外、地埋、潮湿等场景该如何对号入座。",
         },
         'pt': {
             'title': "IP20 vs IP65 vs IP67 vs IP68 | Notas de Campo CHUGAO",
             'desc': "Nível IP explicado para fontes LED: o que significam os números, onde cada nível é usado e como escolher o certo para o seu projeto.",
         },
         'ru': {
-            'title': "IP20 против IP65, IP67 и IP68 | Полевые заметки CHUGAO",
+            'title': "IP20 против IP43, IP67 и IP68 | Полевые заметки CHUGAO",
             'desc': "Что означает степень IP для блоков питания LED: о чём говорят цифры, где применяется каждая степень и как выбрать подходящую для вашего проекта.",
         },
         'fr': {
@@ -118,16 +118,16 @@ BLOG_META = {
             'desc': "IP-Schutzart erklärt für LED-Netzteile: was die Zahlen bedeuten, wo jede Schutzart eingesetzt wird und wie Sie die richtige für Ihr Projekt auswählen.",
         },
         'ar': {
-            'title': "IP20 مقابل IP65 وIP67 وIP68 | ملاحظات ميدانية CHUGAO",
+            'title': "IP20 مقابل IP43 وIP67 وIP68 | ملاحظات ميدانية CHUGAO",
             'desc': "شرح درجة IP لمزوّدات طاقة LED: ماذا تعني الأرقام، وأين تُستخدم كل درجة، وكيف تختار المناسب لمشروعك.",
         },
         'ja': {
-            'title': "IP20・IP65・IP67・IP68 の違い | CHUGAO 現場ノート",
-            'desc': "LED ドライバーの IP 等級解説：数字の意味、IP20・IP65・IP67・IP68 それぞれが守れる範囲と限界、屋内・屋外・埋設・湿潤など用途別の正しい選び方。",
+            'title': "IP20・IP43・IP67・IP68 の違い | CHUGAO 現場ノート",
+            'desc': "LED ドライバーの IP 等級解説：数字の意味、IP20・IP43・IP67・IP68 それぞれが守れる範囲と限界、屋内・屋外・埋設・湿潤など用途別の正しい選び方。",
         },
         'ko': {
-            'title': "IP20·IP65·IP67·IP68 비교 | CHUGAO 현장 노트",
-            'desc': "LED 구동장치의 IP 등급 설명: 숫자의 의미, IP20·IP65·IP67·IP68이 각각 보호하는 범위와 한계, 실내·옥외·매립·습윤 등 용도별 올바른 선택법.",
+            'title': "IP20·IP43·IP67·IP68 비교 | CHUGAO 현장 노트",
+            'desc': "LED 구동장치의 IP 등급 설명: 숫자의 의미, IP20·IP43·IP67·IP68이 각각 보호하는 범위와 한계, 실내·옥외·매립·습윤 등 용도별 올바른 선택법.",
         },
         'it': {
             'title': "IP20 vs IP65 vs IP67 vs IP68 | Note dal Campo CHUGAO",
@@ -262,43 +262,43 @@ BLOG_META = {
     },
     'blog-6': {
         'es': {
-            'title': "IP67 frente a IP65: qué driver LED necesita | CHUGAO",
+            'title': "IP67 frente a IP43: qué driver LED necesita | CHUGAO",
             'desc': "Qué protege realmente cada grado IP, dónde falla cada uno y cómo elegir la fuente LED impermeable adecuada según instalación, coste y calor.",
         },
         'zh': {
-            'title': "IP67 还是 IP65：你需要哪种防水 LED 驱动",
-            'desc': "IP67 与 IP65 分别真正防什么、各自在什么情况下会失效，以及如何按安装环境、成本与散热，为户外与潮湿场景选对防水 LED 驱动。",
+            'title': "IP67 还是 IP43：你需要哪种防水 LED 驱动",
+            'desc': "IP67 与 IP43 分别真正防什么、各自在什么情况下会失效，以及如何按安装环境、成本与散热，为户外与潮湿场景选对防水 LED 驱动。",
         },
         'pt': {
-            'title': "IP67 vs IP65: qual driver LED impermeável precisa | CHUGAO",
+            'title': "IP67 vs IP43: qual driver LED impermeável precisa | CHUGAO",
             'desc': "O que cada grau IP realmente protege, onde cada um falha e como escolher a fonte LED impermeável certa para a sua instalação, custo e calor.",
         },
         'ru': {
-            'title': "IP67 против IP65: какой драйвер LED выбрать | CHUGAO",
+            'title': "IP67 против IP43: какой драйвер LED выбрать | CHUGAO",
             'desc': "Что реально защищает каждая степень IP, где каждый вариант подводит и как выбрать влагозащищённый блок питания LED для вашего объекта.",
         },
         'fr': {
-            'title': "IP67 vs IP65 : quel driver LED étanche choisir | CHUGAO",
+            'title': "IP67 vs IP43 : quel driver LED étanche choisir | CHUGAO",
             'desc': "Ce que protège réellement chaque indice IP, où chacun échoue et comment choisir la bonne alimentation LED étanche selon l'installation et la chaleur.",
         },
         'de': {
-            'title': "IP67 vs IP65: Welchen LED-Treiber brauchen Sie? | CHUGAO",
+            'title': "IP67 vs IP43: Welchen LED-Treiber brauchen Sie? | CHUGAO",
             'desc': "Was jede IP-Schutzart wirklich schützt, wo sie versagt und wie Sie das passende wasserdichte LED-Netzteil für Ihre Installation auswählen.",
         },
         'ar': {
-            'title': "IP67 مقابل IP65: أي مشغل LED مقاوم للماء تحتاج؟ | CHUGAO",
+            'title': "IP67 مقابل IP43: أي مشغل LED مقاوم للماء تحتاج؟ | CHUGAO",
             'desc': "ماذا تحمي كل درجة IP فعليًا، وأين يفشل كل منها، وكيف تختار مزوّد طاقة LED مقاومًا للماء يناسب تركيبك وحرارته.",
         },
         'ja': {
-            'title': "IP67 か IP65 か：どちらの LED ドライバーが必要？ | CHUGAO",
-            'desc': "IP67 と IP65 が本当に守るもの、それぞれが破綻する場面、設置環境・コスト・放熱を踏まえた防水 LED 電源の選び方を解説します。",
+            'title': "IP67 か IP43 か：どちらの LED ドライバーが必要？ | CHUGAO",
+            'desc': "IP67 と IP43 が本当に守るもの、それぞれが破綻する場面、設置環境・コスト・放熱を踏まえた防水 LED 電源の選び方を解説します。",
         },
         'ko': {
-            'title': "IP67 vs IP65: 어떤 LED 구동장치가 필요한가 | CHUGAO",
-            'desc': "IP67과 IP65가 실제로 보호하는 것, 각각이 한계에 부딪히는 상황, 설치 환경·비용·발열을 고려한 방수 LED 전원 선택법을 설명합니다.",
+            'title': "IP67 vs IP43: 어떤 LED 구동장치가 필요한가 | CHUGAO",
+            'desc': "IP67과 IP43가 실제로 보호하는 것, 각각이 한계에 부딪히는 상황, 설치 환경·비용·발열을 고려한 방수 LED 전원 선택법을 설명합니다.",
         },
         'it': {
-            'title': "IP67 vs IP65: quale driver LED ti serve | CHUGAO",
+            'title': "IP67 vs IP43: quale driver LED ti serve | CHUGAO",
             'desc': "Cosa protegge davvero ogni classe IP, dove ciascuna cede e come scegliere l'alimentatore impermeabile giusto per la tua installazione.",
         },
     },
@@ -411,16 +411,16 @@ BLOG_META = {
         'it': {'title': "Dimming dei driver LED spiegato: 0-10V, PWM, DALI e TRIAC", 'desc': "Cosa fa ogni standard (0-10V, PWM, DALI, TRIAC), quale specificare e perché driver e dimmer devono combaciare."},
     },
     'blog-11': {
-        'zh': {'title': "功率因数校正与无频闪 LED 驱动", 'desc': "功率因数、纹波与频闪意味着什么，哪些应用对无频闪不可妥协，以及如何在 datasheet 中读出判断无频闪（flicker-free）的关键数字。"},
-        'es': {'title': "Corrección de factor de potencia y drivers LED sin parpadeo", 'desc': "Qué significan PF y el rizado, dónde lo sin parpadeo es innegociable y cómo leer la ficha técnica."},
-        'pt': {'title': "Fator de potência e drivers LED sem cintilação", 'desc': "O que significam PF e o ripple, onde o sem cintilação é inegociável e como ler a ficha técnica."},
-        'ru': {'title': "Коррекция коэффициента мощности и драйверы LED без мерцания", 'desc': "Что означают PF и пульсации, где бесмерцание обязательно и как читать datasheet."},
-        'fr': {'title': "Correction du facteur de puissance et drivers LED sans scintillement", 'desc': "Ce que signifient PF et l'ondulation, où le sans scintillement est non négociable et comment lire la fiche."},
-        'de': {'title': "Leistungsfaktor-Korrektur und flimmerfreie LED-Treiber", 'desc': "Was PF und Welligkeit bedeuten, wo flimmerfrei nicht verhandelbar ist und wie Sie das Datenblatt lesen."},
-        'ar': {'title': "تصحيح معامل القدرة ومشغلات LED خالية من الوميض", 'desc': "ماذا يعني PF والتموج، وأين لا يمكن الاستغناء عن الخالي من الوميض، وكيف تقرأ ورقة البيانات."},
-        'ja': {'title': "力率補正と無点滅（フリッカーフリー）LED ドライバー", 'desc': "力率（PF）とリップルが意味するもの、撮影・小売・オフィスなど無点滅（フリッカーフリー）が必須となる現場、データシートで見るべき数値の読み方。"},
-        'ko': {'title': "역률 보정과 플리커 프리 LED 구동장치", 'desc': "역률(PF)과 리플이 의미하는 것, 촬영·소매·사무실 등 플리커 프리가 필수인 현장, 데이터시트에서 확인해야 할 핵심 수치를 읽는 방법을 다룹니다."},
-        'it': {'title': "Fattore di potenza e driver LED senza flicker", 'desc': "Cosa significano PF e ripple, dove il senza flicker è non negoziabile e come leggere la scheda tecnica."},
+        'zh': {'title': "非 PFC LED 驱动电源：适用场景与选型检查", 'desc': "CHUGAO 大多数驱动是非 PFC 设计。非 PFC 驱动适合哪里、成本与体积取舍，以及下单前对 PF、纹波和谐波的检查。"},
+        'es': {'title': "Drivers LED sin PFC: dónde encajan y qué comprobar", 'desc': "La mayoría de los drivers CHUGAO son diseños sin PFC. Dónde encajan, los compromisos de coste y tamaño, y qué comprobar en PF, rizado y armónicos antes de pedir."},
+        'pt': {'title': "Drivers LED sem PFC: onde se encaixam e o que verificar", 'desc': "A maioria dos drivers CHUGAO são projetos sem PFC. Onde se encaixam, os compromissos de custo e tamanho, e o que verificar em PF, ripple e harmônicos antes de encomendar."},
+        'ru': {'title': "LED-драйверы без PFC: где они уместны и что проверить", 'desc': "Большинство драйверов CHUGAO — конструкции без PFC. Где они уместны, компромиссы цены и размера, и что проверить по PF, пульсациям и гармоникам перед заказом."},
+        'fr': {'title': "Drivers LED sans PFC : où ils conviennent et quoi vérifier", 'desc': "La plupart des drivers CHUGAO sont des conceptions sans PFC. Où ils conviennent, les compromis de coût et de taille, et quoi vérifier sur PF, ondulation et harmoniques avant de commander."},
+        'de': {'title': "LED-Treiber ohne PFC: Wo sie passen und was zu prüfen ist", 'desc': "Die meisten CHUGAO-Treiber sind Ausführungen ohne PFC. Wo sie passen, die Kosten- und Größenkompromisse und was bei PF, Restwelligkeit und Oberschwingungen vor der Bestellung zu prüfen ist."},
+        'ar': {'title': "مشغلات LED بدون PFC: أين تناسب وما الذي يجب التحقق منه", 'desc': "معظم مشغلات CHUGAO تصاميم بدون PFC. أين تناسب، وتنازلات التكلفة والحجم، وما يجب التحقق منه في PF والتموج والتوافقيات قبل الطلب."},
+        'ja': {'title': "非PFC LEDドライバー：適する場面と確認事項", 'desc': "CHUGAOドライバーの大半は非PFC設計です。適する場面、コストとサイズのトレードオフ、注文前にPF・リップル・高調波で確認すべきこと。"},
+        'ko': {'title': "비PFC LED 드라이버: 적합한 현장과 확인 사항", 'desc': "CHUGAO 드라이버 대부분은 비PFC 설계입니다. 적합한 곳, 비용과 크기의 트레이드오프, 주문 전에 PF·리플·고조파에서 확인할 것."},
+        'it': {'title': "Driver LED senza PFC: dove si adattano e cosa verificare", 'desc': "La maggior parte dei driver CHUGAO sono progetti senza PFC. Dove si adattano, i compromessi di costo e dimensione, e cosa verificare su PF, ripple e armoniche prima di ordinare."},
     },
     'blog-12': {
         'zh': {'title': "LED 驱动浪涌防护：雷击与瞬变", 'desc': "浪涌从何而来、共模与差模两层防护分别是什么，以及雷区、潮湿或长距离布线现场该如何选型，确保 LED 驱动在雷击与瞬变下存活。"},

@@ -70,9 +70,9 @@
   "img": "product-indoor.jpg"
  },
  "blog-11": {
-  "og": "Power Factor Correction & Flicker-Free LED Drivers",
-  "h1": "Power Factor Correction & Flicker-Free LED Drivers",
-  "desc": "Power factor correction and flicker-free LED drivers: what PF and ripple mean, where flicker-free is non-negotiable, and how to read the datasheet.",
+  "og": "Non-PFC LED Drivers: Where They Fit and What to Check",
+  "h1": "Non-PFC LED Drivers: Where They Fit and What to Check",
+  "desc": "Most CHUGAO drivers are non-PFC designs. Where non-PFC LED drivers fit, the cost and size trade-offs, and what to check on PF, ripple and harmonics before you order.",
   "date": "2026-09-20",
   "img": "product-indoor.jpg"
  },

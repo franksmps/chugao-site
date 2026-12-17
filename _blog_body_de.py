@@ -2,15 +2,15 @@ BLOG_BODY['de'] = {}
 BLOG_BODY['de']['blog-6'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; Zurück zu den Field Notes</a>
 
-<h1>IP67 vs IP65 LED-Treiber: Welche Schutzart benötigen Sie?</h1>
+<h1>IP67 vs IP43 LED-Treiber: Welche Schutzart benötigen Sie?</h1>
 <div class="meta">Technischer Leitfaden &middot; Juni 2026 &middot; 9 Min. Lesezeit</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="IP67 wasserdichter LED-Treiber neben einem IP65 spritzwassergeschützten Treiber" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-waterproof.avif"><source type="image/webp" srcset="/images/product-waterproof.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-waterproof.jpg" alt="IP67 wasserdichter LED-Treiber neben einem IP43 spritzwassergeschützten Treiber" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>"Wasserdicht" ist keine einzelne Spezifikation — es ist ein Testergebnis. Ein IP65- und ein IP67-Treiber sehen auf dem Datenblatt fast identisch aus, überstehen aber völlig unterschiedliche Einsätze, und die falsche Wahl ist die häufigste Ursache für frühe Ausfälle im Außenbereich, die wir vor Ort sehen.</p>
+<p>"Wasserdicht" ist keine einzelne Spezifikation — es ist ein Testergebnis. Ein IP43- und ein IP67-Treiber sehen auf dem Datenblatt fast identisch aus, überstehen aber völlig unterschiedliche Einsätze, und die falsche Wahl ist die häufigste Ursache für frühe Ausfälle im Außenbereich, die wir vor Ort sehen.</p>
 
 <p>Dieser Leitfaden erklärt, wogegen jede Schutzart tatsächlich schützt, wo ihre Grenzen liegen, und wie Sie entscheiden — ohne für Schutz zu bezahlen, den Sie nicht brauchen.</p>
 
@@ -21,19 +21,19 @@ BLOG_BODY['de']['blog-6'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Code</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Test, den er bestehen muss</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Was er übersteht</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">6,3 mm Wasserstrahl aus beliebiger Richtung, 3 Minuten</td><td style="padding:10px 14px;border:1px solid var(--b)">Regen, Spritzwasser, Abspritzen aus der Entfernung, Staub</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">6,3 mm Wasserstrahl aus beliebiger Richtung, 3 Minuten</td><td style="padding:10px 14px;border:1px solid var(--b)">Regen, Spritzwasser, Abspritzen aus der Entfernung, Staub</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Eintauchen in 1 m Wasser für 30 Minuten</td><td style="padding:10px 14px;border:1px solid var(--b)">Vorübergehende Überflutung, stehendes Wasser, Reinigung mit Wasser, Salznebel</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Dauerhaftes Eintauchen, Tauchtiefe mit dem Hersteller vereinbart</td><td style="padding:10px 14px;border:1px solid var(--b)">Brunnen, Pools, Erdwasserschächte</td></tr>
 </tbody>
 </table>
 
 <div class="highlight">
-<strong>Wichtig:</strong> IP67 ersetzt nicht IP65. Ein Treiber kann das Eintauch-Test (IP67) bestehen und trotzdem nur mit "5" gegen Strahlwasser bewertet sein, wenn der Hersteller ihn so geprüft hat. Deshalb ist die wasserdichte Baureihe von CHUGAO als <strong>IP67 / IP68</strong> gekennzeichnet und zusätzlich strahlwassergprüft — fragen Sie Ihren Lieferanten, welche Tests tatsächlich durchgeführt wurden, nicht nur welche Zahl aufgedruckt ist.
+<strong>Wichtig:</strong> IP67 ersetzt nicht IP43. Ein Treiber kann das Eintauch-Test (IP67) bestehen und trotzdem nur mit "5" gegen Strahlwasser bewertet sein, wenn der Hersteller ihn so geprüft hat. Deshalb ist die wasserdichte Baureihe von CHUGAO als <strong>IP67 / IP68</strong> gekennzeichnet und zusätzlich strahlwassergprüft — fragen Sie Ihren Lieferanten, welche Tests tatsächlich durchgeführt wurden, nicht nur welche Zahl aufgedruckt ist.
 </div>
 
-<h2>Wann IP65 die richtige Wahl ist</h2>
+<h2>Wann IP43 die richtige Wahl ist</h2>
 
-<p>IP65 ist die wirtschaftliche Wahl, sobald der Treiber der Witterung ausgesetzt ist, aber nie im Wasser steht:</p>
+<p>IP43 ist die wirtschaftliche Wahl, sobald der Treiber der Witterung ausgesetzt ist, aber nie im Wasser steht:</p>
 
 <ul>
 <li><strong>Beschilderung und Buchstabenkanäle</strong> — der Treiber sitzt in einer versiegelten Schilderbox.</li>
@@ -42,7 +42,7 @@ BLOG_BODY['de']['blog-6'] = """<main class="article">
 <li><strong>Hohe Leistung, 100–600 W</strong> — das belüftete Metallgehäuse führt die Wärme viel besser ab als eine vergossene, versiegelte Einheit, weshalb diese Baureihe bis 600 W reicht.</li>
 </ul>
 
-<p>Wenn Ihre Installation eine der obigen ist, kosten unsere <a href="/products/ip65/">IP65 spritzwassergeschützten Treiber</a> weniger und laufen kühler als ein vergossenes Äquivalent. Für IP67 hier zu bezahlen bringt Ihnen nichts außer einem heißeren Treiber.</p>
+<p>Wenn Ihre Installation eine der obigen ist, kosten unsere <a href="/products/ip43/">IP43 spritzwassergeschützten Treiber</a> weniger und laufen kühler als ein vergossenes Äquivalent. Für IP67 hier zu bezahlen bringt Ihnen nichts außer einem heißeren Treiber.</p>
 
 <h2>Wann Sie auf IP67 umsteigen müssen</h2>
 
@@ -58,12 +58,12 @@ BLOG_BODY['de']['blog-6'] = """<main class="article">
 
 <h2>Der Kompromiss, den kein Datenblatt nennt</h2>
 
-<p>Die Abdichtung hält Wasser draußen, aber auch Wärme drinnen. Eine voll vergossene IP67-Einheit gibt Wärme nur über ihr Gehäuse ab und läuft daher bei gleicher Last heißer als ein belüftetes IP65-Gehäuse. Praktische Folgen:</p>
+<p>Die Abdichtung hält Wasser draußen, aber auch Wärme drinnen. Eine voll vergossene IP67-Einheit gibt Wärme nur über ihr Gehäuse ab und läuft daher bei gleicher Last heißer als ein belüftetes IP43-Gehäuse. Praktische Folgen:</p>
 
 <ol>
 <li><strong>Lassen Sie mehr Spielraum.</strong> Dimensionieren Sie einen IP67-Treiber mit 70–80 % der Nennlast statt 80–90 %, wenn die Einheit in einem heißen, versiegelten Raum steht.</li>
 <li><strong>Montieren Sie ihn in Luft, nicht eingegraben.</strong> Ein vergossener Treiber in einer versiegelten Grube ohne Luftstrom wird unabhängig von seinem IP-Code verkochen.</li>
-<li><strong>Rechnen Sie mit einer geringeren Obergrenze.</strong> Deshalb endet die CHUGAO IP67-Baureihe bei 400 W, während die belüftete IP65-Baureihe bis 600 W reicht — Physik, keine Marketingentscheidung.</li>
+<li><strong>Rechnen Sie mit einer geringeren Obergrenze.</strong> Deshalb endet die CHUGAO IP67-Baureihe bei 400 W, während die belüftete IP43-Baureihe bis 600 W reicht — Physik, keine Marketingentscheidung.</li>
 </ol>
 
 <h2>Wofür Sie tatsächlich bezahlen</h2>
@@ -73,21 +73,21 @@ BLOG_BODY['de']['blog-6'] = """<main class="article">
 <h2>Vier Fragen, die es entscheiden</h2>
 
 <ol>
-<li><strong>Kann sich am Standort des Treibers Wasser sammeln?</strong> Ja &rarr; IP67. Nein &rarr; IP65 genügt.</li>
+<li><strong>Kann sich am Standort des Treibers Wasser sammeln?</strong> Ja &rarr; IP67. Nein &rarr; IP43 genügt.</li>
 <li><strong>Liegt er an der Küste oder wird er abgespritzt?</strong> Ja &rarr; IP67 mit Salznebeltest.</li>
-<li><strong>Benötigen Sie mehr als 400 W?</strong> Ja &rarr; die belüftete IP65-Baureihe, überdacht montiert.</li>
-<li><strong>Befindet sich der Treiber in einer versiegelten Leuchte oder Schilderbox?</strong> Ja &rarr; IP65 genügt und läuft kühler.</li>
+<li><strong>Benötigen Sie mehr als 400 W?</strong> Ja &rarr; die belüftete IP43-Baureihe, überdacht montiert.</li>
+<li><strong>Befindet sich der Treiber in einer versiegelten Leuchte oder Schilderbox?</strong> Ja &rarr; IP43 genügt und läuft kühler.</li>
 </ol>
 
-<p>Noch unentschlossen? Schicken Sie uns ein Foto des Installationsorts und der Last. Wir sagen Ihnen ehrlich, welche Baureihe Sie kaufen sollten — auch wenn die günstigere IP65 die richtige Antwort ist. Jede von uns versandte Einheit, in beiden Baureihen, ist CE- und RoHS-zertifiziert, durchläuft vor dem Verpacken einen 48-stündigen Volllast-Burn-in und hat 3 Jahre Garantie, mit einer Mindestbestellmenge von 50 Stück und OEM/ODM-Optionen.</p>
+<p>Noch unentschlossen? Schicken Sie uns ein Foto des Installationsorts und der Last. Wir sagen Ihnen ehrlich, welche Baureihe Sie kaufen sollten — auch wenn die günstigere IP43 die richtige Antwort ist. Jede von uns versandte Einheit, in beiden Baureihen, ist CE- und RoHS-zertifiziert, durchläuft vor dem Verpacken einen 48-stündigen Volllast-Burn-in und hat 3 Jahre Garantie, mit einer Mindestbestellmenge von 50 Stück und OEM/ODM-Optionen.</p>
 
 <div class="cta-box">
 <h3>Noch unsicher, welche Schutzart Ihre Anlage benötigt?</h3>
-<p>Senden Sie ein Foto des Installationsorts plus Ihrer Last in Watt. Wir sagen Ihnen, welche Baureihe Sie kaufen sollen — auch wenn die günstigere IP65 die richtige Antwort ist.</p>
+<p>Senden Sie ein Foto des Installationsorts plus Ihrer Last in Watt. Wir sagen Ihnen, welche Baureihe Sie kaufen sollen — auch wenn die günstigere IP43 die richtige Antwort ist.</p>
 <a href="/#inquiry" class="btn">Eine Schutzart-Empfehlung erhalten</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5–200 W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50–400 W</span><span class="pc-desc">Konstantspannung mit aktiver PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 wasserdichte Treiber 10–400 W</span><span class="pc-desc">Voll vergossen, salznebelgeprüft für feuchte und küstennahe Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 spritzwassergeschützte Treiber 100–600 W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und halboffene Installationen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5–200 W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50–400 W</span><span class="pc-desc">Konstantspannung mit ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 wasserdichte Treiber 10–400 W</span><span class="pc-desc">Voll vergossen, salznebelgeprüft für feuchte und küstennahe Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 spritzwassergeschützte Treiber 100–600 W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und halboffene Installationen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Weitere aus dem Feld</h2>
@@ -96,7 +96,7 @@ BLOG_BODY['de']['blog-6'] = """<main class="article">
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-5/" rel="prev"><span class="pn-lab">Vorheriger Beitrag</span><span class="pn-t">IP67 vs IP65 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="pn-next" href="/blog-7/" rel="next"><span class="pn-lab">Nächster Beitrag</span><span class="pn-t">12V vs 24V LED-Netzteil: So wählen Sie richtig</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-5/" rel="prev"><span class="pn-lab">Vorheriger Beitrag</span><span class="pn-t">IP67 vs IP43 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="pn-next" href="/blog-7/" rel="next"><span class="pn-lab">Nächster Beitrag</span><span class="pn-t">12V vs 24V LED-Netzteil: So wählen Sie richtig</span></a></nav>
 </main>"""
 
 BLOG_BODY['de']['blog-7'] = """<main class="article">
@@ -180,16 +180,16 @@ BLOG_BODY['de']['blog-7'] = """<main class="article">
 <a href="/#inquiry" class="btn">Eine Spannungsempfehlung erhalten</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5–200 W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50–400 W</span><span class="pc-desc">Konstantspannung mit aktiver PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 wasserdichte Treiber 10–400 W</span><span class="pc-desc">Voll vergossen, salznebelgeprüft für feuchte und küstennahe Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 spritzwassergeschützte Treiber 100–600 W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und halboffene Installationen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5–200 W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50–400 W</span><span class="pc-desc">Konstantspannung mit ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 wasserdichte Treiber 10–400 W</span><span class="pc-desc">Voll vergossen, salznebelgeprüft für feuchte und küstennahe Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 spritzwassergeschützte Treiber 100–600 W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und halboffene Installationen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Weitere aus dem Feld</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-Technologie</span><span class="rel-title">Wählen Sie das richtige LED-Netzteil in 3 Schritten</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP67 vs IP65 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">So dimensionieren Sie ein LED-Netzteil: Watt, Marge & Einschaltstrom</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-Technologie</span><span class="rel-title">Wählen Sie das richtige LED-Netzteil in 3 Schritten</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP67 vs IP43 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="rel-card" href="/blog-8/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">So dimensionieren Sie ein LED-Netzteil: Watt, Marge & Einschaltstrom</span></a><a class="rel-card" href="/blog-2/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">Vorheriger Beitrag</span><span class="pn-t">IP67 vs IP65 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">Nächster Beitrag</span><span class="pn-t">So dimensionieren Sie ein LED-Netzteil: Watt, Marge & Einschaltstrom</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-6/" rel="prev"><span class="pn-lab">Vorheriger Beitrag</span><span class="pn-t">IP67 vs IP43 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="pn-next" href="/blog-8/" rel="next"><span class="pn-lab">Nächster Beitrag</span><span class="pn-t">So dimensionieren Sie ein LED-Netzteil: Watt, Marge & Einschaltstrom</span></a></nav>
 </main>"""
 
 BLOG_BODY['de']['blog-8'] = """<main class="article">
@@ -253,7 +253,7 @@ BLOG_BODY['de']['blog-8'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Offene Innenraumdecke</td><td style="padding:10px 14px;border:1px solid var(--b)">25–35&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Die Standard-20%-Marge genügt</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Versiegelter Deckenraum</td><td style="padding:10px 14px;border:1px solid var(--b)">45–55&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Fügen Sie 30–40 % Marge hinzu oder verlegen Sie den Treiber in offene Luft</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Im Freien in direkter Sonne</td><td style="padding:10px 14px;border:1px solid var(--b)">50–65&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Beschatten Sie das Gerät, oder wählen Sie eine Größe größer und verwenden Sie ein vergossenes <a href="/products/ip67/">IP67</a>-Modell</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">In einer versiegelten Schilderbox</td><td style="padding:10px 14px;border:1px solid var(--b)">45–60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Lüften Sie die Box, oder verwenden Sie ein belüftetes <a href="/products/ip65/">IP65</a>-Gehäuse</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">In einer versiegelten Schilderbox</td><td style="padding:10px 14px;border:1px solid var(--b)">45–60&deg;C</td><td style="padding:10px 14px;border:1px solid var(--b)">Lüften Sie die Box, oder verwenden Sie ein belüftetes <a href="/products/ip43/">IP43</a>-Gehäuse</td></tr>
 </tbody>
 </table>
 
@@ -281,12 +281,12 @@ BLOG_BODY['de']['blog-8'] = """<main class="article">
 <a href="/#inquiry" class="btn">Eine Dimensionierungsprüfung erhalten</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5–200 W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50–400 W</span><span class="pc-desc">Konstantspannung mit aktiver PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 wasserdichte Treiber 10–400 W</span><span class="pc-desc">Voll vergossen, salznebelgeprüft für feuchte und küstennahe Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">IP65 spritzwassergeschützte Treiber 100–600 W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und halboffene Installationen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5–200 W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50–400 W</span><span class="pc-desc">Konstantspannung mit ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">IP67 wasserdichte Treiber 10–400 W</span><span class="pc-desc">Voll vergossen, salznebelgeprüft für feuchte und küstennahe Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">IP43 spritzwassergeschützte Treiber 100–600 W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und halboffene Installationen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Weitere aus dem Feld</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-Technologie</span><span class="rel-title">Wählen Sie das richtige LED-Netzteil in 3 Schritten</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Käuferleitfaden</span><span class="rel-title">12V vs 24V LED-Netzteil: So wählen Sie richtig</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP67 vs IP65 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Technischer Tiefgang</span><span class="rel-title">LED-Treiber-Lebensdauer: MTBF, L70 und wie lange sie wirklich halten</span></a>
+  <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-Technologie</span><span class="rel-title">Wählen Sie das richtige LED-Netzteil in 3 Schritten</span></a><a class="rel-card" href="/blog-7/"><span class="rel-cat">Käuferleitfaden</span><span class="rel-title">12V vs 24V LED-Netzteil: So wählen Sie richtig</span></a><a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP67 vs IP43 LED-Treiber: Welche Schutzart benötigen Sie?</span></a><a class="rel-card" href="/blog-5/"><span class="rel-cat">Technischer Tiefgang</span><span class="rel-title">LED-Treiber-Lebensdauer: MTBF, L70 und wie lange sie wirklich halten</span></a>
   </div>
 </section>
 
@@ -329,7 +329,7 @@ BLOG_BODY['de']['blog-9'] = """<main class="article">
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Gehaltene Größe</td><td style="padding:10px 14px;border:1px solid var(--b)">Spannung (12/24/36/48V)</td><td style="padding:10px 14px;border:1px solid var(--b)">Strom (350-1500mA)</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Speist</td><td style="padding:10px 14px;border:1px solid var(--b)">Streifen, Module, Beschilderung</td><td style="padding:10px 14px;border:1px solid var(--b)">Nackte Hochleistungs-LEDs, Downlights</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Regelung</td><td style="padding:10px 14px;border:1px solid var(--b)">Im LED-Produkt</td><td style="padding:10px 14px;border:1px solid var(--b)">Im Treiber</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">Typische CHUGAO-Reihe</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">Adapter 5-200W</a>, <a href="/products/indoor/">Innen 50-400W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">Innen / IP67 auf Anfrage</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Typische CHUGAO-Reihe</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/adapters/">Adapter 5-200W</a>, <a href="/products/indoor/">Innen 6-1000W</a></td><td style="padding:10px 14px;border:1px solid var(--b)">Innen / IP67 auf Anfrage</td></tr>
 </tbody>
 </table>
 
@@ -356,7 +356,7 @@ BLOG_BODY['de']['blog-9'] = """<main class="article">
 <a href="/#inquiry" class="btn">CV oder CC bestätigen</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">Konstantspannung mit aktivem PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">Konstantspannung ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -403,7 +403,7 @@ BLOG_BODY['de']['blog-10'] = """<main class="article">
 
 <h2>PWM: am sanftesten, ideal für Beschilderung</h2>
 
-<p>PWM dimmt die DC-Ausgangsleistung mit hoher Frequenz. Da der Strompegel nie ändert, gibt es beim Dimmen keine Farbtemperatur-Verschiebung — wichtig für <a href="/products/ip65/">Beschilderung</a> und jede Kamera- oder Sendenumgebung, in der Flimmern inakzeptabel ist. PWM liegt auf der DC-Seite und passt daher zu einem Konstantspannungs-Treiber.</p>
+<p>PWM dimmt die DC-Ausgangsleistung mit hoher Frequenz. Da der Strompegel nie ändert, gibt es beim Dimmen keine Farbtemperatur-Verschiebung — wichtig für <a href="/products/ip43/">Beschilderung</a> und jede Kamera- oder Sendenumgebung, in der Flimmern inakzeptabel ist. PWM liegt auf der DC-Seite und passt daher zu einem Konstantspannungs-Treiber.</p>
 
 <h2>DALI: adressierbare Gebäudesteuerung</h2>
 
@@ -435,86 +435,88 @@ BLOG_BODY['de']['blog-10'] = """<main class="article">
 <a href="/#inquiry" class="btn">Dimming-Typ bestätigen</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">Konstantspannung mit aktivem PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">Konstantspannung ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-11/"><span class="rel-cat">Käuferleitfaden</span><span class="rel-title">Leistungsfaktor-Korrektur und flimmerfreie LED-Treiber</span></a>
+  <a class="rel-card" href="/blog-11/"><span class="rel-cat">Käuferleitfaden</span><span class="rel-title">LED-Treiber ohne PFC: Wo sie passen und was zu prüfen ist</span></a>
   <a class="rel-card" href="/blog-9/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Treiber mit Konstantspannung oder Konstantstrom: Welchen benötigen Sie?</span></a>
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Treiber IP67 oder IP65: Welche Schutzart brauchen Sie?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Treiber IP67 oder IP43: Welche Schutzart brauchen Sie?</span></a>
   <a class="rel-card" href="/blog-1/"><span class="rel-cat">LED-Technologie</span><span class="rel-title">Die richtige LED-Stromversorgung in 3 Schritten wählen</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-9/" rel="prev"><span class="pn-lab">Vorheriger Artikel</span><span class="pn-t">LED-Treiber mit Konstantspannung oder Konstantstrom: Welchen benötigen Sie?</span></a><a class="pn-next" href="/blog-11/" rel="next"><span class="pn-lab">Nächster Artikel</span><span class="pn-t">Leistungsfaktor-Korrektur und flimmerfreie LED-Treiber</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-9/" rel="prev"><span class="pn-lab">Vorheriger Artikel</span><span class="pn-t">LED-Treiber mit Konstantspannung oder Konstantstrom: Welchen benötigen Sie?</span></a><a class="pn-next" href="/blog-11/" rel="next"><span class="pn-lab">Nächster Artikel</span><span class="pn-t">LED-Treiber ohne PFC: Wo sie passen und was zu prüfen ist</span></a></nav>
 </main>"""
 
 
 BLOG_BODY['de']['blog-11'] = """<main class="article">
 <a href="/blog/" class="back-link">&larr; Zurück zu den Feldbriefen</a>
 
-<h1>Leistungsfaktor-Korrektur und flimmerfreie LED-Treiber</h1>
-<div class="meta">Käuferleitfaden &middot; September 2026 &middot; 7 Min. Lesezeit</div>
+<h1>LED-Treiber ohne PFC: Wo sie passen und was zu prüfen ist</h1>
+<div class="meta">Käuferleitfaden &middot; September 2026 &middot; 6 Min. Lesezeit</div>
 
 <div class="hero-img">
-<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Spezifikation von Leistungsfaktor und flimmerfreiem LED-Treiber" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
+<picture><source type="image/avif" srcset="/images/product-indoor.avif"><source type="image/webp" srcset="/images/product-indoor.webp" sizes="(max-width:768px) 100vw, 800px"><img src="/images/product-indoor.jpg" alt="Non-PFC LED driver specification" loading="lazy" style="width:100%;aspect-ratio:4/3"></picture>
 </div>
 
 
-<p>« Leistungsfaktor » und « Flimmern » sind die zwei Kenngrößen, die nie auf der Verkaufsverpackung stehen, aber darüber entscheiden, ob eine Anlage die Prüfung besteht oder den Leuten Kopfschmerzen bereiten. Beides wird auf der Treiberstufe festgelegt — hier also, was ein Käufer wirklich fragen sollte.</p>
+<p>Die meisten LED-Treiber von CHUGAO sind Ausführungen <strong>ohne PFC</strong> — ohne aktive Stufe zur Leistungsfaktorkorrektur. Das ist ein bewusster Kompromiss, kein fehlendes Merkmal, und er passt zu einem großen Teil realer Installationen. Dieser Leitfaden erklärt, wo Treiber ohne PFC passen, was man dafür aufgibt und welche Prüfungen vor der Spezifikation nötig sind.</p>
 
-<h2>Leistungsfaktor: warum die Energieversorger das interessiert</h2>
+<h2>Was ohne PFC in der Praxis bedeutet</h2>
 
-<p>Der Leistungsfaktor (PF) ist das Verhältnis von genutzter Wirkleistung zur gesamten aus dem Netz entnommenen Leistung. Ein billiger Treiber mit PF 0,5 zieht die doppelte Stromstärke, überlastet die Verkabelung und löst in Gewerbegebäuden die Grenzwerte aus. Viele Regionen fordern mittlerweile PF 0,9 oder besser oberhalb von 5W, und die Norm EN 61000-3-2 legt genau deshalb Grenzwerte für Oberschwingungen fest.</p>
+<p>Der Leistungsfaktor (PF) ist das Verhältnis der Wirkleistung, die eine Last nutzt, zur Gesamtleistung, die sie aus dem Netz zieht. Ein Treiber mit aktivem PFC fügt eine Korrekturstufe hinzu, die den PF über den gesamten Lastbereich hoch hält. Ein Treiber ohne PFC lässt diese Stufe weg: weniger Bauteile, kleineres Gehäuse, geringere Kosten — und ein niedrigerer Leistungsfaktor, also mehr Strom für dieselben Watt an den LEDs.</p>
 
 <div class="highlight">
-<strong>Aktiver gegen passiven PFC:</strong> unsere <a href="/products/indoor/">Innen-Treiber</a> nutzen einen <strong>aktiven PFC</strong> und erreichen PF 0,95+ über den gesamten Lastbereich — nicht das passive « Leistungsfaktor-Korrektur »-Etikett, das nur bei Volllast hilft. Bei einer Decke mit 200 Leuchten ist das der Unterschied zwischen einem sauberen Verteiler und einem ausgelösten Schutzschalter.
+<strong>Ehrlich zusammengefasst:</strong> Unsere Linien <a href="/products/indoor/">Indoor-Treiber</a>, <a href="/products/ip67/">wasserdicht IP67</a> und <a href="/products/ip43/">regenfest IP43</a> sind überwiegend Ausführungen ohne PFC. Bestätigen Sie vor der Bestellung die genaue Spezifikation des benötigten Modells mit dem Vertrieb, besonders wenn Ihr Markt eine PF- oder Oberschwingungsgrenze vorgibt.
 </div>
 
-<h2>Flimmern: warum es den Menschen wichtig ist</h2>
+<h2>Wo Treiber ohne PFC passen</h2>
 
-<p>Das LED-Flimmern entsteht durch die Welligkeit am DC-Ausgang des Treibers. Billige Treiber lassen die Welligkeit auf 20-30%% steigen, was das Auge vielleicht nicht bemerkt, Kameras, Sensoren und manche Menschen aber sehr wohl — es zeigt sich als Bänder im Video, als Flimmern bei CCTV und als Augenbelastung in Büros. Qualitätstreiber halten die Welligkeit unter 5-8%% und werden als « flimmerfrei » gekennzeichnet.</p>
+<ul>
+<li><strong>Beschilderung und Streifenbeleuchtung</strong> — Profilbuchstaben, Leuchtkästen und LED-Streifen, wo Lasten bescheiden sind und Kosten pro Punkt zählen.</li>
+<li><strong>Wohn- und kleine Gewerbeleuchten</strong> — Deckenleuchten, Panels und Downlights an Stromkreisen mit reichlich Reserve.</li>
+<li><strong>Außen- und halbüberdachte Installationen</strong> — Schilder, Fassaden und Landschaftsbeleuchtung an eigenen Stromkreisen.</li>
+<li><strong>Preissensible Volumenprojekte</strong> — wo der Treiber ein kleiner Teil einer großen Stückliste ist und jeder Cent zählt.</li>
+</ul>
+
+<h2>Kompromisse, die einzuplanen sind</h2>
 
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
-<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Symptom</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Ursache</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Lösung</th></tr></thead>
+<thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Faktor</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Treiber ohne PFC</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Maßnahme</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Bänder auf Kamera / CCTV</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Hohe Ausgangswelligkeit</td><td style="padding:10px 14px;border:1px solid var(--b)">Flimmerfreier Treiber, Welligkeit <8%%</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Schutzschalter löst unter Last aus</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Niedriger Leistungsfaktor</td><td style="padding:10px 14px;border:1px solid var(--b)">Treiber mit aktivem PFC, PF 0,95+</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Summen beim Dimmen</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Inkompatibles Dimmen</td><td style="padding:10px 14px;border:1px solid var(--b)">Passender Dimmstandard (siehe Dimm-Guide)</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Kosten</td><td style="padding:10px 14px;border:1px solid var(--b)">Niedriger — keine Korrekturstufe</td><td style="padding:10px 14px;border:1px solid var(--b)">Nutzen Sie die Ersparnis dort, wo PF nicht reguliert ist</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Größe</td><td style="padding:10px 14px;border:1px solid var(--b)">Kleineres Gehäuse, leichter in Leuchten einzubauen</td><td style="padding:10px 14px;border:1px solid var(--b)">Prüfen Sie die Abmessungen gegen Ihr Gehäuse</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Strom</td><td style="padding:10px 14px;border:1px solid var(--b)">Mehr Strom für dieselben Watt</td><td style="padding:10px 14px;border:1px solid var(--b)">Sicherungen und Verdrahtung mit Reserve auslegen; einen Stromkreis nicht ans Limit bringen</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Oberschwingungen</td><td style="padding:10px 14px;border:1px solid var(--b)">Höherer Oberschwingungsanteil auf der Versorgung</td><td style="padding:10px 14px;border:1px solid var(--b)">Vor der Spezifikation lokale Grenzen prüfen (z. B. EN 61000-3-2)</td></tr>
 </tbody>
 </table>
 
-<h2>Wo « flimmerfrei » unverhandelbar ist</h2>
+<h2>Wann etwas anderes zu spezifizieren ist</h2>
 
-<ul>
-<li><strong>Büros und Schulen</strong> — Ganztagsexposition; schlechte Treiber führen zu Ermüdungsbeschwerden.</li>
-<li><strong>Einzelhandel und Museen</strong> — das Flimmern ruiniert Produktfarbe und Fotografie.</li>
-<li><strong>CCTV und Verkehrsknotenpunkte</strong> — Bänder machen Kennzeichen und Gesichter unlesbar.</li>
-<li><strong>Jede kameraüberwachte Stätte</strong> — wenn ein Handy sie aufnimmt, geben Sie « flimmerfrei » an.</li>
-</ul>
+<p>Wenn Ihr Projekt eine große Gewerbe-Decke an gemeinsamen Stromkreisen ist, ein Standort mit PF-Strafzahlung an den Versorger oder ein Markt mit vorgeschriebenem Mindest-PF oder Oberschwingungsklasse, sagen Sie uns das vor der Bestellung. Wir bestätigen die genaue Spezifikation des benötigten Modells und liefern den Prüfbericht mit der Charge, damit das Gelieferte dem Freigegebenen entspricht.</p>
 
-<h2>Wie man ein Datenblatt liest</h2>
+<h2>Prüfungen vor der Bestellung</h2>
 
 <ol>
-<li><strong>PF</strong> — fragen Sie nach dem Wert über den Lastbereich, nicht nur bei 100%. Aktiver PFC hält ihn hoch; passiver nicht.</li>
-<li><strong>Welligkeit / Flimmeranteil</strong> — unter 8% gilt nach der SVM-Metrik, die die meisten Planer heute nutzen, als « flimmerfrei ».</li>
-<li><strong>THD</strong> —  (Totale Oberschwingungsverzerrung): je niedriger, desto sauberer die Versorgung. Treiber mit aktivem PFC liegen deutlich unter dem Grenzwert EN 61000-3-2.</li>
+<li><strong>PF-Anforderung</strong>: Gibt Ihr Markt oder die Kundenspezifikation einen Mindest-Leistungsfaktor oder eine Oberschwingungsgrenze vor?</li>
+<li><strong>Reserve des Stromkreises</strong>: Summieren Sie die angeschlossene Last mit dem höheren Strom, nicht nur mit den LED-Watt.</li>
+<li><strong>Restwelligkeit und Flimmern</strong>: Für Büros, Handel und kameraüberwachte Standorte nach der Ausgangs-Restwelligkeit des gewählten Modells fragen.</li>
+<li><strong>Genaue Modellspezifikation</strong>: PF, Eingangsbereich und Schutzfunktionen im Datenblatt des konkreten Modells bestätigen, nicht in der Serienüberschrift.</li>
 </ol>
-
-<p>Jeder CHUGAO-Innen- und IP67-Treiber ist serienmäßig für PF 0,95+ und flimmerfreien Ausgang ausgelegt, nicht als kostenpflichtige Option. Wenn Ihr Markt ein spezifisches Oberschwingungs-Limit hat, sagen Sie es uns — wir liefern den Prüfbericht mit der Charge.</p>
 
 <h2>Was wir von Ihnen brauchen</h2>
 
-<p>Senden Sie die Art der Stätte (Büro, Einzelhandel, CCTV-überwacht), die Wattzahl und Spannung sowie ein lokales PF-/Oberschwingungs-Limit. Wir bestätigen einen Treiber, der es erfüllt — und senden den Bericht vor der Bestellung.</p>
+<p>Senden Sie Standorttyp, Leistung und Spannung sowie eine etwaige lokale PF- oder Oberschwingungsgrenze. Wir bestätigen, ob ein Modell ohne PFC passt oder ob Sie eine andere Spezifikation brauchen — vor der Bestellung, nicht nach der Abnahme.</p>
 
 <div class="cta-box">
-<h3>Planen Sie für ein Büro oder eine Kamera-Stätte?</h3>
-<p>Senden Sie die Art der Stätte, die Wattzahl und ein lokales PF-/Oberschwingungs-Limit. Wir bestätigen einen flimmerfreien Treiber mit hohem PF und liefern den Prüfbericht.</p>
-<a href="/#inquiry" class="btn">Saubere-Treiber-Spezifikation anfordern</a>
+<h3>Unsicher, ob ohne PFC zu Ihrem Projekt passt?</h3>
+<p>Senden Sie Standorttyp, Leistung und eine etwaige lokale PF-/Oberschwingungsgrenze. Wir bestätigen die richtige Treiberspezifikation und liefern den Prüfbericht.</p>
+<a href="/#inquiry" class="btn">Genaue Spezifikation anfragen</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">Konstantspannung mit aktivem PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">Konstantspannung ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -584,7 +586,7 @@ BLOG_BODY['de']['blog-12'] = """<main class="article">
 <li><strong>„Innen ist sicher."</strong> Innen-Treiber an einem gemeinsamen Zweig mit Aufzügen oder Kompressoren sehen ebenfalls Schalt-Transienten — fragen Sie nach der integrierten Klemme.</li>
 </ul>
 
-<p>Unsere <a href="/products/ip67/">wasserdichten IP67-Treiber</a> und <a href="/products/ip65/">spritzwassergeschützten IP65-Treiber</a> haben interne Überspannungsklemmen serienmäßig; für exponierte Stätten empfehlen wir ein externes SPD an der Einspeisung und dimensionieren es mit Ihnen.</p>
+<p>Unsere <a href="/products/ip67/">wasserdichten IP67-Treiber</a> und <a href="/products/ip43/">spritzwassergeschützten IP43-Treiber</a> haben interne Überspannungsklemmen serienmäßig; für exponierte Stätten empfehlen wir ein externes SPD an der Einspeisung und dimensionieren es mit Ihnen.</p>
 
 <h2>Was wir von Ihnen brauchen</h2>
 
@@ -596,19 +598,19 @@ BLOG_BODY['de']['blog-12'] = """<main class="article">
 <a href="/#inquiry" class="btn">Überspannungsplan anfordern</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">Konstantspannung mit aktivem PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">Konstantspannung ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Treiber IP67 vs IP65: Welche Schutzart brauchen Sie?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Treiber IP67 vs IP43: Welche Schutzart brauchen Sie?</span></a>
   <a class="rel-card" href="/blog-13/"><span class="rel-cat">Käuferleitfaden</span><span class="rel-title">LED-Netzteil für Außen und extreme Standorte wählen</span></a>
   <a class="rel-card" href="/blog-2/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
-  <a class="rel-card" href="/blog-11/"><span class="rel-cat">Käuferleitfaden</span><span class="rel-title">Leistungsfaktor-Korrektur und flimmerfreie LED-Treiber</span></a>
+  <a class="rel-card" href="/blog-11/"><span class="rel-cat">Käuferleitfaden</span><span class="rel-title">LED-Treiber ohne PFC: Wo sie passen und was zu prüfen ist</span></a>
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-11/" rel="prev"><span class="pn-lab">Vorheriger Artikel</span><span class="pn-t">Leistungsfaktor-Korrektur und flimmerfreie LED-Treiber</span></a><a class="pn-next" href="/blog-13/" rel="next"><span class="pn-lab">Nächster Artikel</span><span class="pn-t">LED-Netzteil für Außen und extreme Standorte wählen</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-11/" rel="prev"><span class="pn-lab">Vorheriger Artikel</span><span class="pn-t">LED-Treiber ohne PFC: Wo sie passen und was zu prüfen ist</span></a><a class="pn-next" href="/blog-13/" rel="next"><span class="pn-lab">Nächster Artikel</span><span class="pn-t">LED-Netzteil für Außen und extreme Standorte wählen</span></a></nav>
 </main>"""
 
 
@@ -630,15 +632,15 @@ BLOG_BODY['de']['blog-13'] = """<main class="article">
 <table style="width:100%;border-collapse:collapse;margin:20px 0;font-size:15px">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Umgebung</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Schutz</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">CHUGAO-Reihe</th></tr></thead>
 <tbody>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Trockener Innenraum</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">Innen 50-400W</a></td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Semi-außen, Regen + Staub</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP65</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip65/">IP65 100-600W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Trockener Innenraum</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP20</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/indoor/">Innen 6-1000W</a></td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Semi-außen, Regen + Staub</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP43</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip43/">IP43 100-600W</a></td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>Nass, überflutbar, küstennahe</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">IP67 / IP68</td><td style="padding:10px 14px;border:1px solid var(--b)"><a href="/products/ip67/">IP67 10-400W</a></td></tr>
 </tbody>
 </table>
 
 <h2>Schritt 1: kann Wasser den Treiber erreichen?</h2>
 
-<p>Wenn der Treiber in einer versiegelten Letternbox oder einem Vordach sitzt, läuft Regen ab und es staut sich nichts — <a href="/products/ip65/">IP65</a> genügt und läuft kühler. Wenn sich Wasser am Gehäuse sammeln kann, greifen Sie zu einer voll vergossenen <a href="/products/ip67/">IP67</a>-Einheit.</p>
+<p>Wenn der Treiber in einer versiegelten Letternbox oder einem Vordach sitzt, läuft Regen ab und es staut sich nichts — <a href="/products/ip43/">IP43</a> genügt und läuft kühler. Wenn sich Wasser am Gehäuse sammeln kann, greifen Sie zu einer voll vergossenen <a href="/products/ip67/">IP67</a>-Einheit.</p>
 
 <h2>Schritt 2: küstennahe oder abgespritzt?</h2>
 
@@ -646,10 +648,10 @@ BLOG_BODY['de']['blog-13'] = """<main class="article">
 
 <h2>Schritt 3: wie heiß wird es?</h2>
 
-<p>Die Abdichtung hält Wasser draußen, hält aber Wärme drin. Eine vergossene IP67-Einheit gibt Wärme nur über das Gehäuse ab, also dimensionieren Sie sie bei heißem, geschlossenem Raum auf 70-80% der Nennlast, montieren Sie sie in bewegter Luft, und rechnen Sie damit, dass die IP67-Reihe bei 400W endet, während die belüftete IP65 600W erreicht. Das ist Physik, kein Upsell.</p>
+<p>Die Abdichtung hält Wasser draußen, hält aber Wärme drin. Eine vergossene IP67-Einheit gibt Wärme nur über das Gehäuse ab, also dimensionieren Sie sie bei heißem, geschlossenem Raum auf 70-80% der Nennlast, montieren Sie sie in bewegter Luft, und rechnen Sie damit, dass die IP67-Reihe bei 400W endet, während die belüftete IP43 600W erreicht. Das ist Physik, kein Upsell.</p>
 
 <div class="highlight">
-<strong>Hitze ist der lautlose Killer:</strong> je 10&deg;C über Rating halbiert etwa die Kondensatorlebensdauer. Ein IP67-Treiber von 400W, der in einer versiegelten Grube „kocht“, fällt schneller aus als eine korrekt dimensionierte, belüftete IP65-Einheit im Schatten. Passen Sie das Rating an die Umgebung an, nicht nur an die Watt.
+<strong>Hitze ist der lautlose Killer:</strong> je 10&deg;C über Rating halbiert etwa die Kondensatorlebensdauer. Ein IP67-Treiber von 400W, der in einer versiegelten Grube „kocht“, fällt schneller aus als eine korrekt dimensionierte, belüftete IP43-Einheit im Schatten. Passen Sie das Rating an die Umgebung an, nicht nur an die Watt.
 </div>
 
 <h2>Schritt 4: wird gedimmt oder ist über spannung exponiert?</h2>
@@ -658,9 +660,9 @@ BLOG_BODY['de']['blog-13'] = """<main class="article">
 
 <h2>Entscheidung in einer Zeile</h2>
 
-<p><strong>Trocken &rarr; Innen. Regen ohne Pfützen &rarr; IP65. Wasser, Küste oder abgespritzt &rarr; IP67. Mehr als 400W im Freien &rarr; belüftete IP65 unter Dach.</strong></p>
+<p><strong>Trocken &rarr; Innen. Regen ohne Pfützen &rarr; IP43. Wasser, Küste oder abgespritzt &rarr; IP67. Mehr als 400W im Freien &rarr; belüftete IP43 unter Dach.</strong></p>
 
-<p>Senden Sie ein Foto des Installationsorts samt Last in Watt und Kabel­länge. Wir sagen Ihnen ehrlich, welche Reihe zu kaufen ist — auch wenn die günstigere IP65 die richtige Antwort ist.</p>
+<p>Senden Sie ein Foto des Installationsorts samt Last in Watt und Kabel­länge. Wir sagen Ihnen ehrlich, welche Reihe zu kaufen ist — auch wenn die günstigere IP43 die richtige Antwort ist.</p>
 
 <div class="cta-box">
 <h3>Unsicher, welchen Schutz Ihr Standort braucht?</h3>
@@ -668,12 +670,12 @@ BLOG_BODY['de']['blog-13'] = """<main class="article">
 <a href="/#inquiry" class="btn">Schutzempfehlung anfordern</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">Konstantspannung mit aktivem PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">Konstantspannung ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
   <div class="rel-grid">
-  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Treiber IP67 vs IP65: Welche Schutzart brauchen Sie?</span></a>
+  <a class="rel-card" href="/blog-6/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Treiber IP67 vs IP43: Welche Schutzart brauchen Sie?</span></a>
   <a class="rel-card" href="/blog-12/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">Überspannungsschutz für LED-Treiber: Blitz und Transienten</span></a>
   <a class="rel-card" href="/blog-2/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">IP20 vs IP65 vs IP67 vs IP68</span></a>
   <a class="rel-card" href="/blog-8/"><span class="rel-cat">Technischer Leitfaden</span><span class="rel-title">LED-Netzteil dimensionieren: Watt, Reserve und Einschaltstoß</span></a>
@@ -745,7 +747,7 @@ BLOG_BODY['de']['blog-14'] = """<main class="article">
 <a href="/#inquiry" class="btn">Meinen Kabelquerschnitt prüfen</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">Konstantspannung mit aktivem PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">Konstantspannung ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Beschilderung und semi-außen.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -804,13 +806,13 @@ BLOG_BODY['de']['blog-1'] = """<main class="article">
 <thead><tr style="background:var(--bg)"><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">IP-Grad</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Staub</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Wasser</th><th style="padding:10px 14px;text-align:left;border:1px solid var(--b)">Einsatz</th></tr></thead>
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP20</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Kein Schutz</td><td style="padding:10px 14px;border:1px solid var(--b)">Kein Wasserschutz</td><td style="padding:10px 14px;border:1px solid var(--b)">Nur trockene Innenräume</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP65</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Staubdicht</td><td style="padding:10px 14px;border:1px solid var(--b)">Wasserstrahlen (jede Richtung)</td><td style="padding:10px 14px;border:1px solid var(--b)">Freie Bewetterung, Waschbereiche</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP43</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Staubdicht</td><td style="padding:10px 14px;border:1px solid var(--b)">Wasserstrahlen (jede Richtung)</td><td style="padding:10px 14px;border:1px solid var(--b)">Freie Bewetterung, Waschbereiche</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP67</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Staubdicht</td><td style="padding:10px 14px;border:1px solid var(--b)">Tauchen bis 1 m</td><td style="padding:10px 14px;border:1px solid var(--b)">Temporäres Tauchen, Überschwemmungsrisiko</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)"><strong>IP68</strong></td><td style="padding:10px 14px;border:1px solid var(--b)">Staubdicht</td><td style="padding:10px 14px;border:1px solid var(--b)">Dauerndes Tauchen</td><td style="padding:10px 14px;border:1px solid var(--b)">Unterwasser-Leuchten, tiefes Tauchen</td></tr>
 </tbody>
 </table>
 
-<p>Wenn Sie unsicher sind, gehen Sie einen Grad höher als nötig. Der Preisunterschied zwischen IP20 und IP65 bei einem 100W-Treiber liegt werksab Werk meist unter 3 $.</p>
+<p>Wenn Sie unsicher sind, gehen Sie einen Grad höher als nötig. Der Preisunterschied zwischen IP20 und IP43 bei einem 100W-Treiber liegt werksab Werk meist unter 3 $.</p>
 
 <h2>Schritt 3: Eingangsspannung prüfen</h2>
 
@@ -823,16 +825,16 @@ BLOG_BODY['de']['blog-1'] = """<main class="article">
 <li><strong>Industrie / Marine:</strong> oft 277V, 380V oder 480V Drehstrom</li>
 </ul>
 
-<p>Die Eingangsbereiche variieren je nach Baureihe. Adapter decken 100&ndash;240V AC ab; Innen-, IP65- und IP67-Modelle decken 190&ndash;264V (IP67 bis 340V). Prüfen Sie den genauen Eingangsbereich Ihres Modells in unserer <a href="/#specs">Spezifikationstabelle</a> und gleichen Sie ihn mit der Netzspannung am Zielort ab.</p>
+<p>Die Eingangsbereiche variieren je nach Baureihe. Adapter decken 100&ndash;240V AC ab; Innen-, IP43- und IP67-Modelle decken 190&ndash;264V (IP67 bis 340V). Prüfen Sie den genauen Eingangsbereich Ihres Modells in unserer <a href="/#specs">Spezifikationstabelle</a> und gleichen Sie ihn mit der Netzspannung am Zielort ab.</p>
 
 <h2>Kurze Prüfliste</h2>
 
 <ol>
 <li>Summieren Sie die LED-Last-Watt &rarr; multiplizieren Sie mit 1,25 &rarr; runden Sie auf die nächste Standard-Treibergröße.</li>
-<li>Prüfen Sie die Umgebung &rarr; Innen (IP20), Außen/regenfest (IP65) oder Tauchrisiko (IP67/IP68).</li>
+<li>Prüfen Sie die Umgebung &rarr; Innen (IP20), Außen/regenfest (IP43) oder Tauchrisiko (IP67/IP68).</li>
 <li>Bestätigen Sie die Netzspannung des Ziellands &rarr; 110V-Region oder 220V-Region.</li>
 <li>Optional: Brauchen Sie Dimmen? (0-10V, PWM, DALI oder Triac — bei Bestellung angeben)</li>
-<li>Optional: UL-Zertifizierung nötig? (erhöht Kosten, 2&ndash;3 Wochen Lieferzeit pro Modell)</li>
+<li>Optional: UL-Zertifizierung nötig? (erhöht Kosten, 4&ndash;6 Wochen Lieferzeit pro Modell)</li>
 </ol>
 
 <div class="cta-box">
@@ -841,7 +843,7 @@ BLOG_BODY['de']['blog-1'] = """<main class="article">
 <a href="/#inquiry" class="btn">Angebot anfordern</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">Konstantspannung mit aktivem PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Geräte für Streifen, Module und Beschilderung.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">Konstantspannung ohne PFC für Decken- und Panelleuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vollvergossen, salzsprühgetestet für feuchte und Küsten-Standorte.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -952,7 +954,7 @@ BLOG_BODY['de']['blog-2'] = """<main class="article">
 <ol>
 <li><strong>Montage:</strong> Treiber werden mit PU-Harz in einem versiegelten Aluminium- oder Kunststoffgehäuse vergossen.</li>
 <li><strong>IP-Test:</strong> Jede Charge wird nach IEC 60529 mit kalibrierter Wasserstrahl- und Staubkammer geprüft.</li>
-<li><strong>Alterungstest:</strong> Nach der IP-Versiegelung laufen die Geräte 48 Stunden bei 40&deg;C Umgebung unter Volllast, um verborgene Fehler zu finden.</li>
+<li><strong>Alterungstest:</strong> Nach der IP-Versiegelung laufen die Geräte 2 Stunden bei 40&deg;C Umgebung unter Volllast, um verborgene Fehler zu finden.</li>
 </ol>
 
 <h2>Was sollten Sie bestellen?</h2>
@@ -975,7 +977,7 @@ BLOG_BODY['de']['blog-2'] = """<main class="article">
 <a href="/#inquiry" class="btn">Empfehlung erhalten</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Staubdicht und strahlwassergeschützt für Fassaden und Beschilderung.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Schutz vor temporärer Tauchung für Tunnel, Pools und Überschwemmungsgebiete.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Staubdicht und strahlwassergeschützt für Fassaden und Beschilderung.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Schutz vor temporärer Tauchung für Tunnel, Pools und Überschwemmungsgebiete.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -1017,12 +1019,12 @@ BLOG_BODY['de']['blog-3'] = """<main class="article">
 
 <h2>Trend 1: IP67 ist jetzt der Standardwunsch</h2>
 
-<p>Vor drei Jahren war IP65 die Standard-Außenspezifikation. 2025 spezifizierten 62% unserer Außen-Treiberbestellungen IP67. Die Preislücke hat sich auf 1&ndash;3 $ pro Gerät bei 100W verringert, und Kunden nehmen lieber die Tauchreserve als sich mit einer Garantiereklamation zu befassen.</p>
+<p>Vor drei Jahren war IP43 die Standard-Außenspezifikation. 2025 spezifizierten 62% unserer Außen-Treiberbestellungen IP67. Die Preislücke hat sich auf 1&ndash;3 $ pro Gerät bei 100W verringert, und Kunden nehmen lieber die Tauchreserve als sich mit einer Garantiereklamation zu befassen.</p>
 
 <p>Das gilt besonders für:</p>
 <ul>
 <li><strong>Landschaftsbeleuchtungs-Fachbetriebe</strong> — ein schlechtes Regenereignis und sie verbringen ein Wochenende mit dem Austausch von Treibern</li>
-<li><strong>Beschilderungshersteller</strong> — Montagepunkte sammeln oft Kondenswasser, mit dem IP65 nicht ganz fertigwird</li>
+<li><strong>Beschilderungshersteller</strong> — Montagepunkte sammeln oft Kondenswasser, mit dem IP43 nicht ganz fertigwird</li>
 <li><strong>Infrastrukturprojekte</strong> (Parkhäuser, Tunnel, ÖPNV) — Spec-Schreiber greifen jetzt standardmäßig zu IP67</li>
 </ul>
 
@@ -1092,7 +1094,7 @@ BLOG_BODY['de']['blog-3'] = """<main class="article">
 <a href="/#inquiry" class="btn">Anfrage starten</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Unsere am schnellsten wachsende Exportlinie für Außen- und Landschaftsbeleuchtung.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Hochvolumiges Arbeitstier für Schild- und Fassadenbeleuchtung.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte Adapter für Einzelhandels- und Wohnbauprojekte weltweit.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Unsere am schnellsten wachsende Exportlinie für Außen- und Landschaftsbeleuchtung.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Hochvolumiges Arbeitstier für Schild- und Fassadenbeleuchtung.</span></a><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte Adapter für Einzelhandels- und Wohnbauprojekte weltweit.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -1189,7 +1191,7 @@ BLOG_BODY['de']['blog-4'] = """<main class="article">
 <a href="/#inquiry" class="btn">Indien-fertiges Angebot anfordern</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Schutz vor temporärer Tauchung für Tunnel, Pools und Überschwemmungsgebiete.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Staubdicht und strahlwassergeschützt für Fassaden und Beschilderung.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Schutz vor temporärer Tauchung für Tunnel, Pools und Überschwemmungsgebiete.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Staubdicht und strahlwassergeschützt für Fassaden und Beschilderung.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -1263,7 +1265,7 @@ BLOG_BODY['de']['blog-5'] = """<main class="article">
 <tbody>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Einzelhandels-Signage (8-12 h/Tag)</td><td style="padding:10px 14px;border:1px solid var(--b)">Adapter / Innen IP20</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 Jahre</td><td style="padding:10px 14px;border:1px solid var(--b)">Wenige Betriebsstunden täglich gleichen die kürzere Einheitslebensdauer aus</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Außenfassaden-Beleuchtung (12+ h/Tag)</td><td style="padding:10px 14px;border:1px solid var(--b)">Wasserdicht IP67</td><td style="padding:10px 14px;border:1px solid var(--b)">10-14 Jahre</td><td style="padding:10px 14px;border:1px solid var(--b)">Versiegelter Verguss hält Feuchte und Temperaturschwankungen stand</td></tr>
-<tr><td style="padding:10px 14px;border:1px solid var(--b)">Industrie 24/7 (Lager)</td><td style="padding:10px 14px;border:1px solid var(--b)">IP65 spritzwassergeschützt oder Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 Jahre</td><td style="padding:10px 14px;border:1px solid var(--b)">Dauerbetrieb bei hoher Temperatur beschleunigt den Verschleiß</td></tr>
+<tr><td style="padding:10px 14px;border:1px solid var(--b)">Industrie 24/7 (Lager)</td><td style="padding:10px 14px;border:1px solid var(--b)">IP43 spritzwassergeschützt oder Industrial CGS</td><td style="padding:10px 14px;border:1px solid var(--b)">5-7 Jahre</td><td style="padding:10px 14px;border:1px solid var(--b)">Dauerbetrieb bei hoher Temperatur beschleunigt den Verschleiß</td></tr>
 <tr><td style="padding:10px 14px;border:1px solid var(--b)">Marin / Brunnen</td><td style="padding:10px 14px;border:1px solid var(--b)">IP68-klassierte Einheit</td><td style="padding:10px 14px;border:1px solid var(--b)">8-12 Jahre</td><td style="padding:10px 14px;border:1px solid var(--b)">Volle Tauchung, salzsprühgetestet</td></tr>
 </tbody>
 </table>
@@ -1289,7 +1291,7 @@ BLOG_BODY['de']['blog-5'] = """<main class="article">
 <a href="/#inquiry" class="btn">Lebensdauer-Match empfehlen</a>
 </div>
 
-<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Langlebige Adapter mit MTBF-Daten für jede Klasse.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 50-400W</span><span class="pc-desc">L70-klassifizierte Treiber für kommerzielle und architektonische Leuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vergossen und versiegelt für längere Lebensdauer im Freien.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Spritzwassergeschützte IP65-Treiber 100-600W</span><span class="pc-desc">Robuste Treiber für 50.000+ Stunden Außenbetrieb.</span></a></div></section>
+<section class="product-crosslink" aria-label="Related products"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Langlebige Adapter mit MTBF-Daten für jede Klasse.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">Innen-LED-Treiber 6-1000W</span><span class="pc-desc">L70-klassifizierte Treiber für kommerzielle und architektonische Leuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte IP67-Treiber 10-400W</span><span class="pc-desc">Vergossen und versiegelt für längere Lebensdauer im Freien.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Spritzwassergeschützte IP43-Treiber 100-600W</span><span class="pc-desc">Robuste Treiber für 50.000+ Stunden Außenbetrieb.</span></a></div></section>
 
 <section class="related" aria-label="Related articles">
   <h2 class="related-h">Mehr aus dem Feld</h2>
@@ -1301,7 +1303,7 @@ BLOG_BODY['de']['blog-5'] = """<main class="article">
   </div>
 </section>
 
-<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">Vorheriger Artikel</span><span class="pn-t">BIS-Zertifizierung für LED-Treiber: Importleitfaden Indien</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">Nächster Artikel</span><span class="pn-t">IP67 vs IP65: Welche Note brauchen Sie?</span></a></nav>
+<nav class="post-nav" aria-label="Article navigation"><a class="pn-prev" href="/blog-4/" rel="prev"><span class="pn-lab">Vorheriger Artikel</span><span class="pn-t">BIS-Zertifizierung für LED-Treiber: Importleitfaden Indien</span></a><a class="pn-next" href="/blog-6/" rel="next"><span class="pn-lab">Nächster Artikel</span><span class="pn-t">IP67 vs IP43: Welche Note brauchen Sie?</span></a></nav>
 </main>"""
 
 
@@ -1361,7 +1363,7 @@ BLOG_BODY['de']['blog-15'] = """<main class="article">
 
 <h2>Ein wasserdichter Treiber ist nicht hitzefest</h2>
 
-<p>Eine IP67-Einheit ist voll vergossen, was Wasser aussperrt — aber die Vergussmasse hält auch Wärme zurück. Deshalb haben <a href="/products/ip67/">wasserdichte Treiber</a> oft ein Derating bei niedrigerer Umgebung (oder von einer niedrigeren Basis) als ein offener <a href="/products/indoor/">Innentreiber</a> gleicher Leistung. Außeninstallationen in heißem, sonnigem Klima brauchen mehr Reserve, nicht weniger. Dieselbe Logik gilt für die belüftete <a href="/products/ip65/">IP65-Regenserie</a>: Sie atmet, bleibt also kühler, ist aber nicht für vollständiges Eintauchen geeignet.</p>
+<p>Eine IP67-Einheit ist voll vergossen, was Wasser aussperrt — aber die Vergussmasse hält auch Wärme zurück. Deshalb haben <a href="/products/ip67/">wasserdichte Treiber</a> oft ein Derating bei niedrigerer Umgebung (oder von einer niedrigeren Basis) als ein offener <a href="/products/indoor/">Innentreiber</a> gleicher Leistung. Außeninstallationen in heißem, sonnigem Klima brauchen mehr Reserve, nicht weniger. Dieselbe Logik gilt für die belüftete <a href="/products/ip43/">IP43-Regenserie</a>: Sie atmet, bleibt also kühler, ist aber nicht für vollständiges Eintauchen geeignet.</p>
 
 <h2>Auslegung für einen heißen oder geschlossenen Ort</h2>
 
@@ -1375,7 +1377,7 @@ BLOG_BODY['de']['blog-15'] = """<main class="article">
 <a href="/#inquiry" class="btn">Deratete Empfehlung erhalten</a>
 </div>
 
-<section class="product-crosslink" aria-label="Passende Produkte"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Einheiten für Streifen, Module und Schilder.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">LED-Treiber innen 50-400W</span><span class="pc-desc">Konstante Spannung mit aktiver PFC für Decken- und Panel-Leuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte Treiber IP67 10-400W</span><span class="pc-desc">Voll vergossen, salzsprühgetestet für feuchte und küstennahe Orte.</span></a><a class="pc-card" href="/products/ip65/"><span class="pc-title">Regengeschützte Treiber IP65 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Schilder und halb Außenbereiche.</span></a></div></section>
+<section class="product-crosslink" aria-label="Passende Produkte"><h2 class="related-h">CHUGAO-Produkte entdecken</h2><div class="pc-grid"><a class="pc-card" href="/products/adapters/"><span class="pc-title">LED-Adapter 5-200W</span><span class="pc-desc">Kompakte 12V/24V-Einheiten für Streifen, Module und Schilder.</span></a><a class="pc-card" href="/products/indoor/"><span class="pc-title">LED-Treiber innen 6-1000W</span><span class="pc-desc">Konstante Spannung mit ohne PFC für Decken- und Panel-Leuchten.</span></a><a class="pc-card" href="/products/ip67/"><span class="pc-title">Wasserdichte Treiber IP67 10-400W</span><span class="pc-desc">Voll vergossen, salzsprühgetestet für feuchte und küstennahe Orte.</span></a><a class="pc-card" href="/products/ip43/"><span class="pc-title">Regengeschützte Treiber IP43 100-600W</span><span class="pc-desc">Belüftetes Metallgehäuse für Schilder und halb Außenbereiche.</span></a></div></section>
 
 <section class="related" aria-label="Passende Artikel">
   <h2 class="related-h">Mehr aus der Praxis</h2>
