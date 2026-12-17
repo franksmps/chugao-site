@@ -327,7 +327,7 @@ SKU_META = {
  "products/c-100w": {
   "en": {
    "title": "C-100W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM",
-   "desc": "China C-100W 100W indoor LED driver, 12V/24V, active PFC. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "desc": "China C-100W 100W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "C-100W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
@@ -373,7 +373,7 @@ SKU_META = {
  "products/c-200w": {
   "en": {
    "title": "C-200W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM",
-   "desc": "China C-200W 200W indoor LED driver, 12V/24V, active PFC. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "desc": "China C-200W 200W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "C-200W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
@@ -419,7 +419,7 @@ SKU_META = {
  "products/cgc-100w": {
   "en": {
    "title": "CGC-100W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM",
-   "desc": "China CGC-100W 100W indoor LED driver, 12V/24V, active PFC. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "desc": "China CGC-100W 100W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "CGC-100W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
@@ -465,7 +465,7 @@ SKU_META = {
  "products/cgc-200w": {
   "en": {
    "title": "CGC-200W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM",
-   "desc": "China CGC-200W 200W indoor LED driver, 12V/24V, active PFC. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "desc": "China CGC-200W 200W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "CGC-200W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
@@ -511,7 +511,7 @@ SKU_META = {
  "products/cgc-400w": {
   "en": {
    "title": "CGC-400W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM",
-   "desc": "China CGC-400W 400W indoor LED driver, 12V/24V, active PFC. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "desc": "China CGC-400W 400W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "CGC-400W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
@@ -557,7 +557,7 @@ SKU_META = {
  "products/c-60w": {
   "en": {
    "title": "C-60W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM",
-   "desc": "China C-60W 60W indoor LED driver, 12V/24V, active PFC. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "desc": "China C-60W 60W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "C-60W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
@@ -603,7 +603,7 @@ SKU_META = {
  "products/cgc-48w": {
   "en": {
    "title": "CGC-48W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM",
-   "desc": "China CGC-48W 48W indoor LED driver, 12V/24V, active PFC. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "desc": "China CGC-48W 48W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "CGC-48W 室内 LED 驱动电源 12V/24V 厂家 | CHUGAO OEM ODM",
@@ -1154,8 +1154,8 @@ SKU_META = {
  },
  "products/fyg-400w": {
   "en": {
-   "title": "FYG-400W IP65 Rainproof LED Driver 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-400W 400W IP65 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "title": "FYG-400W IP43 Rainproof LED Driver 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-400W 400W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "FYG-400W IP65 防雨 LED 驱动电源 12V/24V | CHUGAO OEM ODM",
@@ -1200,8 +1200,8 @@ SKU_META = {
  },
  "products/fyg-600w": {
   "en": {
-   "title": "FYG-600W IP65 Rainproof LED Driver 12V/24V | CHUGAO OEM ODM",
-   "desc": "China FYG-600W 600W IP65 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
+   "title": "FYG-600W IP43 Rainproof LED Driver 12V/24V | CHUGAO OEM ODM",
+   "desc": "China FYG-600W 600W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM."
   },
   "zh": {
    "title": "FYG-600W IP65 防雨 LED 驱动电源 12V/24V | CHUGAO OEM ODM",
