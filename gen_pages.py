@@ -8,10 +8,10 @@ from cgs_data import CGS_MODELS, CGS_META, LINE_KEY, cgs_line_body, cgs_sku_body
 SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'src')
 DOMAIN = 'https://www.chugaopower.com'
 
-NAV = '''<header><div class="c"><div class="ni"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO Power Logo" width="169" height="44" fetchpriority="high" loading="eager"></a><nav><ul class="nl"><li><a href="/" data-i18n="n_h">Home</a></li><li><a href="/about/" data-i18n="n_a">About</a></li><li class="has-sub"><a href="/products/" data-i18n="n_p">Products</a><ul class="nl-sub"><li><a href="/products/adapters/" data-i18n="p1_n">Adapters</a></li><li><a href="/products/indoor/" data-i18n="p2_n">Indoor drivers</a></li><li><a href="/products/ip67/" data-i18n="p3_n">Waterproof (IP67)</a></li><li><a href="/products/ip65/" data-i18n="p4_n">Rainproof (IP43)</a></li><li><a href="/products/cgs/" data-i18n="nav_cgs">CGS slim drivers</a></li><li class="nl-sub-all"><a href="/products/" data-i18n="nav_all">All products</a></li></ul></li><li><a href="/#specs" data-i18n="n_s">Specs</a></li><li><a href="/#why" data-i18n="n_w">Why us</a></li><li><a href="/blog/" data-i18n="n_b">News</a></li><li><a href="/faq/" data-i18n="n_f">FAQ</a></li><li><a href="/#contact" data-i18n="n_c">Contact</a></li></ul></nav><div style="display:flex;align-items:center"><div class="lang-selector"><button class="lang-btn" onclick="toggleLangDropdown()" aria-haspopup="true" aria-expanded="false" aria-controls="lang-dropdown"><span id="current-lang">EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><path d="M1 3l4 4 4-4H1z"/></svg></button><div class="lang-dropdown" id="lang-dropdown"><!--LANG_DROPDOWN--></div></div><button class="mt" id="mobileToggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button></div></div></div></header>
-<div class="mm" id="mobileMenu"><a href="/" onclick="closeMobileMenu()" data-i18n="n_h">Home</a><a href="/about/" onclick="closeMobileMenu()" data-i18n="n_a">About</a><details class="mm-sub"><summary data-i18n="n_p">Products</summary><a href="/products/adapters/" onclick="closeMobileMenu()" data-i18n="p1_n">Adapters</a><a href="/products/indoor/" onclick="closeMobileMenu()" data-i18n="p2_n">Indoor drivers</a><a href="/products/ip67/" onclick="closeMobileMenu()" data-i18n="p3_n">Waterproof (IP67)</a><a href="/products/ip65/" onclick="closeMobileMenu()" data-i18n="p4_n">Rainproof (IP43)</a><a href="/products/cgs/" onclick="closeMobileMenu()" data-i18n="nav_cgs">CGS slim drivers</a><a href="/products/" onclick="closeMobileMenu()" data-i18n="nav_all">All products</a></details><a href="/#specs" onclick="closeMobileMenu()" data-i18n="n_s">Specs</a><a href="/#why" onclick="closeMobileMenu()" data-i18n="n_w">Why us</a><a href="/blog/" onclick="closeMobileMenu()" data-i18n="n_b">News</a><a href="/faq/" onclick="closeMobileMenu()" data-i18n="n_f">FAQ</a><a href="/#contact" onclick="closeMobileMenu()" data-i18n="n_c">Contact</a><div class="ml"><!--LANG_MOBILE--></div></div>'''
+NAV = '''<header><div class="c"><div class="ni"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO Power Logo" width="169" height="44" fetchpriority="high" loading="eager"></a><nav><ul class="nl"><li><a href="/" data-i18n="n_h">Home</a></li><li><a href="/about/" data-i18n="n_a">About</a></li><li class="has-sub"><a href="/products/" data-i18n="n_p">Products</a><ul class="nl-sub"><li><a href="/products/adapters/" data-i18n="p1_n">Adapters</a></li><li><a href="/products/indoor/" data-i18n="p2_n">Indoor drivers</a></li><li><a href="/products/ip67/" data-i18n="p3_n">Waterproof (IP67)</a></li><li><a href="/products/ip43/" data-i18n="p4_n">Rainproof (IP43)</a></li><li><a href="/products/cgs/" data-i18n="nav_cgs">CGS slim drivers</a></li><li class="nl-sub-all"><a href="/products/" data-i18n="nav_all">All products</a></li></ul></li><li><a href="/#specs" data-i18n="n_s">Specs</a></li><li><a href="/#why" data-i18n="n_w">Why us</a></li><li><a href="/blog/" data-i18n="n_b">News</a></li><li><a href="/faq/" data-i18n="n_f">FAQ</a></li><li><a href="/#contact" data-i18n="n_c">Contact</a></li></ul></nav><div style="display:flex;align-items:center"><div class="lang-selector"><button class="lang-btn" onclick="toggleLangDropdown()" aria-haspopup="true" aria-expanded="false" aria-controls="lang-dropdown"><span id="current-lang">EN</span><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><path d="M1 3l4 4 4-4H1z"/></svg></button><div class="lang-dropdown" id="lang-dropdown"><!--LANG_DROPDOWN--></div></div><button class="mt" id="mobileToggle" onclick="toggleMobileMenu()" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu"><span></span><span></span><span></span></button></div></div></div></header>
+<div class="mm" id="mobileMenu"><a href="/" onclick="closeMobileMenu()" data-i18n="n_h">Home</a><a href="/about/" onclick="closeMobileMenu()" data-i18n="n_a">About</a><details class="mm-sub"><summary data-i18n="n_p">Products</summary><a href="/products/adapters/" onclick="closeMobileMenu()" data-i18n="p1_n">Adapters</a><a href="/products/indoor/" onclick="closeMobileMenu()" data-i18n="p2_n">Indoor drivers</a><a href="/products/ip67/" onclick="closeMobileMenu()" data-i18n="p3_n">Waterproof (IP67)</a><a href="/products/ip43/" onclick="closeMobileMenu()" data-i18n="p4_n">Rainproof (IP43)</a><a href="/products/cgs/" onclick="closeMobileMenu()" data-i18n="nav_cgs">CGS slim drivers</a><a href="/products/" onclick="closeMobileMenu()" data-i18n="nav_all">All products</a></details><a href="/#specs" onclick="closeMobileMenu()" data-i18n="n_s">Specs</a><a href="/#why" onclick="closeMobileMenu()" data-i18n="n_w">Why us</a><a href="/blog/" onclick="closeMobileMenu()" data-i18n="n_b">News</a><a href="/faq/" onclick="closeMobileMenu()" data-i18n="n_f">FAQ</a><a href="/#contact" onclick="closeMobileMenu()" data-i18n="n_c">Contact</a><div class="ml"><!--LANG_MOBILE--></div></div>'''
 
-FOOTER = '''<footer><div class="c"><div class="fg"><div class="fb"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO" class="logo-white" style="height:32px" loading="lazy"></a><p data-i18n="f_desc">CHUGAO - LED power supply factory in Zhongshan, China. Factory direct.</p></div><div class="fc"><h3 data-i18n="f_prod">Products</h3><a href="/products/">All products</a><a href="/products/adapters/">Adapters</a><a href="/products/indoor/">Indoor drivers</a><a href="/products/ip67/">IP67 waterproof</a><a href="/products/ip65/">IP43 rainproof</a><a href="/oem-odm/">OEM &amp; ODM</a></div><div class="fc"><h3 data-i18n="f_comp">Company</h3><a href="/about/">About</a><a href="/certs/">Certifications</a><a href="/faq/">FAQ</a></div><div class="fc"><h3 data-i18n="f_supp">Support</h3><a href="/#contact">Contact</a><a href="mailto:info@chugaopower.com">Email</a><a href="https://wa.me/8618933373873" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div><div class="fb2"><p>&copy; 2026 Zhongshan Chugao Electronic Technology Co., Ltd. All Rights Reserved.</p></div></div></footer>'''
+FOOTER = '''<footer><div class="c"><div class="fg"><div class="fb"><a href="/" class="logo"><img src="/logo.png" alt="CHUGAO" class="logo-white" style="height:32px" loading="lazy"></a><p data-i18n="f_desc">CHUGAO - LED power supply factory in Zhongshan, China. Factory direct.</p></div><div class="fc"><h3 data-i18n="f_prod">Products</h3><a href="/products/">All products</a><a href="/products/adapters/">Adapters</a><a href="/products/indoor/">Indoor drivers</a><a href="/products/ip67/">IP67 waterproof</a><a href="/products/ip43/">IP43 rainproof</a><a href="/oem-odm/">OEM &amp; ODM</a></div><div class="fc"><h3 data-i18n="f_comp">Company</h3><a href="/about/">About</a><a href="/certs/">Certifications</a><a href="/faq/">FAQ</a></div><div class="fc"><h3 data-i18n="f_supp">Support</h3><a href="/#contact">Contact</a><a href="mailto:info@chugaopower.com">Email</a><a href="https://wa.me/8618933373873" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div><div class="fb2"><p>&copy; 2026 Zhongshan Chugao Electronic Technology Co., Ltd. All Rights Reserved.</p></div></div></footer>'''
 
 def page(path, title, desc, body, json_ld=None, og_image='/images/factory.jpg'):
     head = f'''<!DOCTYPE html>
@@ -85,7 +85,7 @@ about_body = '''
 <div style="border:1px solid #e2e8f0;border-radius:12px;padding:20px;background:#fff"><h3 style="margin:0 0 8px;font-size:1.05rem"><a href="/products/adapters/" style="color:#0f172a;text-decoration:none">Adapters &middot; 5-200W</a></h3><p style="margin:0 0 12px;font-size:.92rem;color:#475569">AC/DC adapters for LED strips and modules. Wall-mount and desktop. DC 5/12/24/36/48V. CE, UL on request.</p><a href="/products/adapters/" style="color:#2563eb;font-weight:600;font-size:.9rem;text-decoration:none">Specs &rarr;</a></div>
 <div style="border:1px solid #e2e8f0;border-radius:12px;padding:20px;background:#fff"><h3 style="margin:0 0 8px;font-size:1.05rem"><a href="/products/indoor/" style="color:#0f172a;text-decoration:none">Indoor drivers &middot; 6-1000W</a></h3><p style="margin:0 0 12px;font-size:.92rem;color:#475569">Fan-less indoor LED drivers. For ceiling and panel lights. Triac / 0-10V dimming on selected models.</p><a href="/products/indoor/" style="color:#2563eb;font-weight:600;font-size:.9rem;text-decoration:none">Specs &rarr;</a></div>
 <div style="border:1px solid #e2e8f0;border-radius:12px;padding:20px;background:#fff"><h3 style="margin:0 0 8px;font-size:1.05rem"><a href="/products/ip67/" style="color:#0f172a;text-decoration:none">IP67 waterproof &middot; 10-400W</a></h3><p style="margin:0 0 12px;font-size:.92rem;color:#475569">Sealed drivers for wet and outdoor use. -30 to +60&deg;C. Signs, facades, fountains.</p><a href="/products/ip67/" style="color:#2563eb;font-weight:600;font-size:.9rem;text-decoration:none">Specs &rarr;</a></div>
-<div style="border:1px solid #e2e8f0;border-radius:12px;padding:20px;background:#fff"><h3 style="margin:0 0 8px;font-size:1.05rem"><a href="/products/ip65/" style="color:#0f172a;text-decoration:none">IP43 rainproof &middot; 100-600W</a></h3><p style="margin:0 0 12px;font-size:.92rem;color:#475569">Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.</p><a href="/products/ip65/" style="color:#2563eb;font-weight:600;font-size:.9rem;text-decoration:none">Specs &rarr;</a></div>
+<div style="border:1px solid #e2e8f0;border-radius:12px;padding:20px;background:#fff"><h3 style="margin:0 0 8px;font-size:1.05rem"><a href="/products/ip43/" style="color:#0f172a;text-decoration:none">IP43 rainproof &middot; 100-600W</a></h3><p style="margin:0 0 12px;font-size:.92rem;color:#475569">Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.</p><a href="/products/ip43/" style="color:#2563eb;font-weight:600;font-size:.9rem;text-decoration:none">Specs &rarr;</a></div>
 </div>
 <p style="margin-top:4px"><a href="/products/" class="btn-s">See the full catalog &rarr;</a></p>
 
@@ -107,7 +107,7 @@ about_body = '''
 <p>Certificates follow the destination market: CE and RoHS for Europe, UL for North America, BIS for India, and CB / ENEC where required. Every shipment leaves with a commercial invoice, packing list, certificate of origin, and the model-specific test reports, with original documents sent together with the goods.</p>
 
 <h2>OEM and ODM</h2>
-<p>We build custom drivers for clients in Germany, Brazil, and Saudi Arabia. The minimum is 500 pcs for custom tooling, and tooling is free on repeat orders over 2,000 pcs. Send us your spec sheet and we return a quote, a sample lead time, and the certification plan for your target market.</p>
+<p>We build custom drivers for clients in Germany, Brazil, and Saudi Arabia. The minimum is 500 pcs for custom OEM/ODM. Send us your spec sheet and we return a quote, a sample lead time, and the certification plan for your target market.</p>
 
 <h2>Why buy factory direct</h2>
 <p>Buying from the manufacturer removes the trader margin and shortens the path from a design change to shipment. You can also request the exact certificate package your market needs instead of a generic one. Every shipment includes a commercial invoice, packing list, certificate of origin, and CE/RoHS reports, with original documents shipped with the goods.</p>
@@ -137,10 +137,10 @@ faq_qa = [
  ("What is the minimum order quantity?", "50 pieces per model for stock items. 500 pieces for custom OEM. We do not accept 1-piece orders."),
  ("What certifications do you have?", "CE and RoHS on every model. UL is per model and costs extra. We send certificate PDFs before you order. BIS certified for the India market."),
  ("What is the warranty?", "3 years on stock items. OEM warranty is defined in the contract. Warranty does not cover lightning, water damage, or incorrect wiring."),
- ("Do you do OEM?", "Yes. Minimum 500 pcs. Send us your spec sheet. Tooling is charged on the first order and free on repeat orders over 2,000 pcs."),
+ ("Do you do OEM?", "Yes. Minimum 500 pcs. Send us your spec sheet and we will quote the equivalent."),
  ("What are the payment terms?", "New customers: 30% T/T deposit, 70% before shipment. After 3 orders we can discuss L/C. We do not accept credit cards for bulk orders."),
  ("What is the lead time?", "Stock: 3-7 days. OEM: 25-30 days. Samples: 5 days, charged plus shipping, refunded on a bulk order."),
- ("Which input voltages do your drivers support?", "Adapters accept 100-240V AC universal. Indoor drivers are 190-264V AC; IP67 are 190-340V AC; IP43 rainproof are 190-264V AC. Confirm the range for your market."),
+ ("Which input voltages do your drivers support?", "Adapters accept 100-240V AC universal. Indoor drivers are 190-264V AC; IP67 are 90-305V AC; IP43 rainproof are 190-264V AC. Confirm the range for your market."),
  ("How do I choose IP20, IP43, or IP67?", "IP20 for indoor dry locations. IP43 rainproof for covered semi-outdoor installs. IP67 for full outdoor and wet environments such as fountains and marine lighting."),
  ("Can I order a sample before a bulk order?", "Yes. Samples ship in about 5 days and are charged at unit price plus shipping. The sample fee is refunded against your first bulk order. Most buyers test one or two units on their own fixtures before committing."),
  ("Should I choose 12V or 24V?", "24V is the safer default for anything longer than a few metres: at the same power it halves the current, so you lose less voltage over the cable and can run longer strips. 12V is fine for short runs, channel letters, and small fixtures already wired for 12V. Tell us the run length and we will size it for you."),
@@ -249,7 +249,7 @@ PRODUCTS = [
     ('products/adapters', 'LED Adapters (5-200W)', '/images/product-adapter.webp'),
     ('products/indoor', 'Indoor LED Drivers (6-1000W)', '/images/product-indoor.webp'),
     ('products/ip67', 'IP67 Waterproof LED Drivers (10-400W)', '/images/product-waterproof.webp'),
-    ('products/ip65', 'IP43 Rainproof LED Drivers (100-600W)', '/images/product-rainproof.webp'),
+    ('products/ip43', 'IP43 Rainproof LED Drivers (100-600W)', '/images/product-rainproof.webp'),
     ('products/cgs', 'CGS Slim LED Drivers (24-200W)', CGS_MODELS[0]['img']),
 ]
 
@@ -259,7 +259,7 @@ PRODUCT_COMPARE = {
     'products/adapters': ('5W - 200W', 'IP20 (indoor)', 'AC 100-240V universal', 'DC 5/12/24/36/48V'),
     'products/indoor':   ('6W - 1000W', 'IP20', 'AC 190-264V', 'DC 5/12/24/36/48V'),
     'products/ip67':     ('10W - 400W', 'IP67', 'AC 90-305V', 'DC 5/12/24/36/48V'),
-    'products/ip65':     ('100W - 600W', 'IP43', 'AC 190-264V', 'DC 5/12/24/36/48V'),
+    'products/ip43':     ('100W - 600W', 'IP43', 'AC 190-264V', 'DC 5/12/24/36/48V'),
     'products/cgs':      ('24W - 200W', 'IP20', 'AC 190-240V', 'DC 5/12/24/36/48V'),
 }
 
@@ -286,9 +286,9 @@ def _compare_table(current):
 # product path -> (spec sheet filename, <select> value used by the inquiry form)
 SPEC_PDF = {
     'products/adapters': ('chugao-led-adapters-5-200w.pdf', 'adapter'),
-    'products/indoor': ('chugao-indoor-led-drivers-50-400w.pdf', 'indoor'),
+    'products/indoor': ('chugao-indoor-led-drivers-6-1000w.pdf', 'indoor'),
     'products/ip67': ('chugao-ip67-waterproof-led-drivers-10-400w.pdf', 'waterproof'),
-    'products/ip65': ('chugao-ip65-rainproof-led-drivers-100-600w.pdf', 'rainproof'),
+    'products/ip43': ('chugao-ip43-rainproof-led-drivers-100-600w.pdf', 'rainproof'),
 }
 
 
@@ -579,7 +579,7 @@ product_page('products/ip67.html', 'IP67 Waterproof LED Drivers (10-400W)',
 <h2>Where IP67 drivers are used</h2>
 <p>IP67 drivers go where water is. Use them for outdoor LED strips, garden and landscape lighting, fountains, pools, and marine or coastal installs. The fully sealed silicone potting blocks water and salt spray.</p>
 <h2>How to size a waterproof driver</h2>
-<p>Total the LED load, add a 20% margin, and pick a model rated above that sum. For hot environments or sealed enclosures, leave extra headroom so the driver runs cool. The 190-340V input covers most international sites.</p>
+<p>Total the LED load, add a 20% margin, and pick a model rated above that sum. For hot environments or sealed enclosures, leave extra headroom so the driver runs cool. The 90-305V input covers most international sites.</p>
 <h2>What is built in</h2>
 <p>Sealed potting, salt-spray resistance, and over-voltage, over-current, over-temperature, and short-circuit protection. Rated for full outdoor and wet use - not for permanent submersion.</p>
 ''',
@@ -614,7 +614,7 @@ product_page('products/ip67.html', 'IP67 Waterproof LED Drivers (10-400W)',
     compare=COMPARE_IP67,
     title="IP67 Waterproof LED Driver Manufacturer, 10-400W",
     meta_desc="China IP67 waterproof LED driver manufacturer: 10-400W, fully potted, salt-spray tested, 12V/24V. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
-product_page('products/ip65.html', 'IP43 Rainproof LED Drivers (100-600W)',
+product_page('products/ip43.html', 'IP43 Rainproof LED Drivers (100-600W)',
     '100W - 600W', 'IP43', 'Metal case with mesh vents, corrosion resistant',
     'Rainproof drivers for signage, billboards, and semi-outdoor installations. Metal housing with ventilation.',
     'Metal-case IP43 rainproof LED drivers, 100W-600W, for signage and semi-outdoor.', '/images/product-rainproof.webp',
@@ -906,8 +906,8 @@ SKU_SPECS = [
        title='CGF-400W IP67 Waterproof LED Driver 12V/24V | CHUGAO OEM ODM',
        meta_desc='China CGF-400W 400W IP67 waterproof LED driver, 12V/24V. Fully potted, salt-spray tested, CE/RoHS, 3-year warranty.'),
   # --- IP43 rainproof ---
-  dict(slug='fyg-400w', model='FYG-400W', line='ip65', line_name='IP43 Rainproof LED Drivers (100-600W)',
-       line_url='/products/ip65/', img='/images/product-rainproof.webp', inq='rainproof',
+  dict(slug='fyg-400w', model='FYG-400W', line='ip43', line_name='IP43 Rainproof LED Drivers (100-600W)',
+       line_url='/products/ip43/', img='/images/product-rainproof.webp', inq='rainproof',
        watt='400W', volt='DC 12V / 24V', ip='IP43', inp='AC 190-264V', eff='≥88%',
        prot='OVP / OCP / SCP', temp='-20 ~ +50°C', life='30,000h', warranty='3 Years',
        blurb='FYG-400W IP43 rainproof LED driver, 12V / 24V, metal case.',
@@ -915,8 +915,8 @@ SKU_SPECS = [
        application='Signage, billboards, channel letters and semi-outdoor installs exposed to rain and dust.',
        title='FYG-400W IP43 Rainproof LED Driver 12V/24V | CHUGAO OEM ODM',
        meta_desc='China FYG-400W 400W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
-  dict(slug='fyg-600w', model='FYG-600W', line='ip65', line_name='IP43 Rainproof LED Drivers (100-600W)',
-       line_url='/products/ip65/', img='/images/product-rainproof.webp', inq='rainproof',
+  dict(slug='fyg-600w', model='FYG-600W', line='ip43', line_name='IP43 Rainproof LED Drivers (100-600W)',
+       line_url='/products/ip43/', img='/images/product-rainproof.webp', inq='rainproof',
        watt='600W', volt='DC 12V / 24V', ip='IP43', inp='AC 190-264V', eff='≥88%',
        prot='OVP / OCP / SCP', temp='-20 ~ +50°C', life='30,000h', warranty='3 Years',
        blurb='FYG-600W IP43 rainproof LED driver, 12V / 24V, metal case.',
