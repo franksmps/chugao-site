@@ -7,9 +7,9 @@ files = [
     "ru/index.html", "zh/index.html", "index.html",
     "blog-1.html", "blog-2.html", "blog-3.html", "blog-4.html", "blog-5.html",
     "products/adapters/index.html", "products/indoor/index.html",
-    "products/ip65/index.html", "products/ip67/index.html",
+    "products/ip43/index.html", "products/ip67/index.html",
     "src/index.html", "src/products/adapters.html", "src/products/indoor.html",
-    "src/products/ip65.html", "src/products/ip67.html",
+    "src/products/ip43.html", "src/products/ip67.html",
 ]
 
 for f in files:
