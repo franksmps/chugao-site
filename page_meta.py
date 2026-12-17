@@ -31,7 +31,7 @@ PAGE_META = {
     'products/adapters': {
         'en': {
             'title': "LED Adapter Manufacturer 5-200W | OEM ODM, MOQ 50 pcs",
-            'desc': "China LED adapter manufacturer: 5-200W 12V/24V AC/DC adapters for strips, modules and signage. OEM ODM, 50 pcs MOQ, 48h burn-in, 3-year warranty, CE RoHS.",
+            'desc': "China LED adapter manufacturer: 5-200W 12V/24V AC/DC adapters for strips, modules and signage. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
             'title': "LED 适配器厂家 5-200W | OEM ODM，起订 50 台",
@@ -76,8 +76,8 @@ PAGE_META = {
     },
     'products/indoor': {
         'en': {
-            'title': "Indoor LED Driver Manufacturer 50-400W | OEM ODM MOQ 50",
-            'desc': "China indoor LED driver manufacturer: 50-400W constant voltage, active PFC, fan-less. OEM ODM, 50 pcs MOQ, 48h burn-in, 3-year warranty, CE RoHS.",
+            'title': "Indoor LED Driver Manufacturer 6-1000W | OEM ODM MOQ 50",
+            'desc': "China indoor LED driver manufacturer: 6-1000W constant voltage, fan-less. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
             'title': "室内 LED 驱动电源厂家 50-400W | OEM ODM 起订 50 台",
@@ -123,7 +123,7 @@ PAGE_META = {
     'products/ip67': {
         'en': {
             'title': "IP67 Waterproof LED Driver Manufacturer, 10-400W",
-            'desc': "China IP67 waterproof LED driver manufacturer: 10-400W, fully potted, salt-spray tested, 12V/24V. OEM ODM, 50 pcs MOQ, 48h burn-in, 3-year warranty, CE RoHS.",
+            'desc': "China IP67 waterproof LED driver manufacturer: 10-400W, fully potted, salt-spray tested, 12V/24V. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
             'title': "IP67 防水 LED 驱动电源厂家，10-400W",
@@ -168,8 +168,8 @@ PAGE_META = {
     },
     'products/ip65': {
         'en': {
-            'title': "IP65 Rainproof LED Driver Manufacturer, 100-600W",
-            'desc': "China IP65 rainproof LED driver manufacturer for signage and billboards: 100-600W, 12V/24V. OEM ODM, 50 pcs MOQ, 48h burn-in, 3-year warranty, CE RoHS.",
+            'title': "IP43 Rainproof LED Driver Manufacturer, 100-600W",
+            'desc': "China IP43 rainproof LED driver manufacturer for signage and billboards: 100-600W, 12V/24V. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
             'title': "IP65 防雨 LED 驱动电源厂家，100-600W",
@@ -213,8 +213,8 @@ PAGE_META = {
         },
     },
     'products': {
-        'en': {'title': "LED Power Supply Catalog | Adapters, Indoor, IP67, IP65 | CHUGAO",
-               'desc': "CHUGAO LED power supply catalog: 5-200W adapters, 50-400W indoor, 10-400W IP67, 100-600W IP65. OEM ODM, MOQ 50, CE RoHS, 42 countries."},
+        'en': {'title': "LED Power Supply Catalog | Adapters, Indoor, IP67, IP43 | CHUGAO",
+               'desc': "CHUGAO LED power supply catalog: 5-200W adapters, 6-1000W indoor, 10-400W IP67, 100-600W IP43. OEM ODM, MOQ 50, CE RoHS, 42 countries."},
         'zh': {'title': "LED 电源产品总览 | 适配器·室内·IP67·IP65 | CHUGAO",
                'desc': "楚高 LED 电源产品总览：5-200W 适配器、50-400W 室内驱动、10-400W IP67 与 100-600W IP65。OEM ODM，起订 50 台，CE RoHS，出口 42 国。"},
         'es': {'title': "Catálogo de fuentes LED | adaptadores, interior, IP67, IP65 | CHUGAO",
@@ -388,7 +388,7 @@ PAGE_META.update({
         'it': {'desc': "Ordine minimo, certificazioni (CE/RoHS/UL/BIS), garanzia, OEM, termini di pagamento, tempi di consegna e come scegliere il grado IP di un driver LED."},
     },
     'certs': {
-        'en': {'desc': "CHUGAO LED power supplies carry CE and RoHS on every model, UL per model, and BIS for India on request. Certificate PDFs provided before order."},
+        'en': {'desc': "CHUGAO LED power supplies carry CE and RoHS on every model, UL per model, and BIS certified for India. Certificate PDFs provided before order."},
         'zh': {'desc': "楚高 LED 电源全系通过 CE 与 RoHS，UL 按型号申请，印度 BIS 可按需办理。下单前提供证书 PDF。"},
         'es': {'desc': "Las fuentes LED CHUGAO llevan CE y RoHS en todos los modelos, UL por modelo y BIS para India bajo pedido. PDF de certificados antes del pedido."},
         'pt': {'desc': "As fontes LED CHUGAO têm CE e RoHS em todos os modelos, UL por modelo e BIS para a Índia sob consulta. PDF dos certificados antes do pedido."},
