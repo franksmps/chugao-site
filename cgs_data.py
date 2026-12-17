@@ -43,7 +43,7 @@ TXT = {
    moq='MOQ', lead='Lead time', payment='Payment', apps='Typical applications',
    cert_text='The label carries EAC, CE and RoHS 2011/65/EU marks. UL is handled per model on request; matching certificate PDFs are sent before the order.',
    custom='OEM and ODM', cta='Get a quote for', more_models='Other CGS models', other_lines='Other CHUGAO lines',
-   qc='QC and service', qc_text='Every unit runs a 48-hour full-load burn-in before packing. Stock items carry a 3-year warranty; OEM terms are written into the contract.'),
+   qc='QC and service', qc_text='Every unit runs a routine 2-hour aging test before packing. Stock items carry a 3-year warranty; OEM terms are written into the contract.'),
  'zh': dict(home='首页', products='产品', series='CGS 超薄驱动', nav='CGS 超薄驱动',
    h1='CGS 超薄恒压 LED 驱动电源',
    intro='12V 与 24V 恒压输出，24W 至 200W，14mm 超薄金属外壳。190-240Vac 输入，IP20，铭牌带 EAC/CE/RoHS 标志。',
@@ -265,7 +265,7 @@ def cgs_line_body(lang):
 <h2>''' + _e(t['qc']) + '''</h2>
 <p>''' + _e(t['qc_text']) + '''</p>
 ''' + _cta(t, 'CGS series') + '''
-<p><a href="/products/indoor/">Indoor LED Drivers (50-400W)</a> &nbsp;·&nbsp; <a href="/blog-8/">How to size an LED power supply</a></p>
+<p><a href="/products/indoor/">Indoor LED Drivers (6-1000W)</a> &nbsp;·&nbsp; <a href="/blog-8/">How to size an LED power supply</a></p>
 </div></section></main>'''
 
 
