@@ -94,7 +94,7 @@ BLOG_META = {
     },
     'blog-2': {
         'es': {
-            'title': "IP20 frente a IP43, IP67 e IP68 | Notas de Campo CHUGAO",
+            'title': "IP20 frente a IP65, IP67 e IP68 | Notas de Campo CHUGAO",
             'desc': "Grado IP explicado para fuentes LED: qué significan los números, dónde se usa cada grado y cómo elegir el adecuado para su proyecto.",
         },
         'zh': {

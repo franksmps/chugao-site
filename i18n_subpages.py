@@ -2780,7 +2780,7 @@ SUBTR_EXTEND = {
         "<a href=\"/oem-odm/\">OEM & ODM</a>": "<a href=\"/oem-odm/\">OEM y ODM</a>",
         "Pick the Right LED Power Supply in 3 Steps": "Elija la fuente de alimentación LED adecuada en 3 pasos",
         "LED Driver Lifespan: MTBF, L70, and How Long They Really Last": "Vida útil de los drivers LED: MTBF, L70 y cuánto duran realmente",
-        "IP20 vs IP65 vs IP67 vs IP68": "IP20 frente a IP43, IP67 e IP68",
+        "IP20 vs IP65 vs IP67 vs IP68": "IP20 frente a IP65, IP67 e IP68",
         "<h2>Ordering</h2>": "<h2>Realizar un pedido</h2>",
         "<strong>Minimum order:</strong> 50 pieces per stock model, 500 pieces for OEM.": "<strong>Pedido mínimo:</strong> 50 unidades por modelo en stock, 500 unidades para OEM.",
         "<strong>Lead time:</strong> stock 3-7 days, OEM 25-30 days.": "<strong>Plazo de entrega:</strong> stock 3-7 días, OEM 25-30 días.",

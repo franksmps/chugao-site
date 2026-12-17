@@ -524,7 +524,7 @@ BLOG_BODY['es']['blog-11'] = """<main class="article">
   <a class="rel-card" href="/blog-10/"><span class="rel-cat">Guía técnica</span><span class="rel-title">Dimming de driver LED explicado: 0-10V, PWM, DALI y TRIAC</span></a>
   <a class="rel-card" href="/blog-5/"><span class="rel-cat">Análisis técnico</span><span class="rel-title">Vida útil del driver LED: MTBF, L70 y cuánto duran realmente</span></a>
   <a class="rel-card" href="/blog-9/"><span class="rel-cat">Guía técnica</span><span class="rel-title">Fuente LED de tensión constante frente a corriente constante: ¿cuál necesita?</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guía técnica</span><span class="rel-title">IP20 frente a IP43 frente a IP67 frente a IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guía técnica</span><span class="rel-title">IP20 frente a IP65 frente a IP67 frente a IP68</span></a>
   </div>
 </section>
 
@@ -605,7 +605,7 @@ BLOG_BODY['es']['blog-12'] = """<main class="article">
   <div class="rel-grid">
   <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guía técnica</span><span class="rel-title">Driver LED IP67 frente a IP43: ¿qué protección necesita?</span></a>
   <a class="rel-card" href="/blog-13/"><span class="rel-cat">Guía del comprador</span><span class="rel-title">Elegir una fuente LED para exteriores y sitios extremos</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guía técnica</span><span class="rel-title">IP20 frente a IP43 frente a IP67 frente a IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guía técnica</span><span class="rel-title">IP20 frente a IP65 frente a IP67 frente a IP68</span></a>
   <a class="rel-card" href="/blog-11/"><span class="rel-cat">Guía del comprador</span><span class="rel-title">Drivers LED sin PFC: dónde encajan y qué comprobar</span></a>
   </div>
 </section>
@@ -677,7 +677,7 @@ BLOG_BODY['es']['blog-13'] = """<main class="article">
   <div class="rel-grid">
   <a class="rel-card" href="/blog-6/"><span class="rel-cat">Guía técnica</span><span class="rel-title">Driver LED IP67 frente a IP43: ¿qué protección necesita?</span></a>
   <a class="rel-card" href="/blog-12/"><span class="rel-cat">Guía técnica</span><span class="rel-title">Protección contra sobretensiones para drivers LED: rayos y transitorios</span></a>
-  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guía técnica</span><span class="rel-title">IP20 frente a IP43 frente a IP67 frente a IP68</span></a>
+  <a class="rel-card" href="/blog-2/"><span class="rel-cat">Guía técnica</span><span class="rel-title">IP20 frente a IP65 frente a IP67 frente a IP68</span></a>
   <a class="rel-card" href="/blog-8/"><span class="rel-cat">Guía técnica</span><span class="rel-title">Cómo dimensionar una fuente LED: vatios, margen e inrush</span></a>
   </div>
 </section>
