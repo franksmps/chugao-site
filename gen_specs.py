@@ -50,11 +50,11 @@ SHEETS = [
             ("Ingress protection", "IP20"),
             ("Input voltage", "AC 190-264V"),
             ("Output voltage", "DC 5 / 12 / 24 / 36 / 48V"),
-            ("Efficiency", "\u226588%"),
+            ("Efficiency", ">=88%"),
             ("Power factor", "Non-PFC design"),
-            ("Ripple and noise", "\u2264100mV"),
+            ("Ripple and noise", "<=100mV"),
             ("Surge protection", "4kV"),
-            ("Operating temperature", "-30\u00b0C to +60\u00b0C"),
+            ("Operating temperature", "-30C to +60C"),
             ("MTBF", "100,000 hours"),
             ("Warranty", "3 years"),
             ("Key features", "Fan-less silent operation, non-PFC design"),
@@ -74,11 +74,11 @@ SHEETS = [
             ("Ingress protection", "IP43 (metal case)"),
             ("Input voltage", "AC 190-264V"),
             ("Output voltage", "DC 5 / 12 / 24 / 36 / 48V"),
-            ("Efficiency", "\u226588%"),
+            ("Efficiency", ">=88%"),
             ("Power factor", "Non-PFC design"),
-            ("Ripple and noise", "\u2264120mV"),
+            ("Ripple and noise", "<=120mV"),
             ("Surge protection", "6kV"),
-            ("Operating temperature", "-30\u00b0C to +60\u00b0C"),
+            ("Operating temperature", "-30C to +60C"),
             ("MTBF", "100,000 hours"),
             ("Warranty", "3 years"),
             ("Key features", "Metal case with mesh vents, corrosion resistant"),
@@ -98,11 +98,11 @@ SHEETS = [
             ("Ingress protection", "IP67 (potting)"),
             ("Input voltage", "AC 90-305V"),
             ("Output voltage", "DC 5 / 12 / 24 / 36 / 48V"),
-            ("Efficiency", "\u226587%"),
+            ("Efficiency", ">=87%"),
             ("Power factor", "Non-PFC design"),
-            ("Ripple and noise", "\u2264100mV"),
+            ("Ripple and noise", "<=100mV"),
             ("Surge protection", "6kV"),
-            ("Operating temperature", "-30\u00b0C to +60\u00b0C"),
+            ("Operating temperature", "-30C to +60C"),
             ("MTBF", "80,000 hours"),
             ("Warranty", "3 years"),
             ("Key features", "Fully sealed silicone potting, salt-spray tested"),
@@ -122,10 +122,10 @@ SHEETS = [
             ("Ingress protection", "IP20 (indoor)"),
             ("Input voltage", "AC 100-240V universal"),
             ("Output voltage", "DC 5 / 12 / 24 / 36 / 48V"),
-            ("Efficiency", "\u226583%"),
-            ("Ripple and noise", "\u2264120mV"),
+            ("Efficiency", ">=83%"),
+            ("Ripple and noise", "<=120mV"),
             ("Surge protection", "4kV"),
-            ("Operating temperature", "-20\u00b0C to +50\u00b0C"),
+            ("Operating temperature", "-20C to +50C"),
             ("MTBF", "50,000 hours"),
             ("Warranty", "3 years"),
             ("Key features", "Wall-mount and desktop, universal input, four protections"),
@@ -140,7 +140,7 @@ SHEETS = [
 
 def draw(sheet, outdir="specs"):
     path = os.path.join(outdir, sheet["file"])
-    c = canvas.Canvas(path, pagesize=A4)
+    c = canvas.Canvas(path, pagesize=A4, pageCompression=0)
     c.setTitle(f"CHUGAO {sheet['title']} - Specification Sheet")
     c.setAuthor("Zhongshan Chugao Electronic Technology Co., Ltd.")
     w, h = A4
@@ -152,7 +152,7 @@ def draw(sheet, outdir="specs"):
     y -= 7 * mm
     c.setFillColor(GREY)
     c.setFont("Helvetica", 8.5)
-    c.drawString(x, y, "ZHONGSHAN CHUGAO ELECTRONIC TECHNOLOGY CO., LTD. \u00b7 LED SWITCHING POWER SUPPLIES SINCE 2008")
+    c.drawString(x, y, "ZHONGSHAN CHUGAO ELECTRONIC TECHNOLOGY CO., LTD. - LED SWITCHING POWER SUPPLIES SINCE 2008")
     y -= 4 * mm
     c.setStrokeColor(BLUE)
     c.setLineWidth(1.2)
@@ -228,7 +228,7 @@ def draw(sheet, outdir="specs"):
     c.setFillColor(GREY)
     c.setFont("Helvetica", 8)
     c.drawString(x, fy - 2 * mm,
-                 "Specification sheet revision 2026-12. Values are typical at 25\u00b0C full load and may change without notice;")
+                 "Specification sheet revision 2026-12. Values are typical at 25C full load and may change without notice;")
     c.drawString(x, fy - 6 * mm, "request a certified datasheet for project submittals.")
     c.showPage()
     c.save()

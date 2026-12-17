@@ -1,0 +1,211 @@
+%PDF-1.4
+%xxxx ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 8 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 7 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/PageMode /UseNone /Pages 7 0 R /Type /Catalog
+>>
+endobj
+6 0 obj
+<<
+/Author (Zhongshan Chugao Electronic Technology Co., Ltd.) /CreationDate (D:20261217141351+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261217141351+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (CHUGAO IP43 Rainproof LED Drivers \(100-600W\) - Specification Sheet) /Trapped /False
+>>
+endobj
+7 0 obj
+<<
+/Count 1 /Kids [ 4 0 R ] /Type /Pages
+>>
+endobj
+8 0 obj
+<<
+/Length 6125
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+0 .341176 .721569 rg
+BT /F2 20 Tf 24 TL ET
+BT 1 0 0 1 51.02362 790.8661 Tm (CHUGAO Power) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 8.5 Tf 10.2 TL ET
+BT 1 0 0 1 51.02362 771.0236 Tm (ZHONGSHAN CHUGAO ELECTRONIC TECHNOLOGY CO., LTD. - LED SWITCHING POWER SUPPLIES SINCE 2008) Tj T* ET
+0 .341176 .721569 RG
+1.2 w
+n 51.02362 759.685 m 544.252 759.685 l S
+.039216 .101961 .180392 rg
+BT /F2 17 Tf 20.4 TL ET
+BT 1 0 0 1 51.02362 725.6693 Tm (IP43 Rainproof LED Drivers \(100-600W\)) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 51.02362 705.8268 Tm (Metal-case IP43 rainproof drivers for signage, billboards, channel letters and covered) Tj T* ET
+BT 1 0 0 1 51.02362 690.2362 Tm (semi-outdoor installations.) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+0 .341176 .721569 rg
+BT 1 0 0 1 51.02362 659.0551 Tm (ELECTRICAL & ENVIRONMENTAL) Tj T* ET
+.886275 .909804 .941176 RG
+.6 w
+n 51.02362 650.5512 m 544.252 650.5512 l S
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 630.1417 Tm (Power range) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 630.1417 Tm (100W - 600W) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 609.7323 Tm (Ingress protection) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 609.7323 Tm (IP43 \(metal case\)) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 589.3228 Tm (Input voltage) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 589.3228 Tm (AC 190-264V) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 568.9134 Tm (Output voltage) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 568.9134 Tm (DC 5 / 12 / 24 / 36 / 48V) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 548.5039 Tm (Efficiency) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 548.5039 Tm (>=88%) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 528.0945 Tm (Power factor) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 528.0945 Tm (Non-PFC design) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 507.685 Tm (Ripple and noise) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 507.685 Tm (<=120mV) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 487.2756 Tm (Surge protection) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 487.2756 Tm (6kV) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 466.8661 Tm (Operating temperature) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 466.8661 Tm (-30C to +60C) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 446.4567 Tm (MTBF) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 446.4567 Tm (100,000 hours) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 426.0472 Tm (Warranty) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 426.0472 Tm (3 years) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 56.69291 405.6378 Tm (Key features) Tj T* ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 226.7717 405.6378 Tm (Metal case with mesh vents, corrosion resistant) Tj T* ET
+0 .341176 .721569 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 51.02362 371.622 Tm (AVAILABLE POWER RATINGS) Tj T* ET
+BT 1 0 0 1 311.811 371.622 Tm (PROTECTION & COMPLIANCE) Tj T* ET
+.886275 .909804 .941176 RG
+n 51.02362 363.1181 m 544.252 363.1181 l S
+BT /F2 10 Tf 12 TL ET
+.278431 .333333 .411765 rg
+BT 1 0 0 1 56.69291 343.2756 Tm (Power) Tj T* ET
+BT 1 0 0 1 141.7323 343.2756 Tm (Output) Tj T* ET
+BT /F1 10.5 Tf 12.6 TL ET
+.039216 .101961 .180392 rg
+BT 1 0 0 1 56.69291 322.8661 Tm (100W) Tj T* ET
+BT 1 0 0 1 141.7323 322.8661 Tm (12V / 24V) Tj T* ET
+BT 1 0 0 1 56.69291 302.4567 Tm (150W) Tj T* ET
+BT 1 0 0 1 141.7323 302.4567 Tm (12V / 24V) Tj T* ET
+BT 1 0 0 1 56.69291 282.0472 Tm (200W) Tj T* ET
+BT 1 0 0 1 141.7323 282.0472 Tm (12V / 24V) Tj T* ET
+BT 1 0 0 1 56.69291 261.6378 Tm (300W) Tj T* ET
+BT 1 0 0 1 141.7323 261.6378 Tm (12V / 24V) Tj T* ET
+BT 1 0 0 1 56.69291 241.2283 Tm (400W) Tj T* ET
+BT 1 0 0 1 141.7323 241.2283 Tm (12V / 24V) Tj T* ET
+BT 1 0 0 1 56.69291 220.8189 Tm (500W) Tj T* ET
+BT 1 0 0 1 141.7323 220.8189 Tm (12V / 24V) Tj T* ET
+BT 1 0 0 1 56.69291 200.4094 Tm (600W) Tj T* ET
+BT 1 0 0 1 141.7323 200.4094 Tm (12V / 24V) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 311.811 347.2441 Tm (Over-voltage, over-current, over-temperature and) Tj T* ET
+BT 1 0 0 1 311.811 331.3701 Tm (short-circuit protection) Tj T* ET
+BT 1 0 0 1 311.811 299.622 Tm (CE and RoHS standard on every model) Tj T* ET
+BT 1 0 0 1 311.811 267.874 Tm (UL available per model \(4-6 weeks from order) Tj T* ET
+BT 1 0 0 1 311.811 252 Tm (confirmation\)) Tj T* ET
+BT 1 0 0 1 311.811 220.252 Tm (BIS certified for India) Tj T* ET
+BT 1 0 0 1 311.811 188.5039 Tm (Routine 2-hour aging test before packing) Tj T* ET
+0 .341176 .721569 rg
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 311.811 165.8268 Tm (COMMERCIAL TERMS) Tj T* ET
+.039216 .101961 .180392 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 311.811 149.9528 Tm (MOQ: 50 pcs per stock model; 500 pcs for custom OEM) Tj T* ET
+BT 1 0 0 1 311.811 134.0787 Tm (Lead time: 3-7 days stock; 25-30 days OEM; 5 days) Tj T* ET
+BT 1 0 0 1 311.811 118.2047 Tm (samples) Tj T* ET
+BT 1 0 0 1 311.811 102.3307 Tm (Payment: 30% T/T deposit, 70% before shipment) Tj T* ET
+BT 1 0 0 1 311.811 86.45669 Tm (Warranty: see table above; excludes lightning, water) Tj T* ET
+BT 1 0 0 1 311.811 70.58268 Tm (ingress and miswiring) Tj T* ET
+.886275 .909804 .941176 RG
+n 51.02362 79.37008 m 544.252 79.37008 l S
+0 .341176 .721569 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 51.02362 65.19685 Tm (https://www.chugaopower.com/products/ip43/) Tj T* ET
+.278431 .333333 .411765 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 51.02362 51.02362 Tm (Specification sheet revision 2026-12. Values are typical at 25C full load and may change without notice;) Tj T* ET
+BT 1 0 0 1 51.02362 39.68504 Tm (request a certified datasheet for project submittals.) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000524 00000 n 
+0000000592 00000 n 
+0000000952 00000 n 
+0000001011 00000 n 
+trailer
+<<
+/ID 
+[<a926112b78ab59774c2687f18a201e7d><a926112b78ab59774c2687f18a201e7d>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 6 0 R
+/Root 5 0 R
+/Size 9
+>>
+startxref
+7187
+%%EOF
