@@ -1,0 +1,38 @@
+# CHUGAO LED Power Supplies
+
+> Zhongshan Chugao Power Supply Company (CHUGAO), in business since 2008, is a factory-direct manufacturer of constant-voltage LED power supplies and LED drivers in Guzhen, Zhongshan, Guangdong, China. Own 6,000 m² factory, production in-house, exporting to 42 countries. Contact: info@chugaopower.com, Tel/WhatsApp +86 189-3337-3873.
+
+Key facts for buyers:
+- Product lines: Indoor IP20 6W-1000W; Rainproof IP43 100W-600W (covered semi-outdoor); Waterproof IP67 10W-400W (salt-spray tested, full outdoor/wet); Ultra Slim 24W-200W; Adapters 5W-200W.
+- DC output: 5V / 12V / 24V / 36V / 48V.
+- Input: Adapters AC 100-240V universal; Indoor AC 190-264V; IP43 AC 190-264V; IP67 AC 90-305V.
+- Most models are non-PFC designs; confirm the exact specification of the model required.
+- Certifications: CE and RoHS on every model; BIS certified; UL on selected models; ISO 9001.
+- Testing: routine 2-hour aging test on every unit before shipment.
+- MOQ: 50 pcs per model for stock items; OEM from 500 pcs.
+- Lead time: stock 3-7 days; OEM 25-30 days; samples 5 days.
+- Warranty: 3 years on stock models.
+- Payment: 30% deposit, 70% before shipment. FOB Shenzhen / Zhongshan.
+
+## Products
+
+- [All products](https://www.chugaopower.com/products/): full range overview and line comparison
+- [Indoor LED drivers IP20 6W-1000W](https://www.chugaopower.com/products/indoor/)
+- [Rainproof LED drivers IP43 100W-600W](https://www.chugaopower.com/products/ip43/)
+- [Waterproof LED drivers IP67 10W-400W](https://www.chugaopower.com/products/ip67/)
+- [LED adapters 5W-200W](https://www.chugaopower.com/products/adapters/)
+- [CGS ultra-slim series](https://www.chugaopower.com/products/cgs/)
+
+## Specifications
+
+- [Indoor drivers datasheet (PDF)](https://www.chugaopower.com/specs/chugao-indoor-led-drivers-6-1000w.pdf)
+- [IP43 rainproof drivers datasheet (PDF)](https://www.chugaopower.com/specs/chugao-ip43-rainproof-led-drivers-100-600w.pdf)
+- [IP67 waterproof drivers datasheet (PDF)](https://www.chugaopower.com/specs/chugao-ip67-waterproof-led-drivers-10-400w.pdf)
+- [Adapters datasheet (PDF)](https://www.chugaopower.com/specs/chugao-led-adapters-5-200w.pdf)
+
+## Company
+
+- [About CHUGAO](https://www.chugaopower.com/about/): factory, team and history since 2008
+- [Buyer FAQ](https://www.chugaopower.com/faq/): MOQ, lead time, warranty, certifications, OEM
+- [Certifications](https://www.chugaopower.com/certs/)
+- [OEM / ODM](https://www.chugaopower.com/oem-odm/)
