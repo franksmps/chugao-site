@@ -79,6 +79,7 @@ def _find_node():
 NODE = _find_node()
 EXTRACT = os.path.join(REPO, 'extract_i18n.cjs')
 MAIN_JS = os.path.join(REPO, 'main.js')
+DICTS_JS = os.path.join(REPO, 'i18n_dicts.js')
 I18N_JSON = os.path.join(REPO, 'i18n.json')
 DOMAIN = 'https://www.chugaopower.com'
 
@@ -377,6 +378,33 @@ def build_breadcrumb(lang, page_url, h1):
             {"@type": "ListItem", "position": 2, "name": h1, "item": base + page_url},
         ],
     }
+
+def inject_inline_i18n(html, T, lang):
+    """Ship only the active language pack (+ en fallback) inline per page.
+
+    main.min.js used to embed all 11 T dictionaries (90% of its bytes) on every
+    page even though each visitor needs one. The build now injects just the two
+    relevant packs inline, so main.min.js stays a small cacheable runtime.
+    """
+    def _pack(code):
+        obj = json.dumps(T[code], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+        return 'T.' + code + '=' + obj + ';'
+
+    chunk = 'var T=window.T||{};'
+    # Only ship the en fallback when the active pack is actually missing keys.
+    if lang == 'en':
+        chunk += _pack('en')
+    elif lang in T:
+        _missing = any(k not in T[lang] for k in T['en'])
+        chunk += (_pack('en') if _missing else '') + _pack(lang)
+    else:
+        chunk += _pack('en')
+    inline = '<script>' + chunk + '</script>'
+    tag = '<script src="/main.min.js?v=5" defer></script>'
+    if tag not in html:
+        return html
+    return html.replace(tag, inline + tag, 1)
+
 
 def rewrite_urls(html):
     def fix(m):
@@ -1111,6 +1139,26 @@ def localize_corp_pages(html, lang):
     return html
 
 
+_TAG_SPLIT_RE = re.compile(r'(<[^>]+>)')
+_SKIP_OPEN_RE = re.compile(r'<(script|style|title|textarea)\b', re.I)
+_SKIP_CLOSE_RE = re.compile(r'</(script|style|title|textarea)\b', re.I)
+_ALT_RE = re.compile(r'(\balt=")([^"]*)(")')
+_FLAG_RE = re.compile(
+    r'(<span class="fb-f" title=")([^"]+)(" aria-label=")([^"]+)(">.*?<span class="fb-n">)([^<]+)(</span></span>)',
+    re.S)
+_SKU_SUB_RE = re.compile(
+    r'(<p\b[^>]*class="ss"[^>]*>)(\d+)W constant-voltage LED driver · DC (\d+)V\s+([^·<]+?) ·\s*([^<]+)(</p>)',
+    re.S)
+_SIMPLE_RE = {}
+
+def _simple_pattern(lang, simple):
+    """One compiled alternation per language instead of 30+ replace() calls on
+    every text node of every page (this used to be the build's hottest loop)."""
+    if lang not in _SIMPLE_RE:
+        keys = sorted(simple, key=len, reverse=True)
+        _SIMPLE_RE[lang] = re.compile('|'.join(re.escape(k) for k in keys)) if keys else None
+    return _SIMPLE_RE[lang]
+
 def localize_ui_chrome(html, lang):
     """Localize the remaining fixed homepage / product-page strings.
 
@@ -1124,23 +1172,23 @@ def localize_ui_chrome(html, lang):
 
     simple = UI_SIMPLE.get(lang, {})
     if simple:
-        parts = re.split(r'(<[^>]+>)', html)
+        pat = _simple_pattern(lang, simple)
+        parts = _TAG_SPLIT_RE.split(html)
         skipping = False
         for i in range(1, len(parts), 2):
             tag = parts[i]
-            if re.match(r'<(script|style|title|textarea)\b', tag, re.I):
+            if _SKIP_OPEN_RE.match(tag):
                 skipping = True
                 continue
-            if re.match(r'</(script|style|title|textarea)\b', tag, re.I):
+            if _SKIP_CLOSE_RE.match(tag):
                 skipping = False
                 continue
             if skipping or i + 1 >= len(parts):
                 continue
-            seg = parts[i + 1]
-            for en, loc in simple.items():
-                if en in seg:
-                    seg = seg.replace(en, html_lib.escape(loc, quote=False))
-            parts[i + 1] = seg
+            if pat:
+                parts[i + 1] = pat.sub(
+                    lambda m: html_lib.escape(simple[m.group(0)], quote=False),
+                    parts[i + 1])
 
         # Same strings also occur as image alt text (e.g. the CGS product
         # cross-links). Replace only exact alt values; no other attributes.
@@ -1151,7 +1199,8 @@ def localize_ui_chrome(html, lang):
             return m.group(1) + html_lib.escape(loc, quote=True) + m.group(3)
 
         for i in range(1, len(parts), 2):
-            parts[i] = re.sub(r'(\balt=")([^"]*)(")', fix_alt, parts[i])
+            if 'alt=' in parts[i]:
+                parts[i] = _ALT_RE.sub(fix_alt, parts[i])
         html = ''.join(parts)
 
     cmap = UI_COUNTRIES.get(lang, {})
@@ -1165,9 +1214,7 @@ def localize_ui_chrome(html, lang):
             return (m.group(1) + attr + m.group(3) + attr +
                     m.group(5) + html_lib.escape(loc, quote=False) + m.group(7))
 
-        html = re.sub(
-            r'(<span class="fb-f" title=")([^"]+)(" aria-label=")([^"]+)(">.*?<span class="fb-n">)([^<]+)(</span></span>)',
-            fix_flag, html, flags=re.S)
+        html = _FLAG_RE.sub(fix_flag, html)
 
     tpl = UI_SKU_SUB.get(lang)
     if tpl:
@@ -1179,9 +1226,7 @@ def localize_ui_chrome(html, lang):
                 return m.group(0)
             return m.group(1) + html_lib.escape(loc, quote=False) + m.group(6)
 
-        html = re.sub(
-            r'(<p\b[^>]*class="ss"[^>]*>)(\d+)W constant-voltage LED driver · DC (\d+)V\s+([^·<]+?) ·\s*([^<]+)(</p>)',
-            fix_sub, html, flags=re.S)
+        html = _SKU_SUB_RE.sub(fix_sub, html)
 
     return html
 
@@ -1285,6 +1330,7 @@ def build_page(rel_html, T, META):
         html = wrap_spec_tables(html)
         html = inject_knocket(html, name)
         html = inject_consent_runtime(html, lang)
+        html = inject_inline_i18n(html, T, lang)
         out_rel = out_path(url, lang)
         out_abs = os.path.join(REPO, out_rel)
         os.makedirs(os.path.dirname(out_abs), exist_ok=True)
@@ -1354,7 +1400,7 @@ def build_sitemap(entries):
 
 def main():
     if not os.path.exists(I18N_JSON):
-        r = subprocess.run([NODE, EXTRACT, MAIN_JS, I18N_JSON], capture_output=True, text=True)
+        r = subprocess.run([NODE, EXTRACT, MAIN_JS, DICTS_JS, I18N_JSON], capture_output=True, text=True)
         if r.returncode != 0:
             print(r.stderr); sys.exit(1)
     with open(I18N_JSON, encoding='utf-8') as f:

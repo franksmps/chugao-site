@@ -4,8 +4,11 @@
 const fs = require('fs');
 
 const mainJs = process.argv[2] || 'main.js';
-const out = process.argv[3] || 'i18n.json';
-const src = fs.readFileSync(mainJs, 'utf8');
+const dictsJs = process.argv[3] || 'i18n_dicts.js';
+const out = process.argv[4] || 'i18n.json';
+// Runtime code (META, switcher) lives in main.js; language packs were split
+// into i18n_dicts.js so the browser only loads the active language.
+const src = fs.readFileSync(mainJs, 'utf8') + '\n' + fs.readFileSync(dictsJs, 'utf8');
 
 // Brace-counting object extractor (string-safe)
 function extractObject(s, startIdx) {
