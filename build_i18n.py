@@ -18,6 +18,16 @@ from blog_topics import (TOPICS as BLOG_TOPICS, ALL_POSTS as BLOG_POSTS,
 from ui_chrome_i18n import (SIMPLE as UI_SIMPLE, COUNTRIES as UI_COUNTRIES,
                             SKU_SUB as UI_SKU_SUB)
 from corp_page_i18n import TEXT as CORP_TEXT, MARKUP as CORP_MARKUP
+from b17_i18n import TEXT as B17_TEXT, MARKUP as B17_MARKUP
+from mixed_i18n import TEXT as MIXED_TEXT, C200W as MIXED_C200W, C200W_PATTERN as _C200W_RE
+from mixed_i18n_extra import (CELL as MIXED_CELL, TEXT2 as MIXED_TEXT2,
+                              ALLFOUR as MIXED_ALLFOUR, ALLFOUR_PATTERN as _ALLFOUR_PAT)
+_C200W_RE = re.compile(_C200W_RE)
+_ALLFOUR_RE = re.compile(_ALLFOUR_PAT, re.S)
+_CELL_RE = re.compile(r'(<(?:th|td|h[1-6]|strong|a|span)\b[^>]*>)([^<]+)(</(?:th|td|h[1-6]|strong|a|span)>)')
+_MIXED_ORDER = {lg: sorted(pack, key=len, reverse=True) for lg, pack in MIXED_TEXT.items()}
+_MIXED2_ORDER = {lg: sorted(pack, key=len, reverse=True) for lg, pack in MIXED_TEXT2.items()}
+_CELL_ORDER = {lg: sorted(pack, key=len, reverse=True) for lg, pack in MIXED_CELL.items()}
 import importlib.util as _ilu
 import os as _os
 
@@ -1159,6 +1169,66 @@ def _simple_pattern(lang, simple):
         _SIMPLE_RE[lang] = re.compile('|'.join(re.escape(k) for k in keys)) if keys else None
     return _SIMPLE_RE[lang]
 
+def localize_b17_copy(html, lang):
+    """Translate the 57 B17 English copy segments that arrived after SUBTR.
+
+    Must run after apply_translations() (which unescapes &mdash;) and
+    localize_corp_pages(). MARKUP entries replace whole <li><strong>...</li>
+    blocks; TEXT entries are exact plain-string replacements.
+    """
+    if lang == 'en':
+        return html
+    for en, tr in B17_TEXT.get(lang, {}).items():
+        if en in html:
+            html = html.replace(en, tr)
+    for en, tr in B17_MARKUP.get(lang, {}).items():
+        if en in html:
+            html = html.replace(en, tr)
+    return html
+
+
+def localize_mixed_residual(html, lang):
+    """Close the last 15 residual mixed-language segments (headings, table cells,
+    FAQ questions, CTA buttons, privacy H1/breadcrumb, product copy).
+
+    Runs after apply_translations() (entities unescaped), B17 and UI chrome so
+    the exact English strings are still intact. Also covers JSON-LD mirrors.
+    """
+    if lang == 'en':
+        return html
+    if 'The C-200W delivers' in html:
+        tr = MIXED_C200W.get(lang)
+        if tr:
+            html = _C200W_RE.sub(tr, html)
+    pack = MIXED_TEXT.get(lang)
+    if pack:
+        for en in _MIXED_ORDER.get(lang, ()):
+            if en in html:
+                html = html.replace(en, pack[en])
+    pack2 = MIXED_TEXT2.get(lang)
+    if pack2:
+        for en in _MIXED2_ORDER.get(lang, ()):
+            if en in html:
+                html = html.replace(en, pack2[en])
+    if 'All four:' in html:
+        tpl = MIXED_ALLFOUR.get(lang)
+        if tpl:
+            def _allfour(m):
+                return tpl.format(a1=m.group(1), a2=m.group(2), a3=m.group(3),
+                                  a4=m.group(5), b=m.group(8))
+            html = _ALLFOUR_RE.sub(_allfour, html)
+    cells = MIXED_CELL.get(lang)
+    if cells:
+        order = _CELL_ORDER.get(lang, ())
+        def _cell(m):
+            txt = m.group(2).strip()
+            if txt in cells:
+                return m.group(1) + cells[txt] + m.group(3)
+            return m.group(0)
+        html = _CELL_RE.sub(_cell, html)
+    return html
+
+
 def localize_ui_chrome(html, lang):
     """Localize the remaining fixed homepage / product-page strings.
 
@@ -1248,6 +1318,7 @@ def build_page(rel_html, T, META):
         html = translate(raw, T, lang)
         html = apply_translations(html, lang)
         html = localize_corp_pages(html, lang)
+        html = localize_b17_copy(html, lang)
         html = strip_legacy_cookie_logic(html)
         html = inject_privacy_body(html, name, lang)
         html = set_privacy_meta(html, name, lang)
@@ -1270,6 +1341,7 @@ def build_page(rel_html, T, META):
         html = inject_cgs_body(html, name, lang)
         html = inject_blog_cta(html, name, lang)
         html = localize_ui_chrome(html, lang)
+        html = localize_mixed_residual(html, lang)
         html = set_html_lang(html, BCP[lang])
         if name == 'index':
             html = set_title_desc(html, META, lang)
