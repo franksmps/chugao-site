@@ -30,7 +30,7 @@ COMMON_PROTECTION = [
     "Routine 2-hour aging test before packing",
 ]
 COMMON_TERMS = [
-    "MOQ: 50 pcs per stock model; 500 pcs for custom OEM",
+    "MOQ: no hard MOQ on standard models; 500 pcs for custom OEM",
     "Lead time: 3-7 days stock; 25-30 days OEM; 5 days",
     "samples",
     "Payment: 30% T/T deposit, 70% before shipment",

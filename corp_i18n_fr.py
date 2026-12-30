@@ -38,7 +38,7 @@ TEXT = {
     "OEM production after sample approval. Stock ships in 3-7 days.": "Production OEM après validation de l'échantillon. Le stock part en 3-7 jours.",
     "On request for selected models, handled per model": "Sur demande pour certains modèles, traité au cas par cas",
     "Original documents ship with the goods.": "Les documents originaux sont expédiés avec la marchandise.",
-    "Per model for custom OEM/ODM. Stock items stay at 50 pcs.": "Par modèle pour l'OEM/ODM personnalisé. Les articles en stock restent à 50 pièces.",
+    "Per model for custom OEM/ODM. Standard models have no hard MOQ; small trial orders welcome.": "Par modèle pour l'OEM/ODM personnalisé. Modèles standard sans minimum fixe ; petits essais bienvenus.",
     "Private-label drivers already shipping across Europe, the Middle East, the Americas and SE Asia.": "Des driver sous marque propre sont déjà expédiés en Europe, au Moyen-Orient, en Amérique et en Asie du Sud-Est.",
     "Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.": "Driver résistants à la pluie pour caissons d'enseignes semi-extérieurs. Puissance supérieure, refroidissement par flux d'air.",
     "Sealed drivers for wet and outdoor use. -30 to +60°C. Signs, facades, fountains.": "Driver étanches pour usage humide et extérieur. De -30 à +60 °C. Enseignes, façades, fontaines.",

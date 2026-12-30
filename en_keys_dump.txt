@@ -53,7 +53,7 @@ total en keys: 181
 51 'Frequently asked questions'
 52 'Plain answers about orders, certification, and product selection.'
 53 'What is the minimum order quantity?'
-54 '50 pieces per model for stock items. 500 pieces for custom OEM. We do not accept 1-piece 
+54 'No hard MOQ on standard models; small trial orders welcome. 500 pieces for custom OEM. 
 55 'What certifications do you have?'
 56 'CE and RoHS on every model. UL is per model and costs extra. We send certificate PDFs bef
 57 'What is the warranty?'

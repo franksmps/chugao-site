@@ -79,7 +79,7 @@ BLOG_BODY['de']['blog-6'] = """<main class="article">
 <li><strong>Befindet sich der Treiber in einer versiegelten Leuchte oder Schilderbox?</strong> Ja &rarr; IP43 genügt und läuft kühler.</li>
 </ol>
 
-<p>Noch unentschlossen? Schicken Sie uns ein Foto des Installationsorts und der Last. Wir sagen Ihnen ehrlich, welche Baureihe Sie kaufen sollten — auch wenn die günstigere IP43 die richtige Antwort ist. Jede von uns versandte Einheit, in beiden Baureihen, ist CE- und RoHS-zertifiziert, durchläuft vor dem Verpacken einen 48-stündigen Volllast-Burn-in und hat 3 Jahre Garantie, mit einer Mindestbestellmenge von 50 Stück und OEM/ODM-Optionen.</p>
+<p>Noch unentschlossen? Schicken Sie uns ein Foto des Installationsorts und der Last. Wir sagen Ihnen ehrlich, welche Baureihe Sie kaufen sollten — auch wenn die günstigere IP43 die richtige Antwort ist. Jede von uns versandte Einheit, in beiden Baureihen, ist CE- und RoHS-zertifiziert, durchläuft vor dem Verpacken einen 48-stündigen Volllast-Burn-in und hat 3 Jahre Garantie, ohne festes Minimum bei Standardmodellen, mit OEM/ODM-Optionen.</p>
 
 <div class="cta-box">
 <h3>Noch unsicher, welche Schutzart Ihre Anlage benötigt?</h3>
@@ -172,7 +172,7 @@ BLOG_BODY['de']['blog-7'] = """<main class="article">
 <p><strong>Zuleitungen unter 5 m, Batteriesysteme oder ein gleichwertiger Austausch &rarr; 12V.</strong><br>
 <strong>Zuleitungen über 5 m, gewerbliche Decken oder Lasten über 100 W &rarr; 24V.</strong></p>
 
-<p>Jeder CHUGAO-Treiber ist CE- und RoHS-zertifiziert, durchläuft einen 48-stündigen Volllast-Burn-in und wird mit 3 Jahren Garantie versendet. Die Mindestbestellmenge beträgt 50 Stück, und wir fertigen 12V/24V/36V/48V-Versionen nach Ihrer Spezifikation im Rahmen von OEM/ODM.</p>
+<p>Jeder CHUGAO-Treiber ist CE- und RoHS-zertifiziert, durchläuft einen 48-stündigen Volllast-Burn-in und wird mit 3 Jahren Garantie versendet. Kein festes Minimum bei Standardmodellen, und wir fertigen 12V/24V/36V/48V-Versionen nach Ihrer Spezifikation im Rahmen von OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>Brauchen Sie die richtige Spannung für Ihre Zuleitungslänge?</h3>

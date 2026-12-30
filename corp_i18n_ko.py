@@ -38,7 +38,7 @@ TEXT = {
     "OEM production after sample approval. Stock ships in 3-7 days.": "샘플 승인 후 OEM 생산. 재고는 3~7일 내 출하.",
     "On request for selected models, handled per model": "일부 모델은 요청 시 제공, 모델별로 처리",
     "Original documents ship with the goods.": "원본 서류는 화물과 함께 발송됩니다.",
-    "Per model for custom OEM/ODM. Stock items stay at 50 pcs.": "맞춤 OEM/ODM은 모델별로 적용. 재고 품목은 50대 그대로입니다.",
+    "Per model for custom OEM/ODM. Standard models have no hard MOQ; small trial orders welcome.": "맞춤 OEM/ODM은 모델별로 적용. 표준 모델은 고정 최소 수량이 없으며 소량 시험 주문도 가능합니다.",
     "Private-label drivers already shipping across Europe, the Middle East, the Americas and SE Asia.": "PB 드라이버는 이미 유럽, 중동, 아메리카, 동남아시아로 출하되고 있습니다.",
     "Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.": "반실외 간판함용 방우 드라이버. 높은 출력, 공기흐름 냉각.",
     "Sealed drivers for wet and outdoor use. -30 to +60°C. Signs, facades, fountains.": "습한 곳·실외용 완전 밀봉 드라이버. -30~+60°C. 간판, 외벽, 분수에 사용.",

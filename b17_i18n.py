@@ -396,7 +396,7 @@ TEXT = {
         'Wall-mount and desktop, AC 100-240V universal input, DC 5/12/24/36/48V output': 'تركيب جداري أو مكتبي، مدخل عالمي AC 100-240V، خرج DC 5/12/24/36/48V',
         'We build custom drivers for clients in Germany, Brazil, and Saudi Arabia. The minimum is 500 pcs for custom OEM/ODM. Send us your spec sheet and we return a quote, a sample lead time, and the certification plan for your target market.': 'نصنع تشغيلات مخصصة لعملاء في ألمانيا والبرازيل والسعودية. الحد الأدنى لتصنيع OEM/ODM حسب المواصفات هو 500 قطعة. أرسل لنا ورقة المواصفات لنرد بعرض السعر ومدة العينة وخطة الشهادات لسوقك المستهدف.',
         'Yes. Buyers are welcome to send SGS, TUV, Intertek, or their own QA team for pre-shipment inspection, and we host factory audits by appointment. We supply the aging-test records and test reports for the batch being inspected.': 'نعم. يمكن للمشترين إرسال SGS أو TUV أو Intertek أو فريق الجودة الخاص بهم للفحص قبل الشحن، ونستقبل تدقيق المصنع بالموعد المحدد. ونوفر سجلات اختبار الشيخوخة وتقارير الفحص للدفعة التي تُفحص.',
-        'Yes. Minimum 500 pcs. Send us your spec sheet and we will quote the equivalent.': 'نعم. الحد الأدنى 500 قطعة. أرسل ورقة المواصفات وسنُسعّر لك المكافئ.',
+        'Yes. Minimum 500 pcs. Send us your spec sheet and we will quote the equivalent.': 'نعم. بدون حد أدنى ثابت0 قطعة. أرسل ورقة المواصفات وسنُسعّر لك المكافئ.',
     },
     'ja': {
         'AC/DC adapters for LED strips and modules. Wall-mount and desktop. DC 5/12/24/36/48V. CE, UL on request.': 'LED ストリップ・モジュール向け AC/DC アダプター。壁掛け・卓上両対応。DC 5/12/24/36/48V。CE 標準、UL は要望に応じて対応。',

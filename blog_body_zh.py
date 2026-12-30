@@ -104,7 +104,7 @@ BLOG_BODY['zh']['blog-6'] = """<main class="article">
 <li><strong>驱动电源在密封灯具或标识箱内吗？</strong> 会 → IP43 就够了，而且温度更低。</li>
 </ol>
 
-<p>还在犹豫？把安装位置的照片和负载发给我们。我们会如实告诉你该买哪个系列——包括什么时候更便宜的 IP43 才是正确答案。我们发出的每一个单元，无论哪个系列，都通过 CE 与 RoHS 认证，出厂前经过 2 小时满载老化，并享 3 年质保，50 台起订，支持 OEM/ODM。</p>
+<p>还在犹豫？把安装位置的照片和负载发给我们。我们会如实告诉你该买哪个系列——包括什么时候更便宜的 IP43 才是正确答案。我们发出的每一个单元，无论哪个系列，都通过 CE 与 RoHS 认证，出厂前经过 2 小时满载老化，并享 3 年质保，常规型号无硬性起订量，支持 OEM/ODM。</p>
 
 <div class="cta-box">
 <h3>还不确定你的现场需要哪种等级？</h3>
@@ -204,7 +204,7 @@ BLOG_BODY['ja']['blog-6'] = """<main class="article">
 <li><strong>ドライバーは密閉灯具や看板箱内か？</strong> はい → IP43 で十分、かつ低温。</li>
 </ol>
 
-<p>まだ迷うなら、設置場所の写真と負荷をお送りください。どちらのラインを買うべきか——より安い IP43 が正解の場合も含めて——正直にお答えします。当社が出荷するすべてのユニットは、どのラインでも CE と RoHS 認証を取得し、出荷前に 48 時間の全負荷エージングを経て、3 年保証、最小ロット 50 台、OEM/ODM 対応です。</p>
+<p>まだ迷うなら、設置場所の写真と負荷をお送りください。どちらのラインを買うべきか——より安い IP43 が正解の場合も含めて——正直にお答えします。当社が出荷するすべてのユニットは、どのラインでも CE と RoHS 認証を取得し、出荷前に 48 時間の全負荷エージングを経て、3 年保証、固定の最小数量なし、OEM/ODM 対応です。</p>
 
 <div class="cta-box">
 <h3>現場にどの等級が必要かまだ不明ですか？</h3>
@@ -304,7 +304,7 @@ BLOG_BODY['ko']['blog-6'] = """<main class="article">
 <li><strong>구동장치가 밀폐 조명이나 사인 박스 안인가요?</strong> 예 → IP43면 충분하고 더 시원함.</li>
 </ol>
 
-<p>여전히 망설이신다면 설치 위치 사진과 부하를 보내주세요. 어떤 라인을 사야 할지—더 저렴한 IP43가 정답인 경우도 포함해—정직하게 알려드리겠습니다. 당사가 출하하는 모든 유닛은 어떤 라인이든 CE와 RoHS 인증을 받았고, 출하 전 2시간 만부하 에이징을 거치며 3년 보증, 최소 주문 50대, OEM/ODM 지원입니다.</p>
+<p>여전히 망설이신다면 설치 위치 사진과 부하를 보내주세요. 어떤 라인을 사야 할지—더 저렴한 IP43가 정답인 경우도 포함해—정직하게 알려드리겠습니다. 당사가 출하하는 모든 유닛은 어떤 라인이든 CE와 RoHS 인증을 받았고, 출하 전 2시간 만부하 에이징을 거치며 3년 보증, 고정 최소 수량 없음, OEM/ODM 지원입니다.</p>
 
 <div class="cta-box">
 <h3>현장에 어떤 등급이 필요한지 아직 모르시겠어요?</h3>
@@ -404,7 +404,7 @@ BLOG_BODY['it']['blog-6'] = """<main class="article">
 <li><strong>Il driver è dentro una fixture o scatola segnaposto sigillata?</strong> Sì → IP43 basta, e girerà più fresco.</li>
 </ol>
 
-<p>Ancora indeciso? Inviaci una foto del luogo di installazione e il carico. Ti diremo onestamente quale linea comprare — anche quando la più economica IP43 è la risposta giusta. Ogni unità che spediamo, in entrambe le linee, è certificata CE e RoHS, esegue 2 ore di burn-in a pieno carico prima dell'imballaggio e ha 3 anni di garanzia, con ordine minimo 50 pz e opzioni OEM/ODM.</p>
+<p>Ancora indeciso? Inviaci una foto del luogo di installazione e il carico. Ti diremo onestamente quale linea comprare — anche quando la più economica IP43 è la risposta giusta. Ogni unità che spediamo, in entrambe le linee, è certificata CE e RoHS, esegue 2 ore di burn-in a pieno carico prima dell'imballaggio e ha 3 anni di garanzia, con nessun minimo fisso e opzioni OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>Non sei sicuro di quale classe serve al tuo sito?</h3>
@@ -498,7 +498,7 @@ BLOG_BODY['zh']['blog-7'] = """<main class="article">
 <p><strong>距离 5 m 以内、电池系统，或同规格替换 &rarr; 12V。</strong><br>
 <strong>距离超过 5 m、商业吊顶，或负载高于 100W &rarr; 24V。</strong></p>
 
-<p>每一台 CHUGAO 驱动电源都通过 CE 与 RoHS 认证，经过 2 小时满载老化，并享 3 年质保。最小起订 50 台，可按您的规格在 OEM/ODM 下生产 12V/24V/36V/48V 版本。</p>
+<p>每一台 CHUGAO 驱动电源都通过 CE 与 RoHS 认证，经过 2 小时满载老化，并享 3 年质保。常规型号无硬性起订量，可按您的规格在 OEM/ODM 下生产 12V/24V/36V/48V 版本。</p>
 
 <div class="cta-box">
 <h3>需要为您的走线长度选对电压？</h3>
@@ -591,7 +591,7 @@ BLOG_BODY['ja']['blog-7'] = """<main class="article">
 <p><strong>距離 5 m 未満、バッテリーシステム、または同仕様の取替 &rarr; 12V。</strong><br>
 <strong>距離 5 m 超、商業天井、または負荷 100W 超 &rarr; 24V。</strong></p>
 
-<p>すべての CHUGAO ドライバーは CE と RoHS 認証を取得し、48 時間の全負荷エージングを経て、3 年保証付きです。最小ロット 50 台、ご仕様に応じた 12V/24V/36V/48V の OEM/ODM 生産也对応。</p>
+<p>すべての CHUGAO ドライバーは CE と RoHS 認証を取得し、48 時間の全負荷エージングを経て、3 年保証付きです。固定の最小数量なし、ご仕様に応じた 12V/24V/36V/48V の OEM/ODM 生産也对応。</p>
 
 <div class="cta-box">
 <h3>配線長に合う電圧を決めたいですか？</h3>
@@ -684,7 +684,7 @@ BLOG_BODY['ko']['blog-7'] = """<main class="article">
 <p><strong>거리 5 m 미만, 배터리 시스템, 또는 동일 사양 교체 &rarr; 12V.</strong><br>
 <strong>거리 5 m 초과, 상업용 천장, 또는 부하 100W 초과 &rarr; 24V.</strong></p>
 
-<p>모든 CHUGAO 드라이버는 CE와 RoHS 인증을 받고 2시간 만부하 에이징을 거치며 3년 보증입니다. 최소 주문 50대, 사양에 따른 12V/24V/36V/48V OEM/ODM 생산也对응.</p>
+<p>모든 CHUGAO 드라이버는 CE와 RoHS 인증을 받고 2시간 만부하 에이징을 거치며 3년 보증입니다. 고정 최소 수량 없음, 사양에 따른 12V/24V/36V/48V OEM/ODM 생산也对응.</p>
 
 <div class="cta-box">
 <h3>배선 길이에 맞는 전압을 정할까요?</h3>

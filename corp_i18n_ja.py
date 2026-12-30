@@ -38,7 +38,7 @@ TEXT = {
     "OEM production after sample approval. Stock ships in 3-7 days.": "サンプル承認後にOEM生産。在庫品は3〜7日で出荷。",
     "On request for selected models, handled per model": "一部型式で要望に応じて対応、型式ごとに判断",
     "Original documents ship with the goods.": "原本書類は貨物と共に送付します。",
-    "Per model for custom OEM/ODM. Stock items stay at 50 pcs.": "カスタムOEM/ODMは型式ごと。在庫品は50台のままです。",
+    "Per model for custom OEM/ODM. Standard models have no hard MOQ; small trial orders welcome.": "カスタムOEM/ODMは型式ごと。標準モデルに固定の最小数量はなく、小ロットの試作注文も可能です。",
     "Private-label drivers already shipping across Europe, the Middle East, the Americas and SE Asia.": "PBドライバーは欧州、中東、南北アメリカ、東南アジアへ既に出荷中です。",
     "Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.": "半屋外看板用の防雨ドライバー。高出力、風冷式。",
     "Sealed drivers for wet and outdoor use. -30 to +60°C. Signs, facades, fountains.": "湿潤場所・屋外向けの完全密閉ドライバー。-30〜+60°C。看板、外壁、噴水に。",

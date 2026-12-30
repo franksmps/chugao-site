@@ -134,7 +134,7 @@ page('about.html', 'About CHUGAO - LED power supply factory, Zhongshan China',
 
 # ---------- FAQ ----------
 faq_qa = [
- ("What is the minimum order quantity?", "50 pieces per model for stock items. 500 pieces for custom OEM. We do not accept 1-piece orders."),
+ ("What is the minimum order quantity?", "No hard MOQ on standard models; small trial orders welcome. 500 pieces for custom OEM."),
  ("What certifications do you have?", "CE and RoHS on every model. UL is per model and costs extra. We send certificate PDFs before you order. BIS certified for the India market."),
  ("What is the warranty?", "3 years on stock items. OEM warranty is defined in the contract. Warranty does not cover lightning, water damage, or incorrect wiring."),
  ("Do you do OEM?", "Yes. Minimum 500 pcs. Send us your spec sheet and we will quote the equivalent."),
@@ -338,7 +338,7 @@ _BUYING = '''<h2>Manufacturing &amp; quality control</h2>
 <p>CE and RoHS on every model. UL is per model and costs extra. We send certificate PDFs before you order. BIS certified for the India market.</p>
 <p>Every CHUGAO model ships with the documentation your market requires. Certificate PDFs are sent before you place an order, so you can clear customs and meet local electrical rules without surprises.</p>
 <h2>What is the minimum order quantity?</h2>
-<p>50 pieces per model for stock items. 500 pieces for custom OEM. We do not accept 1-piece orders.</p>
+<p>No hard MOQ on standard models; small trial orders welcome. 500 pieces for custom OEM.</p>
 <h2>What is the lead time?</h2>
 <p>Stock: 3-7 days. OEM: 25-30 days. Samples: 5 days, charged plus shipping, refunded on a bulk order.</p>
 <h2>What is the warranty?</h2>
@@ -476,7 +476,7 @@ def product_page(path, name, rng, ip, feat, desc, blurb, img, inp='', outp='',
         faq_json = '<script type="application/ld+json">' + \
             json.dumps(faq_data, ensure_ascii=False) + '</script>'
     # `title` / `meta_desc` carry the Tier-1 buyer-intent wording (manufacturer /
-    # OEM ODM / 50 pcs MOQ). `desc` remains the Overview paragraph, so product
+    # OEM ODM / no hard MOQ). `desc` remains the Overview paragraph, so product
     # pages need a separate meta description instead of reusing it.
     return page(path, title or f'{name} - CHUGAO LED power supply',
                 meta_desc or desc, body,
@@ -524,8 +524,8 @@ product_page('products/adapters.html', 'LED Adapters (5-200W)',
          "The adapter accepts 100-240V worldwide. We fit the local plug or AC cord for your market (US, EU, UK, AU and others) at no extra charge."),
     ],
     compare=COMPARE_ADAPTERS,
-    title="LED Adapter Manufacturer 5-200W | OEM ODM, MOQ 50 pcs",
-    meta_desc="China LED adapter manufacturer: 5-200W 12V/24V AC/DC adapters for strips, modules and signage. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
+    title="LED Adapter Manufacturer 5-200W | OEM ODM, MOQ: no hard MOQ",
+    meta_desc="China LED adapter manufacturer: 5-200W 12V/24V AC/DC adapters for strips, modules and signage. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
 product_page('products/indoor.html', 'Indoor LED Drivers (6-1000W)',
     '6W - 1000W', 'IP20', 'Fan-less silent operation',
     'Indoor LED drivers for ceiling lights and panel lights. High efficiency with active power-factor correction.',
@@ -567,8 +567,8 @@ product_page('products/indoor.html', 'Indoor LED Drivers (6-1000W)',
          "Yes. The IP20 drivers are made for dry indoor use such as above ceilings and inside fixtures. Leave some air space and do not bury them in insulation."),
     ],
     compare=COMPARE_INDOOR,
-    title="Indoor LED Driver Manufacturer 6-1000W | OEM ODM MOQ 50",
-    meta_desc="China indoor LED driver manufacturer: 6-1000W constant voltage, fan-less. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
+    title="Indoor LED Driver Manufacturer 6-1000W | OEM ODM No hard MOQ",
+    meta_desc="China indoor LED driver manufacturer: 6-1000W constant voltage, fan-less. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
 product_page('products/ip67.html', 'IP67 Waterproof LED Drivers (10-400W)',
     '10W - 400W', 'IP67', 'Fully sealed silicone potting, salt-spray tested',
     'Waterproof drivers for outdoor LED strips, fountains, and marine lighting. Built to survive wet environments.',
@@ -613,7 +613,7 @@ product_page('products/ip67.html', 'IP67 Waterproof LED Drivers (10-400W)',
     ],
     compare=COMPARE_IP67,
     title="IP67 Waterproof LED Driver Manufacturer, 10-400W",
-    meta_desc="China IP67 waterproof LED driver manufacturer: 10-400W, fully potted, salt-spray tested, 12V/24V. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
+    meta_desc="China IP67 waterproof LED driver manufacturer: 10-400W, fully potted, salt-spray tested, 12V/24V. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
 product_page('products/ip43.html', 'IP43 Rainproof LED Drivers (100-600W)',
     '100W - 600W', 'IP43', 'Metal case with mesh vents, corrosion resistant',
     'Rainproof drivers for signage, billboards, and semi-outdoor installations. Metal housing with ventilation.',
@@ -656,7 +656,7 @@ product_page('products/ip43.html', 'IP43 Rainproof LED Drivers (100-600W)',
     ],
     compare=COMPARE_IP65,
     title="IP43 Rainproof LED Driver Manufacturer, 100-600W",
-    meta_desc="China IP43 rainproof LED driver manufacturer for signage and billboards: 100-600W, 12V/24V. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
+    meta_desc="China IP43 rainproof LED driver manufacturer for signage and billboards: 100-600W, 12V/24V. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.")
 
 
 # ---------------------------------------------------------------------------
@@ -722,7 +722,7 @@ def sku_page(spec):
 <h2>Certification</h2>
 <p>CE and RoHS are standard on every CHUGAO unit. UL is available per model (4-6 weeks from order confirmation). BIS certified for the India market. Certificate PDFs are sent before you place the order.</p>
 <h2>Ordering &amp; shipping</h2>
-<p><strong>Minimum order quantity:</strong> 50 pieces per model for stock items, 500 pieces for custom OEM. Samples ship in about 5 days and the sample fee is refunded against your first bulk order.</p>
+<p><strong>Minimum order quantity:</strong> No hard MOQ on standard models (small trial orders welcome), 500 pieces for custom OEM. Samples ship in about 5 days and the sample fee is refunded against your first bulk order.</p>
 <p><strong>Lead time:</strong> stock 3-7 days; OEM 25-30 days.</p>
 <p><strong>Payment terms:</strong> 30% T/T deposit with the order, 70% before shipment. L/C can be discussed after three orders.</p>
 <p><strong>Packing and shipping:</strong> export cartons of 20-25 kg, palletised on request, FOB Shenzhen or FOB Zhongshan. Every shipment includes a commercial invoice, packing list, certificate of origin, and CE/RoHS reports.</p>
@@ -764,7 +764,7 @@ def sku_page(spec):
              "acceptedAnswer": {"@type": "Answer", "text": f"The {model} is rated {spec['ip']}."}},
             {"@type": "Question",
              "name": f"What is the minimum order quantity for the {model}?",
-             "acceptedAnswer": {"@type": "Answer", "text": "The minimum order quantity is 50 pieces. Lower quantities are possible for sampling and prototype runs."}},
+             "acceptedAnswer": {"@type": "Answer", "text": "There is no hard MOQ on standard models; small trial orders are welcome. Custom OEM starts from 500 pieces."}},
             {"@type": "Question",
              "name": f"What certifications does the {model} carry?",
              "acceptedAnswer": {"@type": "Answer", "text": "CE and RoHS are standard on every unit. UL is available per model; BIS certified."}},
@@ -785,7 +785,7 @@ SKU_SPECS = [
        desc='The CGM-12W is a compact 12W AC/DC adapter for 12V LED strips, LED modules and small fixtures. The universal 100-240V input means one SKU ships worldwide; we fit the local plug for your market at no extra charge. CE/RoHS standard, 3-year warranty.',
        application='12V LED strip lighting, edge-lit signs, LED modules and small indoor fixtures that plug into a wall outlet.',
        title='CGM-12W 12V LED Adapter Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGM-12W 12V 12W LED adapter manufacturer. 100-240V input, CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGM-12W 12V 12W LED adapter manufacturer. 100-240V input, CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgm-24w', model='CGM-24W', line='adapters', line_name='LED Adapters (5-200W)',
        line_url='/products/adapters/', img='/images/product-adapter.webp', inq='adapter',
        watt='24W', volt='DC 12V / 24V', ip='IP20', inp='AC 100-240V', eff='≥83%',
@@ -794,7 +794,7 @@ SKU_SPECS = [
        desc='The CGM-24W AC/DC adapter delivers 24W with a switchable 12V or 24V output to match your LED load. Universal 100-240V input, local plug fitted per market, CE/RoHS standard and a 3-year warranty.',
        application='12V or 24V LED strips, sign modules, and cabinet or shelf lighting in shops and exhibitions.',
        title='CGM-24W 12V/24V LED Adapter Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGM-24W 24W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGM-24W 24W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgm-36w', model='CGM-36W', line='adapters', line_name='LED Adapters (5-200W)',
        line_url='/products/adapters/', img='/images/product-adapter.webp', inq='adapter',
        watt='36W', volt='DC 12V / 24V / 36V', ip='IP20', inp='AC 100-240V', eff='≥83%',
@@ -803,7 +803,7 @@ SKU_SPECS = [
        desc='The CGM-36W adapts 100-240V mains to 12V, 24V or 36V DC for higher-power LED strips and modules. Four protections built in, local plug fitted per market, CE/RoHS standard, 3-year warranty.',
        application='Longer 12/24/36V LED strip runs, light boxes, and medium signage that needs a stable DC supply.',
        title='CGM-36W 12V/24V/36V LED Adapter Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGM-36W 36W LED adapter, 12V/24V/36V output. 100-240V input, CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGM-36W 36W LED adapter, 12V/24V/36V output. 100-240V input, CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgm-60w', model='CGM-60W', line='adapters', line_name='LED Adapters (5-200W)',
        line_url='/products/adapters/', img='/images/product-adapter.webp', inq='adapter',
        watt='60W', volt='DC 12V / 24V', ip='IP20', inp='AC 100-240V', eff='≥83%',
@@ -812,7 +812,7 @@ SKU_SPECS = [
        desc='The CGM-60W is a 60W AC/DC adapter for 12V or 24V LED strips and modules. Universal 100-240V input, local plug fitted per market, CE/RoHS standard and a 3-year warranty.',
        application='Long 12V/24V LED strip installations, edge-lit signs and larger cabinet lighting.',
        title='CGM-60W 12V/24V LED Adapter Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGM-60W 60W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGM-60W 60W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   # --- Indoor drivers ---
   dict(slug='c-100w', model='C-100W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
@@ -822,7 +822,7 @@ SKU_SPECS = [
        desc='The C-100W is a 100W indoor LED driver with fan-less silent operation. Choose 12V or 24V DC output to match your fixtures. CE/RoHS standard, 3-year warranty.',
        application='Ceiling lights, panel lights, troffers and linear fixtures inside buildings.',
        title='C-100W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China C-100W 100W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China C-100W 100W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='c-200w', model='C-200W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='200W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -831,7 +831,7 @@ SKU_SPECS = [
        desc='The C-200W delivers 200W for 12V or 24V indoor LED fixtures with fan-less operation. Four protections built in, CE/RoHS standard, 3-year warranty.',
        application='High-output ceiling and panel lights, and long linear fixtures in commercial interiors.',
        title='C-200W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China C-200W 200W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China C-200W 200W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgc-100w', model='CGC-100W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='100W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -840,7 +840,7 @@ SKU_SPECS = [
        desc='The CGC-100W is a 100W indoor driver in a narrow metal case for 12V or 24V fixtures. Fan-less, four protections, CE/RoHS standard, 3-year warranty.',
        application='Slim ceiling lights, panel lights and linear fixtures where a narrow housing fits the luminaire.',
        title='CGC-100W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGC-100W 100W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGC-100W 100W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgc-200w', model='CGC-200W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='200W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -849,7 +849,7 @@ SKU_SPECS = [
        desc='The CGC-200W is a 200W indoor driver in a narrow metal case for 12V or 24V fixtures. Fan-less, four protections, CE/RoHS standard, 3-year warranty.',
        application='High-output panel and linear fixtures in commercial interiors needing a slim driver.',
        title='CGC-200W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGC-200W 200W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGC-200W 200W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgc-400w', model='CGC-400W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='400W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -858,7 +858,7 @@ SKU_SPECS = [
        desc='The CGC-400W is the 400W top of the narrow-case indoor range for 12V or 24V fixtures. Fan-less, four protections, CE/RoHS standard, 3-year warranty.',
        application='Large commercial panel and linear lighting where a slim high-power driver is required.',
        title='CGC-400W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGC-400W 400W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGC-400W 400W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgb-200w', model='CGB-200W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='200W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -867,7 +867,7 @@ SKU_SPECS = [
        desc='The CGB-200W is a 200W indoor driver for 12V or 24V fixtures with dimming support (0-10V / PWM on selected models). Fan-less, four protections, CE/RoHS standard, 3-year warranty.',
        application='Dimmable ceiling and panel lights and commercial interiors with a lighting-control system.',
        title='CGB-200W Dimmable Indoor LED Driver 12V/24V | CHUGAO OEM ODM',
-       meta_desc='China CGB-200W 200W dimmable indoor LED driver, 12V/24V, 0-10V/PWM. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGB-200W 200W dimmable indoor LED driver, 12V/24V, 0-10V/PWM. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   # --- IP67 waterproof ---
   dict(slug='cgf-24w', model='CGF-24W', line='ip67', line_name='IP67 Waterproof LED Drivers (10-400W)',
        line_url='/products/ip67/', img='/images/product-waterproof.webp', inq='waterproof',
@@ -914,7 +914,7 @@ SKU_SPECS = [
        desc='The FYG-400W is a 400W IP43 rainproof driver in a corrosion-resistant metal case for 12V or 24V signage. Mesh vents shed heat while keeping weather out. CE/RoHS standard, 3-year warranty.',
        application='Signage, billboards, channel letters and semi-outdoor installs exposed to rain and dust.',
        title='FYG-400W IP43 Rainproof LED Driver 12V/24V | CHUGAO OEM ODM',
-       meta_desc='China FYG-400W 400W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China FYG-400W 400W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='fyg-600w', model='FYG-600W', line='ip43', line_name='IP43 Rainproof LED Drivers (100-600W)',
        line_url='/products/ip43/', img='/images/product-rainproof.webp', inq='rainproof',
        watt='600W', volt='DC 12V / 24V', ip='IP43', inp='AC 190-264V', eff='≥88%',
@@ -923,7 +923,7 @@ SKU_SPECS = [
        desc='The FYG-600W is the 600W top of the rainproof range for 12V or 24V signage. Corrosion-resistant metal case with mesh vents, CE/RoHS standard, 3-year warranty.',
        application='Large billboards, channel-letter signs and semi-outdoor installations needing high wattage.',
        title='FYG-600W IP43 Rainproof LED Driver 12V/24V | CHUGAO OEM ODM',
-       meta_desc='China FYG-600W 600W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China FYG-600W 600W IP43 rainproof LED driver, 12V/24V, metal case. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   # --- remaining adapters on the homepage ---
   dict(slug='cgm-6w', model='CGM-6W', line='adapters', line_name='LED Adapters (5-200W)',
        line_url='/products/adapters/', img='/images/product-adapter.webp', inq='adapter',
@@ -933,7 +933,7 @@ SKU_SPECS = [
        desc='The CGM-6W is a compact 6W AC/DC adapter for 12V LED strips and small modules. Universal 100-240V input, local plug fitted per market, CE/RoHS standard, 3-year warranty.',
        application='Small 12V LED strips, sign modules and compact indoor fixtures.',
        title='CGM-6W 12V LED Adapter Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGM-6W 6W LED adapter, 12V output. 100-240V input, CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGM-6W 6W LED adapter, 12V output. 100-240V input, CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgm-48w', model='CGM-48W', line='adapters', line_name='LED Adapters (5-200W)',
        line_url='/products/adapters/', img='/images/product-adapter.webp', inq='adapter',
        watt='48W', volt='DC 12V / 24V', ip='IP20', inp='AC 100-240V', eff='≥83%',
@@ -942,7 +942,7 @@ SKU_SPECS = [
        desc='The CGM-48W AC/DC adapter delivers 48W with a switchable 12V or 24V output to match your LED load. Universal 100-240V input, local plug fitted per market, CE/RoHS standard and a 3-year warranty.',
        application='12V or 24V LED strips, sign modules, and cabinet or shelf lighting.',
        title='CGM-48W 12V/24V LED Adapter Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGM-48W 48W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGM-48W 48W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgm-72w', model='CGM-72W', line='adapters', line_name='LED Adapters (5-200W)',
        line_url='/products/adapters/', img='/images/product-adapter.webp', inq='adapter',
        watt='72W', volt='DC 12V / 24V', ip='IP20', inp='AC 100-240V', eff='≥83%',
@@ -951,7 +951,7 @@ SKU_SPECS = [
        desc='The CGM-72W is a 72W AC/DC adapter for 12V or 24V LED strips and modules. Universal 100-240V input, local plug fitted per market, CE/RoHS standard and a 3-year warranty.',
        application='Long 12V/24V LED strip installations, edge-lit signs and larger cabinet lighting.',
        title='CGM-72W 12V/24V LED Adapter Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGM-72W 72W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGM-72W 72W LED adapter, 12V/24V output. 100-240V input, CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   # --- remaining indoor drivers on the homepage ---
   dict(slug='c-60w', model='C-60W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
@@ -961,7 +961,7 @@ SKU_SPECS = [
        desc='The C-60W is a 60W indoor LED driver with fan-less silent operation. Choose 12V or 24V DC output to match your fixtures. CE/RoHS standard, 3-year warranty.',
        application='Ceiling lights, panel lights, troffers and linear fixtures inside buildings.',
        title='C-60W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China C-60W 60W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China C-60W 60W indoor LED driver, 12V/24V. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgc-48w', model='CGC-48W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='48W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -970,7 +970,7 @@ SKU_SPECS = [
        desc='The CGC-48W is a 48W indoor driver in a narrow metal case for 12V or 24V fixtures. Fan-less, four protections, CE/RoHS standard, 3-year warranty.',
        application='Slim ceiling lights, panel lights and linear fixtures where a narrow housing fits the luminaire.',
        title='CGC-48W Indoor LED Driver 12V/24V Manufacturer | CHUGAO OEM ODM',
-       meta_desc='China CGC-48W 48W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGC-48W 48W indoor LED driver, 12V/24V, narrow case. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgb-100w', model='CGB-100W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='100W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -979,7 +979,7 @@ SKU_SPECS = [
        desc='The CGB-100W is a 100W indoor driver for 12V or 24V fixtures with dimming support (0-10V / PWM on selected models). Fan-less, four protections, CE/RoHS standard, 3-year warranty.',
        application='Dimmable ceiling and panel lights and commercial interiors with a lighting-control system.',
        title='CGB-100W Dimmable Indoor LED Driver 12V/24V | CHUGAO OEM ODM',
-       meta_desc='China CGB-100W 100W dimmable indoor LED driver, 12V/24V, 0-10V/PWM. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGB-100W 100W dimmable indoor LED driver, 12V/24V, 0-10V/PWM. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   dict(slug='cgb-400w', model='CGB-400W', line='indoor', line_name='Indoor LED Drivers (6-1000W)',
        line_url='/products/indoor/', img='/images/product-indoor.webp', inq='indoor',
        watt='400W', volt='DC 12V / 24V', ip='IP20', inp='AC 190-264V', eff='≥88%',
@@ -988,7 +988,7 @@ SKU_SPECS = [
        desc='The CGB-400W is the 400W top of the dimming-ready indoor range for 12V or 24V fixtures (0-10V / PWM on selected models). Fan-less, four protections, CE/RoHS standard, 3-year warranty.',
        application='High-output dimmable ceiling and panel lighting in commercial interiors.',
        title='CGB-400W Dimmable Indoor LED Driver 12V/24V | CHUGAO OEM ODM',
-       meta_desc='China CGB-400W 400W dimmable indoor LED driver, 12V/24V, 0-10V/PWM. CE/RoHS, 3-year warranty, 50 pcs MOQ, OEM ODM.'),
+       meta_desc='China CGB-400W 400W dimmable indoor LED driver, 12V/24V, 0-10V/PWM. CE/RoHS, 3-year warranty, no hard MOQ, OEM ODM.'),
   # --- remaining IP67 waterproof drivers on the homepage ---
   dict(slug='cgf-36w', model='CGF-36W', line='ip67', line_name='IP67 Waterproof LED Drivers (10-400W)',
        line_url='/products/ip67/', img='/images/product-waterproof.webp', inq='waterproof',
@@ -1088,7 +1088,7 @@ for _m in CGS_MODELS:
         "@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en",
         "mainEntity": [
             {"@type": "Question", "name": "What is the minimum order quantity for the " + _m['model'] + "?",
-             "acceptedAnswer": {"@type": "Answer", "text": "50 pieces for stock models, 500 pieces for custom OEM."}},
+             "acceptedAnswer": {"@type": "Answer", "text": "No hard MOQ on standard models (small trial orders welcome), 500 pieces for custom OEM."}},
             {"@type": "Question", "name": "What is the lead time for the " + _m['model'] + "?",
              "acceptedAnswer": {"@type": "Answer", "text": "Stock ships in 3-7 days; OEM production takes 25-30 days."}},
             {"@type": "Question", "name": "What certifications does the " + _m['model'] + " carry?",

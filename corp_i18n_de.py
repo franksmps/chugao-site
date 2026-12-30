@@ -38,7 +38,7 @@ TEXT = {
     "OEM production after sample approval. Stock ships in 3-7 days.": "OEM-Produktion nach Musterfreigabe. Lagerware geht in 3-7 Tagen raus.",
     "On request for selected models, handled per model": "Auf Anfrage für ausgewählte Modelle, Bearbeitung pro Modell",
     "Original documents ship with the goods.": "Originaldokumente gehen mit der Ware.",
-    "Per model for custom OEM/ODM. Stock items stay at 50 pcs.": "Pro Modell bei kundenspezifischem OEM/ODM. Lagerartikel bleiben bei 50 Stück.",
+    "Per model for custom OEM/ODM. Standard models have no hard MOQ; small trial orders welcome.": "Pro Modell bei kundenspezifischem OEM/ODM. Standardmodelle ohne festes Minimum; kleine Testbestellungen willkommen.",
     "Private-label drivers already shipping across Europe, the Middle East, the Americas and SE Asia.": "White-Label-Treiber gehen bereits nach Europa, in den Nahen Osten, nach Amerika und Südostasien.",
     "Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.": "Regengeschützte Treiber für halb außen liegende Schilderkästen. Höhere Leistung, Luftstromkühlung.",
     "Sealed drivers for wet and outdoor use. -30 to +60°C. Signs, facades, fountains.": "Versiegelte Treiber für Feuchträume und den Außenbereich. -30 bis +60 °C. Schilder, Fassaden, Springbrunnen.",

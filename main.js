@@ -58,21 +58,21 @@ function tr(key, fallback) {
 }
 
 // Per-language document title + meta description for the HOMEPAGE (SEO, P0-3).
-// Tier-1 buyer-intent wording: manufacturer / factory / OEM ODM / 50 pcs MOQ /
+// Tier-1 buyer-intent wording: manufacturer / factory / OEM ODM / no hard MOQ /
 // 2h burn-in / 3-year warranty. Applied to language-root paths only — see
 // setLang(), which must NOT overwrite the per-page TDK of product/blog pages.
 var META = {
-  en:{title:"LED Power Supply Manufacturer China | OEM ODM, MOQ 50",desc:"LED power supply manufacturer in China. Adapters 5-200W, indoor 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty."},
-  zh:{title:"LED 电源厂家 | 中国中山 CHUGAO，OEM ODM，最小起订 50 台",desc:"中国中山 LED 开关电源厂家，始于 2008 年。适配器 5-200W、室内驱动 6-1000W、IP67 防水 10-400W、IP43 防雨 100-600W。OEM ODM，最小起订 50 台，2 小时老化，3 年质保。"},
-  es:{title:"Fábrica de fuentes LED China | Fabricante OEM ODM, MOQ 50",desc:"Fabricante de fuentes LED en China. Adaptadores 5-200W, interior 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, pedido mínimo 50 uds, garantía 3 años."},
-  fr:{title:"Fabricant d'alimentations LED Chine | OEM ODM, MOQ 50",desc:"Fabricant d'alimentations LED en Chine. Adaptateurs 5-200W, intérieur 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, MOQ 50 pièces, garantie 3 ans."},
-  de:{title:"LED-Netzteil Hersteller China | OEM ODM, MOQ 50 Stk",desc:"LED-Netzteil Hersteller in China. Adapter 5-200W, Innen 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, Mindestmenge 50 Stk, 3 Jahre Garantie."},
-  pt:{title:"Fábrica de fontes LED China | Fabricante OEM ODM, MOQ 50",desc:"Fabricante de fontes LED na China. Adaptadores 5-200W, interior 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, pedido mínimo 50 peças, garantia 3 anos."},
-  ru:{title:"Производитель блоков питания LED Китай | OEM ODM, MOQ 50",desc:"Производитель блоков питания LED в Китае. Адаптеры 5-200 Вт, драйверы 50-400 Вт, IP67 10-400 Вт, IP43 100-600 Вт. OEM ODM, заказ от 50 шт, гарантия 3 года."},
-  ja:{title:"LED 電源メーカー 中国 | CHUGAO、OEM ODM、最小ロット 50 台",desc:"中国中山の LED 電源メーカー、2008 年創業。アダプター 5-200W、屋内 6-1000W、IP67 10-400W、IP43 100-600W。OEM ODM、最小ロット 50 台、48 時間エージング、3 年保証。"},
-  ko:{title:"LED 전원 공급 장치 제조업체 중국 | OEM ODM, MOQ 50",desc:"2008년부터 중국 중산의 LED 전원 공급 장치 제조업체. 어댑터 5-200W, 실내 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, 최소 주문 50개, 2시간 번인, 3년 보증."},
-  ar:{title:"مصنع مزودات طاقة LED في الصين | OEM ODM والحد الأدنى 50",desc:"مصنع مزودات طاقة LED في الصين منذ 2008. محولات 5-200 واط، داخلية 50-400 واط، IP67 10-400 واط، IP43 100-600 واط. OEM ODM، حد أدنى 50 قطعة، ضمان 3 سنوات."},
-  it:{title:"Produttore alimentatori LED Cina | OEM ODM, MOQ 50 pz",desc:"Produttore di alimentatori LED in Cina. Adattatori 5-200W, interni 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, ordine minimo 50 pz, garanzia 3 anni."}
+  en:{title:"LED Power Supply Manufacturer China | OEM ODM, no hard MOQ",desc:"LED power supply manufacturer in China. Adapters 5-200W, indoor 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty."},
+  zh:{title:"LED 电源厂家 | 中国中山 CHUGAO，OEM ODM，常规型号无硬性起订量",desc:"中国中山 LED 开关电源厂家，始于 2008 年。适配器 5-200W、室内驱动 6-1000W、IP67 防水 10-400W、IP43 防雨 100-600W。OEM ODM，常规型号无硬性起订量，2 小时老化，3 年质保。"},
+  es:{title:"Fábrica de fuentes LED China | Fabricante OEM ODM, no hard MOQ",desc:"Fabricante de fuentes LED en China. Adaptadores 5-200W, interior 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, sin pedido mínimo fijo, garantía 3 años."},
+  fr:{title:"Fabricant d'alimentations LED Chine | OEM ODM, no hard MOQ",desc:"Fabricant d'alimentations LED en Chine. Adaptateurs 5-200W, intérieur 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, sans minimum fixe, garantie 3 ans."},
+  de:{title:"LED-Netzteil Hersteller China | OEM ODM, kein festes Minimum",desc:"LED-Netzteil Hersteller in China. Adapter 5-200W, Innen 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, kein festes Minimum, 3 Jahre Garantie."},
+  pt:{title:"Fábrica de fontes LED China | Fabricante OEM ODM, no hard MOQ",desc:"Fabricante de fontes LED na China. Adaptadores 5-200W, interior 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, sem pedido mínimo fixo, garantia 3 anos."},
+  ru:{title:"Производитель блоков питания LED Китай | OEM ODM, no hard MOQ",desc:"Производитель блоков питания LED в Китае. Адаптеры 5-200 Вт, драйверы 50-400 Вт, IP67 10-400 Вт, IP43 100-600 Вт. OEM ODM, без жёсткого минимума, гарантия 3 года."},
+  ja:{title:"LED 電源メーカー 中国 | CHUGAO、OEM ODM、固定の最小数量なし",desc:"中国中山の LED 電源メーカー、2008 年創業。アダプター 5-200W、屋内 6-1000W、IP67 10-400W、IP43 100-600W。OEM ODM、固定の最小数量なし、2 時間エージング、3 年保証。"},
+  ko:{title:"LED 전원 공급 장치 제조업체 중국 | OEM ODM, no hard MOQ",desc:"2008년부터 중국 중산의 LED 전원 공급 장치 제조업체. 어댑터 5-200W, 실내 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, 고정 최소 수량 없음, 2시간 번인, 3년 보증."},
+  ar:{title:"مصنع مزودات طاقة LED في الصين | OEM ODM وبدون حد أدنى ثابت",desc:"مصنع مزودات طاقة LED في الصين منذ 2008. محولات 5-200 واط، داخلية 50-400 واط، IP67 10-400 واط، IP43 100-600 واط. OEM ODM، بدون حد أدنى ثابت، ضمان 3 سنوات."},
+  it:{title:"Produttore alimentatori LED Cina | OEM ODM, nessun minimo fisso",desc:"Produttore di alimentatori LED in Cina. Adattatori 5-200W, interni 6-1000W, IP67 10-400W, IP43 100-600W. OEM ODM, nessun minimo fisso, garanzia 3 anni."}
 };
 
 // Navigate to the localized subdirectory for the chosen language.

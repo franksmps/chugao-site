@@ -46,7 +46,7 @@ TEXT = {
         "OEM production after sample approval. Stock ships in 3-7 days.": "样品确认后进行 OEM 生产。现货 3-7 天发货。",
         "On request for selected models, handled per model": "部分型号可按需提供，逐案处理",
         "Original documents ship with the goods.": "正本文件随货发出。",
-        "Per model for custom OEM/ODM. Stock items stay at 50 pcs.": "定制 OEM/ODM 按型号计算，现货型号仍为 50 台起订。",
+        "Per model for custom OEM/ODM. Standard models have no hard MOQ; small trial orders welcome.": "定制 OEM/ODM 按型号计算，常规型号无硬性起订量，小批量试单欢迎。",
         "Private-label drivers already shipping across Europe, the Middle East, the Americas and SE Asia.": "贴牌驱动已销往欧洲、中东、美洲及东南亚。",
         "Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.": "半户外标识灯箱用防雨驱动，功率更高，风道散热。",
         "Sealed drivers for wet and outdoor use. -30 to +60°C. Signs, facades, fountains.": "潮湿及户外环境用全密封驱动，-30 至 +60°C，适用于标识、外墙和喷泉。",

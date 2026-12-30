@@ -38,7 +38,7 @@ TEXT = {
     "OEM production after sample approval. Stock ships in 3-7 days.": "إنتاج OEM بعد الموافقة على العينة. الطرازات المخزونة تُشحن خلال 3-7 أيام.",
     "On request for selected models, handled per model": "عند الطلب لطرازات مختارة، وتُعامل حسب كل طراز",
     "Original documents ship with the goods.": "تُشحن المستندات الأصلية مع البضاعة.",
-    "Per model for custom OEM/ODM. Stock items stay at 50 pcs.": "حسب الطراز لأعمال OEM/ODM المخصصة. المنتجات المخزونة تبقى عند 50 قطعة.",
+    "Per model for custom OEM/ODM. Standard models have no hard MOQ; small trial orders welcome.": "حسب الطراز لأعمال OEM/ODM المخصصة. النماذج القياسية بدون حد أدنى ثابت؛ الطلبات التجريبية الصغيرة مرحب بها.",
     "Private-label drivers already shipping across Europe, the Middle East, the Americas and SE Asia.": "محركات بعلامات خاصة تُشحن بالفعل إلى أوروبا والشرق الأوسط والأمريكتين وجنوب شرق آسيا.",
     "Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.": "محركات مقاومة للمطر لصناديق اللافتات شبه الخارجية. قدرة أعلى وتبريد بتدفق الهواء.",
     "Sealed drivers for wet and outdoor use. -30 to +60°C. Signs, facades, fountains.": "محركات محكمة الإغلاق للاستخدام في الأماكن الرطبة والخارجية. من -30 إلى +60 درجة مئوية. لافتات، واجهات، نوافير.",

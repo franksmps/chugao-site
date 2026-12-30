@@ -8,7 +8,7 @@ but their <title>/<description>/<h1> were generic category names
 ("LED Adapters (5-200W) - CHUGAO LED power supply"). This module injects the
 Tier-1 buyer-intent terms that importers actually type when they are shortlisting
 a factory — manufacturer / fabricante / Hersteller / производитель / مصنع,
-OEM ODM, 50 pcs MOQ, 2h burn-in, 3-year warranty — into:
+OEM ODM, no hard MOQ, 2h burn-in, 3-year warranty — into:
 
   * PAGE_META    -> <title> + <meta description> (per page, per language)
   * PAGE_H1      -> the single <h1> of that page
@@ -30,211 +30,211 @@ from sku_meta import SKU_META
 PAGE_META = {
     'products/adapters': {
         'en': {
-            'title': "LED Adapter Manufacturer 5-200W | OEM ODM, MOQ 50 pcs",
-            'desc': "China LED adapter manufacturer: 5-200W 12V/24V AC/DC adapters for strips, modules and signage. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
+            'title': "LED Adapter Manufacturer 5-200W | OEM ODM, MOQ: no hard MOQ",
+            'desc': "China LED adapter manufacturer: 5-200W 12V/24V AC/DC adapters for strips, modules and signage. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
-            'title': "LED 适配器厂家 5-200W | OEM ODM，起订 50 台",
-            'desc': "中国 LED 适配器厂家：5-200W、12V/24V AC/DC 适配器，适用于灯带、模组与标识。OEM ODM，50 台起订，2 小时老化，3 年质保，CE RoHS。",
+            'title': "LED 适配器厂家 5-200W | OEM ODM，常规型号无硬性起订量",
+            'desc': "中国 LED 适配器厂家：5-200W、12V/24V AC/DC 适配器，适用于灯带、模组与标识。OEM ODM，常规型号无硬性起订量，2 小时老化，3 年质保，CE RoHS。",
         },
         'es': {
-            'title': "Fabricante de adaptadores LED 5-200W | OEM ODM, MOQ 50",
-            'desc': "Fabricante de adaptadores LED en China: 5-200W 12V/24V para tiras, módulos y letreros. OEM ODM, pedido mínimo 50 uds, 2h de burn-in, garantía 3 años, CE RoHS.",
+            'title': "Fabricante de adaptadores LED 5-200W | OEM ODM, no hard MOQ",
+            'desc': "Fabricante de adaptadores LED en China: 5-200W 12V/24V para tiras, módulos y letreros. OEM ODM, sin pedido mínimo fijo, 2h de burn-in, garantía 3 años, CE RoHS.",
         },
         'pt': {
-            'title': "Fabricante de adaptadores LED 5-200W | OEM ODM, MOQ 50",
-            'desc': "Fabricante de adaptadores LED na China: 5-200W 12V/24V para fitas e letreiros. OEM ODM, pedido mínimo 50 peças, 2h de burn-in, garantia 3 anos, CE RoHS.",
+            'title': "Fabricante de adaptadores LED 5-200W | OEM ODM, no hard MOQ",
+            'desc': "Fabricante de adaptadores LED na China: 5-200W 12V/24V para fitas e letreiros. OEM ODM, sem pedido mínimo fixo, 2h de burn-in, garantia 3 anos, CE RoHS.",
         },
         'ru': {
-            'title': "Производитель адаптеров LED 5-200 Вт | OEM ODM, MOQ 50",
+            'title': "Производитель адаптеров LED 5-200 Вт | OEM ODM, no hard MOQ",
             'desc': "Производитель LED-адаптеров в Китае: 5-200 Вт, 12/24 В для лент, модулей и вывесок. OEM ODM, минимальный заказ 50 шт, приработка 48 ч, гарантия 3 года, CE RoHS.",
         },
         'fr': {
-            'title': "Fabricant d'adaptateurs LED 5-200W | OEM ODM, MOQ 50",
-            'desc': "Fabricant d'adaptateurs LED en Chine : 5-200W 12V/24V pour rubans et enseignes. OEM ODM, commande minimum 50 pièces, 2h de burn-in, garantie 3 ans, CE RoHS.",
+            'title': "Fabricant d'adaptateurs LED 5-200W | OEM ODM, no hard MOQ",
+            'desc': "Fabricant d'adaptateurs LED en Chine : 5-200W 12V/24V pour rubans et enseignes. OEM ODM, sans minimum fixe, 2h de burn-in, garantie 3 ans, CE RoHS.",
         },
         'de': {
-            'title': "LED-Adapter Hersteller 5-200W | OEM ODM, MOQ 50 Stk",
-            'desc': "LED-Adapter Hersteller in China: 5-200W 12V/24V für Streifen, Module und Schilder. OEM ODM, Mindestmenge 50 Stk, 3 Jahre Garantie, CE RoHS.",
+            'title': "LED-Adapter Hersteller 5-200W | OEM ODM, kein festes Minimum",
+            'desc': "LED-Adapter Hersteller in China: 5-200W 12V/24V für Streifen, Module und Schilder. OEM ODM, kein festes Minimum, 3 Jahre Garantie, CE RoHS.",
         },
         'ar': {
-            'title': "مصنع محولات LED 5-200 واط | OEM ODM والحد الأدنى 50",
-            'desc': "مصنع محولات LED في الصين: 5-200 واط، 12/24 فولت للشرائط والوحدات واللافتات. OEM ODM، حد أدنى 50 قطعة، اختبار إحماء ساعتين، ضمان 3 سنوات، CE RoHS.",
+            'title': "مصنع محولات LED 5-200 واط | OEM ODM وبدون حد أدنى ثابت",
+            'desc': "مصنع محولات LED في الصين: 5-200 واط، 12/24 فولت للشرائط والوحدات واللافتات. OEM ODM، بدون حد أدنى ثابت، اختبار إحماء ساعتين، ضمان 3 سنوات، CE RoHS.",
         },
         'ja': {
-            'title': "LED アダプター製造元 5-200W | OEM ODM、最小ロット 50 台",
-            'desc': "中国の LED アダプター製造元：5-200W、12V/24V の AC/DC アダプター。テープライト、モジュール、サイン用。OEM ODM、最小ロット 50 台、48 時間エージング、3 年保証、CE RoHS。",
+            'title': "LED アダプター製造元 5-200W | OEM ODM、固定の最小数量なし",
+            'desc': "中国の LED アダプター製造元：5-200W、12V/24V の AC/DC アダプター。テープライト、モジュール、サイン用。OEM ODM、固定の最小数量なし、2 時間エージング、3 年保証、CE RoHS。",
         },
         'ko': {
-            'title': "LED 어댑터 제조사 5-200W | OEM ODM, MOQ 50대",
-            'desc': "중국 LED 어댑터 제조사: 5-200W, 12V/24V AC/DC 어댑터. LED 스트립, 모듈, 간판용. OEM ODM, 최소 주문 50대, 2시간 에이징, 3년 보증, CE RoHS.",
+            'title': "LED 어댑터 제조사 5-200W | OEM ODM, 고정 최소 수량 없음",
+            'desc': "중국 LED 어댑터 제조사: 5-200W, 12V/24V AC/DC 어댑터. LED 스트립, 모듈, 간판용. OEM ODM, 고정 최소 수량 없음, 2시간 에이징, 3년 보증, CE RoHS.",
         },
         'it': {
-            'title': "Fabbrica di adattatori LED 5-200W | OEM ODM, MOQ 50 pz",
-            'desc': "Fabbrica cinese di adattatori LED: 5-200W, adattatori AC/DC 12V/24V per strisce, moduli e insegne. OEM ODM, ordine minimo 50 pz, burn-in 2h, garanzia 3 anni, CE RoHS.",
+            'title': "Fabbrica di adattatori LED 5-200W | OEM ODM, nessun minimo fisso",
+            'desc': "Fabbrica cinese di adattatori LED: 5-200W, adattatori AC/DC 12V/24V per strisce, moduli e insegne. OEM ODM, nessun minimo fisso, burn-in 2h, garanzia 3 anni, CE RoHS.",
         },
     },
     'products/indoor': {
         'en': {
-            'title': "Indoor LED Driver Manufacturer 6-1000W | OEM ODM MOQ 50",
-            'desc': "China indoor LED driver manufacturer: 6-1000W constant voltage, fan-less. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
+            'title': "Indoor LED Driver Manufacturer 6-1000W | OEM ODM No hard MOQ",
+            'desc': "China indoor LED driver manufacturer: 6-1000W constant voltage, fan-less. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
-            'title': "室内 LED 驱动电源厂家 6-1000W | OEM ODM 起订 50 台",
-            'desc': "中国室内 LED 驱动电源厂家：6-1000W 恒压、非 PFC、无风扇设计。OEM ODM，50 台起订，2 小时老化，3 年质保，CE RoHS。",
+            'title': "室内 LED 驱动电源厂家 6-1000W | OEM ODM 常规型号无硬性起订量",
+            'desc': "中国室内 LED 驱动电源厂家：6-1000W 恒压、非 PFC、无风扇设计。OEM ODM，常规型号无硬性起订量，2 小时老化，3 年质保，CE RoHS。",
         },
         'es': {
             'title': "Fabricante de drivers LED interior 6-1000W | OEM ODM",
-            'desc': "Fabricante de drivers LED de interior en China: 6-1000W tensión constante, sin PFC, sin ventilador. OEM ODM, pedido mínimo 50 uds, garantía 3 años, CE RoHS.",
+            'desc': "Fabricante de drivers LED de interior en China: 6-1000W tensión constante, sin PFC, sin ventilador. OEM ODM, sin pedido mínimo fijo, garantía 3 años, CE RoHS.",
         },
         'pt': {
             'title': "Fabricante de drivers LED indoor 6-1000W | OEM ODM",
-            'desc': "Fabricante de drivers LED de interior na China: 6-1000W tensão constante, sem PFC, sem ventoinha. OEM ODM, pedido mínimo 50 peças, garantia 3 anos, CE RoHS.",
+            'desc': "Fabricante de drivers LED de interior na China: 6-1000W tensão constante, sem PFC, sem ventoinha. OEM ODM, sem pedido mínimo fixo, garantia 3 anos, CE RoHS.",
         },
         'ru': {
-            'title': "Производитель драйверов LED 50-400 Вт | OEM ODM, MOQ 50",
-            'desc': "Производитель драйверов LED в Китае: 50-400 Вт, постоянное напряжение, без PFC, без вентилятора. OEM ODM, заказ от 50 шт, гарантия 3 года, CE RoHS.",
+            'title': "Производитель драйверов LED 50-400 Вт | OEM ODM, no hard MOQ",
+            'desc': "Производитель драйверов LED в Китае: 50-400 Вт, постоянное напряжение, без PFC, без вентилятора. OEM ODM, без жёсткого минимума, гарантия 3 года, CE RoHS.",
         },
         'fr': {
             'title': "Fabricant de drivers LED intérieurs 6-1000W | OEM ODM",
-            'desc': "Fabricant de drivers LED d'intérieur en Chine : 6-1000W tension constante, sans PFC, sans ventilateur. OEM ODM, MOQ 50 pièces, garantie 3 ans, CE RoHS.",
+            'desc': "Fabricant de drivers LED d'intérieur en Chine : 6-1000W tension constante, sans PFC, sans ventilateur. OEM ODM, sans minimum fixe, garantie 3 ans, CE RoHS.",
         },
         'de': {
-            'title': "LED-Treiber Hersteller 6-1000W Innen | OEM ODM, MOQ 50",
-            'desc': "LED-Treiber Hersteller in China: 6-1000W Konstantspannung, ohne PFC, lüfterlos. OEM ODM, Mindestmenge 50 Stk, 2h Burn-in, 3 Jahre Garantie, CE RoHS.",
+            'title': "LED-Treiber Hersteller 6-1000W Innen | OEM ODM, no hard MOQ",
+            'desc': "LED-Treiber Hersteller in China: 6-1000W Konstantspannung, ohne PFC, lüfterlos. OEM ODM, kein festes Minimum, 2h Burn-in, 3 Jahre Garantie, CE RoHS.",
         },
         'ar': {
             'title': "مصنع مشغلات LED داخلية 50-400 واط | OEM ODM والحد 50",
-            'desc': "مصنع مشغلات LED داخلية في الصين: 50-400 واط بجهد ثابت، وبدون PFC، وبدون مروحة. OEM ODM، حد أدنى 50 قطعة، ضمان 3 سنوات، CE RoHS.",
+            'desc': "مصنع مشغلات LED داخلية في الصين: 50-400 واط بجهد ثابت، وبدون PFC، وبدون مروحة. OEM ODM، بدون حد أدنى ثابت، ضمان 3 سنوات، CE RoHS.",
         },
         'ja': {
-            'title': "屋内用 LED ドライバー製造元 6-1000W | OEM ODM、最小ロット 50 台",
-            'desc': "中国の屋内用 LED ドライバー製造元：6-1000W 定電圧、非PFC、ファンレス。OEM ODM、最小ロット 50 台、48 時間エージング、3 年保証、CE RoHS。",
+            'title': "屋内用 LED ドライバー製造元 6-1000W | OEM ODM、固定の最小数量なし",
+            'desc': "中国の屋内用 LED ドライバー製造元：6-1000W 定電圧、非PFC、ファンレス。OEM ODM、固定の最小数量なし、2 時間エージング、3 年保証、CE RoHS。",
         },
         'ko': {
-            'title': "실내용 LED 구동장치 제조사 6-1000W | OEM ODM MOQ 50대",
-            'desc': "중국 실내용 LED 구동장치 제조사: 6-1000W 정전압, 비PFC, 팬리스. OEM ODM, 최소 주문 50대, 2시간 에이징, 3년 보증, CE RoHS.",
+            'title': "실내용 LED 구동장치 제조사 6-1000W | OEM ODM 고정 최소 수량 없음",
+            'desc': "중국 실내용 LED 구동장치 제조사: 6-1000W 정전압, 비PFC, 팬리스. OEM ODM, 고정 최소 수량 없음, 2시간 에이징, 3년 보증, CE RoHS.",
         },
         'it': {
-            'title': "Fabbrica di driver LED da interno 6-1000W | OEM ODM MOQ 50",
-            'desc': "Fabbrica cinese di driver LED da interno: 6-1000W a tensione costante, senza PFC, senza ventola. OEM ODM, ordine minimo 50 pz, burn-in 2h, garanzia 3 anni, CE RoHS.",
+            'title': "Fabbrica di driver LED da interno 6-1000W | OEM ODM No hard MOQ",
+            'desc': "Fabbrica cinese di driver LED da interno: 6-1000W a tensione costante, senza PFC, senza ventola. OEM ODM, nessun minimo fisso, burn-in 2h, garanzia 3 anni, CE RoHS.",
         },
     },
     'products/ip67': {
         'en': {
             'title': "IP67 Waterproof LED Driver Manufacturer, 10-400W",
-            'desc': "China IP67 waterproof LED driver manufacturer: 10-400W, fully potted, salt-spray tested, 12V/24V. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
+            'desc': "China IP67 waterproof LED driver manufacturer: 10-400W, fully potted, salt-spray tested, 12V/24V. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
             'title': "IP67 防水 LED 驱动电源厂家，10-400W",
-            'desc': "中国 IP67 防水 LED 驱动电源厂家：10-400W 全灌封、盐雾测试、12V/24V。OEM ODM，50 台起订，2 小时老化，3 年质保，CE RoHS。",
+            'desc': "中国 IP67 防水 LED 驱动电源厂家：10-400W 全灌封、盐雾测试、12V/24V。OEM ODM，常规型号无硬性起订量，2 小时老化，3 年质保，CE RoHS。",
         },
         'es': {
             'title': "Fabricante de drivers LED IP67 impermeables 10-400W",
-            'desc': "Fabricante de drivers LED IP67 en China: 10-400W, encapsulado total, probado en niebla salina, 12V/24V. OEM ODM, pedido mínimo 50 uds, garantía 3 años, CE RoHS.",
+            'desc': "Fabricante de drivers LED IP67 en China: 10-400W, encapsulado total, probado en niebla salina, 12V/24V. OEM ODM, sin pedido mínimo fijo, garantía 3 años, CE RoHS.",
         },
         'pt': {
             'title': "Fabricante de drivers LED IP67 à prova d'água 10-400W",
-            'desc': "Fabricante de drivers LED IP67 na China: 10-400W, encapsulamento total, teste de névoa salina. OEM ODM, pedido mínimo 50 peças, garantia 3 anos, CE RoHS.",
+            'desc': "Fabricante de drivers LED IP67 na China: 10-400W, encapsulamento total, teste de névoa salina. OEM ODM, sem pedido mínimo fixo, garantia 3 anos, CE RoHS.",
         },
         'ru': {
             'title': "Производитель драйверов LED IP67, 10-400 Вт, влагозащита",
-            'desc': "Производитель драйверов LED IP67 в Китае: 10-400 Вт, полная заливка, тест соляным туманом, 12/24 В. OEM ODM, заказ от 50 шт, гарантия 3 года, CE RoHS.",
+            'desc': "Производитель драйверов LED IP67 в Китае: 10-400 Вт, полная заливка, тест соляным туманом, 12/24 В. OEM ODM, без жёсткого минимума, гарантия 3 года, CE RoHS.",
         },
         'fr': {
             'title': "Fabricant de drivers LED IP67 étanches 10-400W",
-            'desc': "Fabricant de drivers LED IP67 en Chine : 10-400W, entièrement enrobés, testés au brouillard salin, 12V/24V. OEM ODM, MOQ 50 pièces, garantie 3 ans, CE RoHS.",
+            'desc': "Fabricant de drivers LED IP67 en Chine : 10-400W, entièrement enrobés, testés au brouillard salin, 12V/24V. OEM ODM, sans minimum fixe, garantie 3 ans, CE RoHS.",
         },
         'de': {
             'title': "IP67 LED-Treiber Hersteller, wasserdicht, 10-400W",
-            'desc': "IP67 LED-Treiber Hersteller in China: 10-400W, komplett vergossen, salzsprühgeprüft. OEM ODM, Mindestmenge 50 Stk, 3 Jahre Garantie, CE RoHS.",
+            'desc': "IP67 LED-Treiber Hersteller in China: 10-400W, komplett vergossen, salzsprühgeprüft. OEM ODM, kein festes Minimum, 3 Jahre Garantie, CE RoHS.",
         },
         'ar': {
             'title': "مصنع مشغلات LED مقاومة للماء IP67 بقدرة 10-400 واط",
-            'desc': "مصنع مشغلات LED مقاومة للماء IP67 في الصين: 10-400 واط، معبأة بالكامل، ومختبرة برذاذ الملح، 12/24 فولت. OEM ODM، حد أدنى 50 قطعة، ضمان 3 سنوات، CE RoHS.",
+            'desc': "مصنع مشغلات LED مقاومة للماء IP67 في الصين: 10-400 واط، معبأة بالكامل، ومختبرة برذاذ الملح، 12/24 فولت. OEM ODM، بدون حد أدنى ثابت، ضمان 3 سنوات، CE RoHS.",
         },
         'ja': {
             'title': "IP67 防水 LED ドライバー製造元、10-400W",
-            'desc': "中国の IP67 防水 LED ドライバー製造元：10-400W、完全ポッティング、塩水噴霧試験済み、12V/24V。OEM ODM、最小ロット 50 台、48 時間エージング、3 年保証、CE RoHS。",
+            'desc': "中国の IP67 防水 LED ドライバー製造元：10-400W、完全ポッティング、塩水噴霧試験済み、12V/24V。OEM ODM、固定の最小数量なし、2 時間エージング、3 年保証、CE RoHS。",
         },
         'ko': {
             'title': "IP67 방수 LED 구동장치 제조사, 10-400W",
-            'desc': "중국 IP67 방수 LED 구동장치 제조사: 10-400W, 완전 포팅, 염수 분무 시험, 12V/24V. OEM ODM, 최소 주문 50대, 2시간 에이징, 3년 보증, CE RoHS.",
+            'desc': "중국 IP67 방수 LED 구동장치 제조사: 10-400W, 완전 포팅, 염수 분무 시험, 12V/24V. OEM ODM, 고정 최소 수량 없음, 2시간 에이징, 3년 보증, CE RoHS.",
         },
         'it': {
             'title': "Fabbrica di driver LED impermeabili IP67, 10-400W",
-            'desc': "Fabbrica cinese di driver LED impermeabili IP67: 10-400W, completamente sigillati, test nebbia salina, 12V/24V. OEM ODM, ordine minimo 50 pz, burn-in 2h, garanzia 3 anni, CE RoHS.",
+            'desc': "Fabbrica cinese di driver LED impermeabili IP67: 10-400W, completamente sigillati, test nebbia salina, 12V/24V. OEM ODM, nessun minimo fisso, burn-in 2h, garanzia 3 anni, CE RoHS.",
         },
     },
     'products/ip43': {
         'en': {
             'title': "IP43 Rainproof LED Driver Manufacturer, 100-600W",
-            'desc': "China IP43 rainproof LED driver manufacturer for signage and billboards: 100-600W, 12V/24V. OEM ODM, 50 pcs MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
+            'desc': "China IP43 rainproof LED driver manufacturer for signage and billboards: 100-600W, 12V/24V. OEM ODM, no hard MOQ, 2-hour aging test, 3-year warranty, CE RoHS.",
         },
         'zh': {
             'title': "IP43 防雨 LED 驱动电源厂家，100-600W",
-            'desc': "中国 IP43 防雨 LED 驱动电源厂家，适用于标识与广告牌：100-600W、12V/24V。OEM ODM，50 台起订，2 小时老化，3 年质保，CE RoHS。",
+            'desc': "中国 IP43 防雨 LED 驱动电源厂家，适用于标识与广告牌：100-600W、12V/24V。OEM ODM，常规型号无硬性起订量，2 小时老化，3 年质保，CE RoHS。",
         },
         'es': {
             'title': "Fabricante de drivers LED IP43 anti-lluvia 100-600W",
-            'desc': "Fabricante de drivers LED IP43 en China para letreros y vallas: 100-600W, 12V/24V. OEM ODM, pedido mínimo 50 uds, 2h burn-in, garantía 3 años.",
+            'desc': "Fabricante de drivers LED IP43 en China para letreros y vallas: 100-600W, 12V/24V. OEM ODM, sin pedido mínimo fijo, 2h burn-in, garantía 3 años.",
         },
         'pt': {
             'title': "Fabricante de drivers LED IP43 à prova de chuva 100-600W",
-            'desc': "Fabricante de drivers LED IP43 na China para letreiros e outdoors: 100-600W, 12V/24V. OEM ODM, pedido mínimo 50 peças, 2h burn-in, garantia 3 anos.",
+            'desc': "Fabricante de drivers LED IP43 na China para letreiros e outdoors: 100-600W, 12V/24V. OEM ODM, sem pedido mínimo fixo, 2h burn-in, garantia 3 anos.",
         },
         'ru': {
             'title': "Производитель драйверов LED IP43, 100-600 Вт, антидождь",
-            'desc': "Производитель дождезащищённых драйверов LED IP43 в Китае для вывесок и билбордов: 100-600 Вт, металлокорпус, 12/24 В. OEM ODM, заказ от 50 шт, гарантия 3 года.",
+            'desc': "Производитель дождезащищённых драйверов LED IP43 в Китае для вывесок и билбордов: 100-600 Вт, металлокорпус, 12/24 В. OEM ODM, без жёсткого минимума, гарантия 3 года.",
         },
         'fr': {
             'title': "Fabricant de drivers LED IP43 anti-pluie 100-600W",
-            'desc': "Fabricant de drivers LED IP43 en Chine pour enseignes et panneaux : 100-600W, 12V/24V. OEM ODM, commande minimum 50 pièces, garantie 3 ans.",
+            'desc': "Fabricant de drivers LED IP43 en Chine pour enseignes et panneaux : 100-600W, 12V/24V. OEM ODM, sans minimum fixe, garantie 3 ans.",
         },
         'de': {
             'title': "IP43 LED-Treiber Hersteller, regengeschützt, 100-600W",
-            'desc': "IP43 LED-Treiber Hersteller in China für Schilder und Werbetafeln: 100-600W Metallgehäuse, 12V/24V. OEM ODM, Mindestmenge 50 Stk, 2h Burn-in, 3 Jahre Garantie.",
+            'desc': "IP43 LED-Treiber Hersteller in China für Schilder und Werbetafeln: 100-600W Metallgehäuse, 12V/24V. OEM ODM, kein festes Minimum, 2h Burn-in, 3 Jahre Garantie.",
         },
         'ar': {
             'title': "مصنع مشغلات LED مقاومة للمطر IP43 بقدرة 100-600 واط",
-            'desc': "مصنع مشغلات LED مقاومة للمطر IP43 في الصين لللافتات واللوحات: 100-600 واط، هيكل معدني، 12/24 فولت. OEM ODM، حد أدنى 50 قطعة، ضمان 3 سنوات.",
+            'desc': "مصنع مشغلات LED مقاومة للمطر IP43 في الصين لللافتات واللوحات: 100-600 واط، هيكل معدني، 12/24 فولت. OEM ODM، بدون حد أدنى ثابت، ضمان 3 سنوات.",
         },
         'ja': {
             'title': "IP43 防雨 LED ドライバー製造元、100-600W",
-            'desc': "中国の IP43 防雨 LED ドライバー製造元（サイン・看板向け）：100-600W、12V/24V。OEM ODM、最小ロット 50 台、48 時間エージング、3 年保証、CE RoHS。",
+            'desc': "中国の IP43 防雨 LED ドライバー製造元（サイン・看板向け）：100-600W、12V/24V。OEM ODM、固定の最小数量なし、2 時間エージング、3 年保証、CE RoHS。",
         },
         'ko': {
             'title': "IP43 방우 LED 구동장치 제조사, 100-600W",
-            'desc': "중국 IP43 방우 LED 구동장치 제조사(간판·옥외 광고용): 100-600W, 12V/24V. OEM ODM, 최소 주문 50대, 2시간 에이징, 3년 보증, CE RoHS.",
+            'desc': "중국 IP43 방우 LED 구동장치 제조사(간판·옥외 광고용): 100-600W, 12V/24V. OEM ODM, 고정 최소 수량 없음, 2시간 에이징, 3년 보증, CE RoHS.",
         },
         'it': {
             'title': "Fabbrica di driver LED anti-pioggia IP43, 100-600W",
-            'desc': "Fabbrica cinese di driver LED anti-pioggia IP43 per insegne e cartelloni: 100-600W, 12V/24V. OEM ODM, ordine minimo 50 pz, burn-in 2h, garanzia 3 anni, CE RoHS.",
+            'desc': "Fabbrica cinese di driver LED anti-pioggia IP43 per insegne e cartelloni: 100-600W, 12V/24V. OEM ODM, nessun minimo fisso, burn-in 2h, garanzia 3 anni, CE RoHS.",
         },
     },
     'products': {
         'en': {'title': "LED Power Supply Catalog | Adapters, Indoor, IP67, IP43 | CHUGAO",
-               'desc': "CHUGAO LED power supply catalog: 5-200W adapters, 6-1000W indoor, 10-400W IP67, 100-600W IP43. OEM ODM, MOQ 50, CE RoHS, 42 countries."},
+               'desc': "CHUGAO LED power supply catalog: 5-200W adapters, 6-1000W indoor, 10-400W IP67, 100-600W IP43. OEM ODM, No hard MOQ, CE RoHS, 42 countries."},
         'zh': {'title': "LED 电源产品总览 | 适配器·室内·IP67·IP43 | CHUGAO",
-               'desc': "楚高 LED 电源产品总览：5-200W 适配器、6-1000W 室内驱动、10-400W IP67 与 100-600W IP43。OEM ODM，起订 50 台，CE RoHS，出口 42 国。"},
+               'desc': "楚高 LED 电源产品总览：5-200W 适配器、6-1000W 室内驱动、10-400W IP67 与 100-600W IP43。OEM ODM，常规型号无硬性起订量，CE RoHS，出口 42 国。"},
         'es': {'title': "Catálogo de fuentes LED | adaptadores, interior, IP67, IP43 | CHUGAO",
-               'desc': "Catálogo de fuentes LED CHUGAO: adaptadores 5-200W, drivers interiores 6-1000W, IP67 10-400W e IP43 100-600W. OEM ODM, MOQ 50, CE RoHS, exportación a 42 países."},
+               'desc': "Catálogo de fuentes LED CHUGAO: adaptadores 5-200W, drivers interiores 6-1000W, IP67 10-400W e IP43 100-600W. OEM ODM, No hard MOQ, CE RoHS, exportación a 42 países."},
         'pt': {'title': "Catálogo de fontes LED | adaptadores, indoor, IP67, IP43 | CHUGAO",
-               'desc': "Catálogo de fontes LED CHUGAO: adaptadores 5-200W, drivers indoor 6-1000W, IP67 10-400W e IP43 100-600W. OEM ODM, MOQ 50, CE RoHS, exportação a 42 países."},
+               'desc': "Catálogo de fontes LED CHUGAO: adaptadores 5-200W, drivers indoor 6-1000W, IP67 10-400W e IP43 100-600W. OEM ODM, No hard MOQ, CE RoHS, exportação a 42 países."},
         'ru': {'title': "Каталог LED-блоков питания | адаптеры, интерьер, IP67, IP43 | CHUGAO",
-               'desc': "Каталог блоков питания LED CHUGAO: адаптеры 5-200 Вт, драйверы для помещений 50-400 Вт, IP67 10-400 Вт и IP43 100-600 Вт. OEM ODM, MOQ 50, CE RoHS, экспорт в 42 страны."},
+               'desc': "Каталог блоков питания LED CHUGAO: адаптеры 5-200 Вт, драйверы для помещений 50-400 Вт, IP67 10-400 Вт и IP43 100-600 Вт. OEM ODM, No hard MOQ, CE RoHS, экспорт в 42 страны."},
         'fr': {'title': "Catalogue d'alimentations LED | adaptateurs, intérieur, IP67, IP43 | CHUGAO",
-               'desc': "Catalogue d'alimentations LED CHUGAO : adaptateurs 5-200W, drivers intérieurs 6-1000W, IP67 10-400W et IP43 100-600W. OEM ODM, MOQ 50, CE RoHS, export vers 42 pays."},
+               'desc': "Catalogue d'alimentations LED CHUGAO : adaptateurs 5-200W, drivers intérieurs 6-1000W, IP67 10-400W et IP43 100-600W. OEM ODM, No hard MOQ, CE RoHS, export vers 42 pays."},
         'de': {'title': "LED-Netzteile Katalog | Adapter, Innen, IP67, IP43 | CHUGAO",
-               'desc': "CHUGAO Katalog LED-Netzteile: Adapter 5-200W, Innen-Treiber 6-1000W, IP67 10-400W und IP43 100-600W. OEM ODM, MOQ 50, CE RoHS, Export in 42 Länder."},
+               'desc': "CHUGAO Katalog LED-Netzteile: Adapter 5-200W, Innen-Treiber 6-1000W, IP67 10-400W und IP43 100-600W. OEM ODM, No hard MOQ, CE RoHS, Export in 42 Länder."},
         'ar': {'title': "كتالوج مزودات طاقة LED | محولات وداخلية وIP67 وIP43 | CHUGAO",
                'desc': "كتالوج مزودات طاقة LED من CHUGAO: محولات 5-200 واط، مشغلات داخلية 50-400 واط، IP67 10-400 واط وIP43 100-600 واط. OEM ODM، حد أدنى 50، CE RoHS، تصدير إلى 42 دولة."},
         'ja': {'title': "LED 電源カタログ | アダプター・室内・IP67・IP43 | CHUGAO",
-               'desc': "CHUGAO の LED 電源カタログ：5-200W アダプター、6-1000W 室内ドライバー、10-400W IP67、100-600W IP43。OEM ODM、最小ロット 50 台、CE RoHS、42 か国へ輸出。"},
+               'desc': "CHUGAO の LED 電源カタログ：5-200W アダプター、6-1000W 室内ドライバー、10-400W IP67、100-600W IP43。OEM ODM、固定の最小数量なし、CE RoHS、42 か国へ輸出。"},
         'ko': {'title': "LED 전원 카탈로그 | 어댑터·실내·IP67·IP43 | CHUGAO",
-               'desc': "CHUGAO LED 전원 카탈로그: 5-200W 어댑터, 6-1000W 실내 구동장치, 10-400W IP67, 100-600W IP43. OEM ODM, 최소 주문 50대, CE RoHS, 42개국 수출."},
+               'desc': "CHUGAO LED 전원 카탈로그: 5-200W 어댑터, 6-1000W 실내 구동장치, 10-400W IP67, 100-600W IP43. OEM ODM, 고정 최소 수량 없음, CE RoHS, 42개국 수출."},
         'it': {'title': "Catalogo alimentatori LED | adattatori, interni, IP67, IP43 | CHUGAO",
-               'desc': "Catalogo alimentatori LED CHUGAO: adattatori 5-200W, driver da interno 6-1000W, IP67 10-400W e IP43 100-600W. OEM ODM, MOQ 50, CE RoHS, export in 42 paesi."},
+               'desc': "Catalogo alimentatori LED CHUGAO: adattatori 5-200W, driver da interno 6-1000W, IP67 10-400W e IP43 100-600W. OEM ODM, No hard MOQ, CE RoHS, export in 42 paesi."},
     },
     'oem-odm': {
         'en': {'title': "LED Driver OEM & ODM | Custom Power Supplies | CHUGAO",
@@ -266,20 +266,20 @@ PAGE_META = {
 # (fabricante / fabricante / производитель / Hersteller / مصنع) + MOQ.
 PAGE_H1 = {
     'products/adapters': {
-        'es': "Adaptadores LED 5-200W de fábrica en China (OEM ODM, MOQ 50)",
-        'pt': "Adaptadores LED 5-200W direto da fábrica na China (OEM ODM, MOQ 50)",
-        'ru': "Адаптеры LED 5-200 Вт от завода в Китае (OEM ODM, MOQ 50)",
-        'fr': "Adaptateurs LED 5-200W d'usine en Chine (OEM ODM, MOQ 50)",
-        'de': "LED-Adapter 5-200W direkt ab Werk in China (OEM ODM, MOQ 50)",
-        'ar': "محولات LED 5-200 واط من المصنع في الصين (OEM ODM، الحد الأدنى 50)",
+        'es': "Adaptadores LED 5-200W de fábrica en China (OEM ODM, No hard MOQ)",
+        'pt': "Adaptadores LED 5-200W direto da fábrica na China (OEM ODM, No hard MOQ)",
+        'ru': "Адаптеры LED 5-200 Вт от завода в Китае (OEM ODM, No hard MOQ)",
+        'fr': "Adaptateurs LED 5-200W d'usine en Chine (OEM ODM, No hard MOQ)",
+        'de': "LED-Adapter 5-200W direkt ab Werk in China (OEM ODM, No hard MOQ)",
+        'ar': "محولات LED 5-200 واط من المصنع في الصين (OEM ODM، بدون حد أدنى ثابت)",
     },
     'products/indoor': {
-        'es': "Drivers LED de interior 6-1000W de fábrica (OEM ODM, MOQ 50)",
-        'pt': "Drivers LED de interior 6-1000W direto da fábrica (OEM ODM, MOQ 50)",
-        'ru': "Драйверы LED для помещений 50-400 Вт от завода (OEM ODM, MOQ 50)",
-        'fr': "Drivers LED intérieurs 6-1000W d'usine (OEM ODM, MOQ 50)",
-        'de': "LED-Treiber Innenbereich 6-1000W ab Werk (OEM ODM, MOQ 50)",
-        'ar': "مشغلات LED داخلية 50-400 واط من المصنع (OEM ODM، الحد الأدنى 50)",
+        'es': "Drivers LED de interior 6-1000W de fábrica (OEM ODM, No hard MOQ)",
+        'pt': "Drivers LED de interior 6-1000W direto da fábrica (OEM ODM, No hard MOQ)",
+        'ru': "Драйверы LED для помещений 50-400 Вт от завода (OEM ODM, No hard MOQ)",
+        'fr': "Drivers LED intérieurs 6-1000W d'usine (OEM ODM, No hard MOQ)",
+        'de': "LED-Treiber Innenbereich 6-1000W ab Werk (OEM ODM, No hard MOQ)",
+        'ar': "مشغلات LED داخلية 50-400 واط من المصنع (OEM ODM، بدون حد أدنى ثابت)",
     },
     'products/ip67': {
         'es': "Drivers LED IP67 impermeables 10-400W de fábrica (OEM ODM)",
@@ -310,20 +310,20 @@ SITE_HEADINGS = {
         'ar': "OEM وODM: مشغلات LED حسب الطلب من المصنع",
     },
     "Why buy factory direct": {
-        'es': "Por qué comprar directo de fábrica (fabricante China, MOQ 50)",
-        'pt': "Por que comprar direto da fábrica (fabricante China, MOQ 50)",
-        'ru': "Почему покупать напрямую с завода (производитель, MOQ 50)",
-        'fr': "Pourquoi acheter directement à l'usine (fabricant, MOQ 50)",
-        'de': "Warum direkt ab Werk kaufen (Hersteller China, MOQ 50)",
-        'ar': "لماذا تشتري مباشرة من المصنع (مصنّع في الصين، الحد الأدنى 50)",
+        'es': "Por qué comprar directo de fábrica (fabricante China, No hard MOQ)",
+        'pt': "Por que comprar direto da fábrica (fabricante China, No hard MOQ)",
+        'ru': "Почему покупать напрямую с завода (производитель, No hard MOQ)",
+        'fr': "Pourquoi acheter directement à l'usine (fabricant, No hard MOQ)",
+        'de': "Warum direkt ab Werk kaufen (Hersteller China, No hard MOQ)",
+        'ar': "لماذا تشتري مباشرة من المصنع (مصنّع في الصين، بدون حد أدنى ثابت)",
     },
     "What is the minimum order quantity?": {
-        'es': "¿Cuál es el pedido mínimo? (MOQ 50 unidades)",
-        'pt': "Qual é o pedido mínimo? (MOQ 50 peças)",
-        'ru': "Какой минимальный заказ? (MOQ 50 шт)",
-        'fr': "Quelle est la commande minimum ? (MOQ 50 pièces)",
-        'de': "Wie hoch ist die Mindestbestellmenge? (MOQ 50 Stk)",
-        'ar': "ما هو الحد الأدنى للطلب؟ (50 قطعة)",
+        'es': "¿Cuál es el pedido mínimo? (No hard MOQ unidades)",
+        'pt': "Qual é o pedido mínimo? (sem mínimo fixo)",
+        'ru': "Какой минимальный заказ? (без жёсткого минимума)",
+        'fr': "Quelle est la commande minimum ? (sans minimum fixe)",
+        'de': "Wie hoch ist die Mindestbestellmenge? (kein festes Minimum)",
+        'ar': "ما هو الحد الأدنى للطلب؟",
     },
 }
 

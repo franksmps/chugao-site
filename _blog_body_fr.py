@@ -80,7 +80,7 @@ BLOG_BODY['fr']['blog-6'] = """<main class="article">
 <li><strong>L'alimentation est-elle à l'intérieur d'un luminaire ou d'un caisson scellé ?</strong> Oui &rarr; IP43 suffit, et elle chauffera moins.</li>
 </ol>
 
-<p>Toujours indécis ? Envoyez-nous une photo de l'emplacement et de la charge. Nous vous dirons honnêtement quelle gamme acheter — y compris quand la moins chère en IP43 est la bonne solution. Chaque unité que nous expédions, dans l'une ou l'autre gamme, est certifiée CE et RoHS, subit un vieillissement (burn-in) de 48 h en pleine charge avant l'emballage, et bénéficie d'une garantie 3 ans, avec une commande minimale de 50 pièces et des options OEM/ODM.</p>
+<p>Toujours indécis ? Envoyez-nous une photo de l'emplacement et de la charge. Nous vous dirons honnêtement quelle gamme acheter — y compris quand la moins chère en IP43 est la bonne solution. Chaque unité que nous expédions, dans l'une ou l'autre gamme, est certifiée CE et RoHS, subit un vieillissement (burn-in) de 48 h en pleine charge avant l'emballage, et bénéficie d'une garantie 3 ans, sans minimum fixe sur les modèles standard, avec options OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>Toujours incertain de l'indice dont votre site a besoin ?</h3>
@@ -173,7 +173,7 @@ BLOG_BODY['fr']['blog-7'] = """<main class="article">
 <p><strong>Longueurs sous 5 m, systèmes sur batterie, ou remplacement équivalent &rarr; 12V.</strong><br>
 <strong>Longueurs supérieures à 5 m, plafonds commerciaux, ou charges au-delà de 100 W &rarr; 24V.</strong></p>
 
-<p>Chaque alimentation CHUGAO est certifiée CE et RoHS, subit un vieillissement (burn-in) de 48 h en pleine charge, et est expédiée avec une garantie 3 ans. La commande minimale est de 50 pièces, et nous construisons des versions 12V/24V/36V/48V selon votre spécification en OEM/ODM.</p>
+<p>Chaque alimentation CHUGAO est certifiée CE et RoHS, subit un vieillissement (burn-in) de 48 h en pleine charge, et est expédiée avec une garantie 3 ans. Aucun minimum fixe sur les modèles standard, et nous construisons des versions 12V/24V/36V/48V selon votre spécification en OEM/ODM.</p>
 
 <div class="cta-box">
 <h3>Besoin de la bonne tension pour votre longueur de ligne ?</h3>

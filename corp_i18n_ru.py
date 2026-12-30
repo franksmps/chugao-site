@@ -38,7 +38,7 @@ TEXT = {
     "OEM production after sample approval. Stock ships in 3-7 days.": "OEM-производство после утверждения образца. Складские модели уходят в течение 3-7 дней.",
     "On request for selected models, handled per model": "По запросу для отдельных моделей, рассматривается по каждой модели",
     "Original documents ship with the goods.": "Оригиналы документов отправляются с грузом.",
-    "Per model for custom OEM/ODM. Stock items stay at 50 pcs.": "По каждой модели для OEM/ODM на заказ. Складские позиции остаются от 50 шт.",
+    "Per model for custom OEM/ODM. Standard models have no hard MOQ; small trial orders welcome.": "По каждой модели для OEM/ODM на заказ. Стандартные модели без жёсткого минимума; небольшие пробные заказы приветствуются.",
     "Private-label drivers already shipping across Europe, the Middle East, the Americas and SE Asia.": "Драйверы под частной маркой уже поставляются в Европу, на Ближний Восток, в Америку и Юго-Восточную Азию.",
     "Rainproof drivers for semi-outdoor signage cabinets. Higher wattage, airflow cooling.": "Влагозащищённые драйверы для полууличных вывесочных коробов. Больше мощности, охлаждение потоком воздуха.",
     "Sealed drivers for wet and outdoor use. -30 to +60°C. Signs, facades, fountains.": "Герметичные драйверы для влажных помещений и улицы. От -30 до +60 °C. Вывески, фасады, фонтаны.",
